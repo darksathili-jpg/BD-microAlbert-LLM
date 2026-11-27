@@ -36,14 +36,12 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P09C3" inkscape:groupmode="layer" inkscape:label="Dialogue P09C3">
-<rect x="550" y="25" width="497" height="330" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 577 351 L 403 389 L 613 351" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="588" y="77" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Non, il peut</text>
-<text x="588" y="126" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">correspondre à un</text>
-<text x="588" y="175" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">mot, à une partie de</text>
-<text x="588" y="224" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">mot ou à d&#x27;autres</text>
-<text x="588" y="273" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">unités, dont des</text>
-<text x="588" y="322" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">espaces.</text>
+<rect x="550" y="25" width="496" height="232" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 577 253 L 403 389 L 613 253" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="588" y="77" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Non. Il peut contenir</text>
+<text x="588" y="126" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">un mot, un morceau</text>
+<text x="588" y="175" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">de mot, un signe ou</text>
+<text x="588" y="224" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">un espace.</text>
 </g>
 <g id="diagramme-P09C3" inkscape:groupmode="layer" inkscape:label="Diagramme P09C3">
 </g>

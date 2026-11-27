@@ -43,7 +43,7 @@ Objectif : Suivre une itération. Décor : Console de réglage.
 
 - **P35C3 — Lina :** On recommence : la pente vaut 8, donc w devient 6,2.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Console de réglage. Lina : met en évidence le résultat décrit.
-  - Calque : Table w=8,7,6,2 ; pertes 25,16,10,24 ; pas 0,1.
+  - Calque : Colonnes w et perte, lignes (8 → 25), (7 → 16), (6,2 → 10,24). Pas : 0,1.
 
 - **P35C4 — MicroAlbert :** La perte vaut alors 10,24. Un pas trop grand peut faire augmenter la perte.
   - Plan moyen : conclusion et transition vers la suite. Console de réglage. MicroAlbert : conclut ou amorce la scène suivante.

@@ -2,7 +2,7 @@
 
 Cette intégration reprend les sources V1, les quatre originaux vérifiés, les études graphiques et le pilote lettré récupéré du même espace de travail. Le nouveau lecteur est construit depuis les données canoniques du pilote. Le référentiel des trois tomes et la livraison du SNT au complet font partie de l’objectif permanent.
 
-Le transfert de l’archive V2 a échoué à la limite de 32 Mio. Les fichiers propres à cette archive, notamment ses documents et ses quatre Skills, n’ont pas pu être lus ni rapprochés des acquis récupérés. Ce contenu reste à intégrer à partir d’une copie accessible.
+Les trois ZIP fractionnés ont été contrôlés et intégrés. Les tests V2 vérifient les empreintes du manifeste et les ressources héritées. L’archive de référence historique est dans `heritage-v1` et les acquis éditables restent dans les répertoires de production. Le PDF commercial est conservé hors du dépôt.
 
 ## Recette du lecteur
 
@@ -11,3 +11,5 @@ Chrome du Cloud a affiché la planche 10 à 2 835 px de large et le lecteur a r�
 ## Déploiement
 
 Le workflow GitHub a réussi les tests contractuels et la construction lors du push initial. L’étape `configure-pages` a échoué car Pages n’est pas activé. L’API de création du site a refusé le jeton d’intégration avec HTTP 403. L’URL publique a répondu 404. Le lecteur pilote reste consultable dans l’aperçu Cloud.
+
+La version corrigée du pilote affiche les douze cartes de la question canonique. Les trois cases de démonstration ont été régénérées individuellement. La trace et ses quatre mutations sont vérifiées dans le workflow.

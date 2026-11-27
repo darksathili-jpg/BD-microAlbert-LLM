@@ -11,7 +11,7 @@ Objectif : Comprendre la limite causale. Décor : Ponts lumineux entre cartes.
 
 - **P21C3 — Max :** Mais boit ne peut pas consulter lait, qui est après lui.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.
-  - Calque : Flèches autorisées depuis lait vers chat/boit ; aucune depuis boit vers lait.
+  - Calque : Découpage fictif. Exemples de liens depuis « lait » vers « chat » et « boit », et boucle vers « lait ». Aucun lien de « boit » vers « lait ».
 
 - **P21C4 — MicroAlbert :** Exact ! Les futurs tokens sont masqués.
   - Plan moyen : conclusion et transition vers la suite. Ponts lumineux entre cartes. MicroAlbert : conclut ou amorce la scène suivante.

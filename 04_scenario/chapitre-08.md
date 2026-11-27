@@ -22,7 +22,7 @@ Objectif : Relier probabilité cible et perte. Décor : Deux jauges.
 - **P30C1 — GRADIENT :** Quand la probabilité du token cible augmente, la perte usuelle diminue.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Deux jauges. GRADIENT : présente la situation.
 
-- **P30C2 — Lina :** À 0,25, elle vaut environ 1,39 ; à 0,75, environ 0,29.
+- **P30C2 — Lina :** Si la cible reçoit 0,25, la perte vaut environ 1,39. Si elle reçoit 0,75, la perte vaut environ 0,29.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux jauges. Lina : réagit ou montre le mécanisme décrit.
 
 - **P30C3 — Max :** On ne pénalise pas simplement la longueur de la réponse !

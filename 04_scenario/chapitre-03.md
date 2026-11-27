@@ -9,7 +9,7 @@ Objectif : Distinguer caractères et tokens. Décor : Hall de découpage.
 - **P09C2 — Lina :** Un token est-il toujours un mot ?
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Hall de découpage. Lina : réagit ou montre le mécanisme décrit.
 
-- **P09C3 — TOKEN :** Non, il peut correspondre à un mot, à une partie de mot ou à d'autres unités, dont des espaces.
+- **P09C3 — TOKEN :** Non. Il peut contenir un mot, un morceau de mot, un signe ou un espace.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Hall de découpage. TOKEN : met en évidence le résultat décrit.
 
 - **P09C4 — Max :** Alors deux tokeniseurs peuvent découper différemment !
@@ -18,17 +18,17 @@ Objectif : Distinguer caractères et tokens. Décor : Hall de découpage.
 ## Page 10 — La phrase démontée
 Objectif : Lire une segmentation réversible. Décor : Convoyeur de cartes.
 
-- **P10C1 — Lina :** Voici « En NSI, quel langage utilise-t-on principalement ? »
+- **P10C1 — Lina :** Voici « En NSI, quel langage de programmation utilise-t-on principalement ? »
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Convoyeur de cartes. Lina : présente la situation.
 
-- **P10C2 — TOKEN :** Voici un découpage pédagogique. Le symbole ␠ représente un espace.
+- **P10C2 — TOKEN :** Dans notre découpage fictif, ␠ représente un espace.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Convoyeur de cartes. TOKEN : réagit ou montre le mécanisme décrit.
 
 - **P10C3 — Max :** Chaque carte doit conserver tous les caractères, y compris les espaces.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Convoyeur de cartes. Max : met en évidence le résultat décrit.
   - Calque : Afficher la segmentation canonique de question_tokens dans exemples.json ; rendre les espaces visibles.
 
-- **P10C4 — MicroAlbert :** En recollant les cartes, on doit retrouver exactement le texte.
+- **P10C4 — MicroAlbert :** En recollant nos cartes dans l’ordre, on retrouve le texte à l’identique.
   - Plan moyen : conclusion et transition vers la suite. Convoyeur de cartes. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 11 — Le dictionnaire des numéros
@@ -40,7 +40,7 @@ Objectif : Associer identifiants et tokens. Décor : Armoire de cases numéroté
 - **P11C2 — Max :** Dans notre mini-vocabulaire, « chat » a l’identifiant 3 et « chien » l’identifiant 4.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Armoire de cases numérotées. Max : réagit ou montre le mécanisme décrit.
 
-- **P11C3 — Lina :** 4 n'est pas plus chien que 3 n'est chat !
+- **P11C3 — Lina :** Ces numéros servent juste à retrouver les cartes !
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Armoire de cases numérotées. Lina : met en évidence le résultat décrit.
   - Calque : Mini-vocabulaire le=1, espace=2, chat=3, chien=4.
 
@@ -50,7 +50,7 @@ Objectif : Associer identifiants et tokens. Décor : Armoire de cases numéroté
 ## Page 12 — Le défi de reconstruction
 Objectif : Encoder et décoder. Décor : Console et cartes détachables.
 
-- **P12C1 — TOKEN :** Avec notre vocabulaire, encode « le chat » : le, espace, chat.
+- **P12C1 — TOKEN :** À toi : encode « le chat » avec les identifiants de notre table.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Console et cartes détachables. TOKEN : présente la situation.
 
 - **P12C2 — Lina :** 1, 2, 3 !

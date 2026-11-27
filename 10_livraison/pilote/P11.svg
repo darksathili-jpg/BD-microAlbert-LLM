@@ -35,22 +35,22 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P11C3" inkscape:groupmode="layer" inkscape:label="Dialogue P11C3">
-<rect x="405" y="22" width="652" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<rect x="405" y="22" width="663" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
 <path d="M 432 152 L 357 163 L 468 152" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="443" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">4 n&#x27;est pas plus chien que 3</text>
-<text x="443" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">n&#x27;est chat !</text>
+<text x="443" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Ces numéros servent juste à</text>
+<text x="443" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">retrouver les cartes !</text>
 </g>
 <g id="diagramme-P11C3" inkscape:groupmode="layer" inkscape:label="Diagramme P11C3">
 <rect x="28" y="522" width="1050" height="222" rx="20" fill="#101c38" stroke="#29d9ff" stroke-width="3"/>
 <text x="52" y="574" fill="#fff7dc" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
-<rect x="52" y="596" width="170" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="68" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">le  →  1</text>
-<rect x="234" y="596" width="271" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="250" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">espace  →  2</text>
-<rect x="517" y="596" width="219" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="533" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">chat  →  3</text>
-<rect x="748" y="596" width="239" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="764" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">chien  →  4</text>
+<rect x="52" y="596" width="159" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="64" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">le  →  1</text>
+<rect x="219" y="596" width="257" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="231" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">espace  →  2</text>
+<rect x="484" y="596" width="207" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="496" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">chat  →  3</text>
+<rect x="699" y="596" width="226" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="711" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">chien  →  4</text>
 </g>
 </g>
 <g id="P11C4" transform="translate(1214,942)">

@@ -10,7 +10,7 @@
       {
         "id": "P01C1",
         "speaker": "Lina",
-        "text": "En NSI, quel langage utilise-t-on principalement ?",
+        "text": "En NSI, quel langage de programmation utilise-t-on principalement ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Lycée, écran de chat. Lina : présente la situation.",
         "overlay": "",
@@ -28,7 +28,7 @@
       {
         "id": "P01C3",
         "speaker": "Une réponse apparaît à l'écran ",
-        "text": "On utilise principalement Python.",
+        "text": "En NSI, on utilise principalement le langage Python.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Lycée, écran de chat. Une réponse apparaît à l'écran  : met en évidence le résultat décrit.",
         "overlay": "",
@@ -120,7 +120,7 @@
       {
         "id": "P03C3",
         "speaker": "MicroAlbert",
-        "text": "Pas nécessairement. Pendant la génération ordinaire, ses paramètres restent fixes.",
+        "text": "Pendant une réponse habituelle, non. Ses paramètres restent fixes.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux portes, horloge ancienne et nouvelle. MicroAlbert : met en évidence le résultat décrit.",
         "overlay": "",
@@ -313,7 +313,7 @@
       {
         "id": "P07C4",
         "speaker": "MicroAlbert",
-        "text": "Pendant l'entraînement causal, le token réellement suivant sert de cible.",
+        "text": "Ici, « lait » est le morceau attendu. Pour un modèle causal, la cible est le token suivant réellement observé.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Cartes papier dans une bibliothèque. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -396,7 +396,7 @@
       {
         "id": "P09C3",
         "speaker": "TOKEN",
-        "text": "Non, il peut correspondre à un mot, à une partie de mot ou à d'autres unités, dont des espaces.",
+        "text": "Non. Il peut contenir un mot, un morceau de mot, un signe ou un espace.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Hall de découpage. TOKEN : met en évidence le résultat décrit.",
         "overlay": "",
@@ -424,7 +424,7 @@
       {
         "id": "P10C1",
         "speaker": "Lina",
-        "text": "Voici « En NSI, quel langage utilise-t-on principalement ? »",
+        "text": "Voici « En NSI, quel langage de programmation utilise-t-on principalement ? »",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Convoyeur de cartes. Lina : présente la situation.",
         "overlay": "",
@@ -433,7 +433,7 @@
       {
         "id": "P10C2",
         "speaker": "TOKEN",
-        "text": "Voici un découpage pédagogique. Le symbole ␠ représente un espace.",
+        "text": "Dans notre découpage fictif, ␠ représente un espace.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Convoyeur de cartes. TOKEN : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -451,7 +451,7 @@
       {
         "id": "P10C4",
         "speaker": "MicroAlbert",
-        "text": "En recollant les cartes, on doit retrouver exactement le texte.",
+        "text": "En recollant nos cartes dans l’ordre, on retrouve le texte à l’identique.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Convoyeur de cartes. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -488,7 +488,7 @@
       {
         "id": "P11C3",
         "speaker": "Lina",
-        "text": "4 n'est pas plus chien que 3 n'est chat !",
+        "text": "Ces numéros servent juste à retrouver les cartes !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Armoire de cases numérotées. Lina : met en évidence le résultat décrit.",
         "overlay": "Mini-vocabulaire le=1, espace=2, chat=3, chien=4.",
@@ -516,7 +516,7 @@
       {
         "id": "P12C1",
         "speaker": "TOKEN",
-        "text": "Avec notre vocabulaire, encode « le chat » : le, espace, chat.",
+        "text": "À toi : encode « le chat » avec les identifiants de notre table.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Console et cartes détachables. TOKEN : présente la situation.",
         "overlay": "",
@@ -654,7 +654,7 @@
       {
         "id": "P15C1",
         "speaker": "Lina",
-        "text": "« banque » dans « banque de données » et « banque qui prête » !",
+        "text": "« Pour stocker les fichiers, cette banque de données… » et « Pour emprunter, cette banque propose un prêt… »",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Deux scènes : rivière et établissement bancaire. Lina : présente la situation.",
         "overlay": "",
@@ -672,7 +672,7 @@
       {
         "id": "P15C3",
         "speaker": "MicroAlbert",
-        "text": "Les couches du modèle le transforment ensuite selon le contexte disponible.",
+        "text": "À la position de « banque », les couches peuvent utiliser les tokens précédents. Ils diffèrent dans les deux exemples.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux scènes : rivière et établissement bancaire. MicroAlbert : met en évidence le résultat décrit.",
         "overlay": "",
@@ -838,7 +838,7 @@
       {
         "id": "P19C1",
         "speaker": "Lina",
-        "text": "Si j'échange chat et chien, leurs identifiants restent les mêmes.",
+        "text": "Dans notre jeu, si j’échange les cartes « chat » et « chien », elles gardent leurs identifiants.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Rails bifurqués. Lina : présente la situation.",
         "overlay": "",
@@ -893,7 +893,7 @@
       {
         "id": "P20C2",
         "speaker": "Lina",
-        "text": "Jusque-là, nous n'avons généré aucun token de réponse.",
+        "text": "Dans cette reconstitution, nous préparons encore la question. La génération vient ensuite.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Carte de l'usine. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -951,7 +951,7 @@
         "text": "Mais boit ne peut pas consulter lait, qui est après lui.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.",
-        "overlay": "Flèches autorisées depuis lait vers chat/boit ; aucune depuis boit vers lait.",
+        "overlay": "Découpage fictif. Exemples de liens depuis « lait » vers « chat » et « boit », et boucle vers « lait ». Aucun lien de « boit » vers « lait ».",
         "art_status": "A_GENERER"
       },
       {
@@ -1233,7 +1233,7 @@
       {
         "id": "P27C4",
         "speaker": "Max",
-        "text": "Elles sont positives ou nulles en pratique et leur somme vaut 1.",
+        "text": "Pour des scores finis, elles sont toutes positives et leur somme vaut 1.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console du vocabulaire. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1353,7 +1353,7 @@
       {
         "id": "P30C2",
         "speaker": "Lina",
-        "text": "À 0,25, elle vaut environ 1,39 ; à 0,75, environ 0,29.",
+        "text": "Si la cible reçoit 0,25, la perte vaut environ 1,39. Si elle reçoit 0,75, la perte vaut environ 0,29.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux jauges. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1595,7 +1595,7 @@
         "text": "On recommence : la pente vaut 8, donc w devient 6,2.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Console de réglage. Lina : met en évidence le résultat décrit.",
-        "overlay": "Table w=8,7,6,2 ; pertes 25,16,10,24 ; pas 0,1.",
+        "overlay": "Colonnes w et perte, lignes (8 → 25), (7 → 16), (6,2 → 10,24). Pas : 0,1.",
         "art_status": "A_GENERER"
       },
       {
@@ -1666,7 +1666,7 @@
       {
         "id": "P37C1",
         "speaker": "Lina",
-        "text": "En NSI, quel langage utilise-t-on principalement ?",
+        "text": "En NSI, quel langage de programmation utilise-t-on principalement ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Console de départ réactivée. Lina : présente la situation.",
         "overlay": "",
@@ -1712,7 +1712,7 @@
       {
         "id": "P38C1",
         "speaker": "Max",
-        "text": "Le début de réponse déjà généré est « On utilise principalement » !",
+        "text": "Le début de réponse déjà généré est « En NSI, on utilise principalement le langage » !",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Table de probabilités. Max : présente la situation.",
         "overlay": "",
@@ -1730,10 +1730,10 @@
       {
         "id": "P38C3",
         "speaker": "Lina",
-        "text": "Si on choisit le plus probable, on obtient Python.",
+        "text": "Le choix glouton prend « ␠Python », le token le plus probable dans cet exemple.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Table de probabilités. Lina : met en évidence le résultat décrit.",
-        "overlay": "Exemple pédagogique fictif. Préfixe déjà généré « On utilise principalement ». Tokens : ␠Python 75 %, ␠Java 15 %, ␠C 10 %. ␠ représente un espace.",
+        "overlay": "Exemple pédagogique fictif. Préfixe déjà généré « En NSI, on utilise principalement le langage ». Tokens : ␠Python 75 %, ␠Java 15 %, ␠C 10 %. ␠ représente un espace.",
         "art_status": "A_GENERER"
       },
       {
@@ -1758,7 +1758,7 @@
       {
         "id": "P39C1",
         "speaker": "TOKEN",
-        "text": "On ajoute « Python » à la suite du contexte déjà fourni.",
+        "text": "On ajoute le token « ␠Python » au contexte. Le symbole ␠ représente son espace initial.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Anneau de cartes. TOKEN : présente la situation.",
         "overlay": "",
@@ -1785,7 +1785,7 @@
       {
         "id": "P39C4",
         "speaker": "Max",
-        "text": "On ajoute le point, puis on peut s'arrêter si le système décide de terminer.",
+        "text": "On ajoute le point. Notre simulation s’arrête après deux choix.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Anneau de cartes. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1804,7 +1804,7 @@
       {
         "id": "P40C1",
         "speaker": "Lina",
-        "text": "La réponse affichée est « On utilise principalement Python. »",
+        "text": "La réponse affichée est « En NSI, on utilise principalement le langage Python. »",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Retour à l'écran de chat. Lina : présente la situation.",
         "overlay": "",
@@ -1813,7 +1813,7 @@
       {
         "id": "P40C2",
         "speaker": "Max",
-        "text": "Elle a été produite token après token, pas copiée automatiquement d'une fiche.",
+        "text": "Notre démonstration a choisi des tokens successifs pour compléter la réponse, comme Max l’avait proposé.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Retour à l'écran de chat. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",

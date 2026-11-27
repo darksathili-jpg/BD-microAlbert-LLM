@@ -13,3 +13,5 @@ python -m http.server --directory dist
 ```
 
 Consulter la [revue scientifique](docs/REVUE-SCIENTIFIQUE.md), la [recette indépendante](docs/RECETTE-INDEPENDANTE.md) et le [comparatif A/B/C](docs/comparatif-P09/COMPARATIF.md).
+
+La question et la réponse de l’album sont contrôlées sur le storyboard, la planche de tokenisation et la trace calculée. Rejouer `python 08_audit/trace_scientifique.py` et exécuter `python 08_audit/test_mutations.py` pour contrôler quatre défauts injectés. Le [bilan des 48 pages](docs/AUDIT-48.md) précède leur mise en production.

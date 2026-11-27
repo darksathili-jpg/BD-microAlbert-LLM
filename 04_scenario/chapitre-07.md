@@ -43,7 +43,7 @@ Objectif : Distinguer scores et probabilités. Décor : Console du vocabulaire.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Console du vocabulaire. MicroAlbert : met en évidence le résultat décrit.
   - Calque : Scores → softmax → distribution ; pas de probabilités inventées non étiquetées.
 
-- **P27C4 — Max :** Elles sont positives ou nulles en pratique et leur somme vaut 1.
+- **P27C4 — Max :** Pour des scores finis, elles sont toutes positives et leur somme vaut 1.
   - Plan moyen : conclusion et transition vers la suite. Console du vocabulaire. Max : conclut ou amorce la scène suivante.
 
 ## Page 28 — Retour en arrière

@@ -8,3 +8,16 @@ Code amont https://github.com/rasbt/LLMs-from-scratch (Apache-2.0 : vérifier li
 - Attention causale : aucun accès aux positions futures ; softmax des scores masqués, somme des poids = 1 hors dropout, somme pondérée des V. Ne pas assimiler poids à explication causale humaine.
 - Sortie = logits, softmax = probabilités de tokens, non probabilités de vérité ; génération avec paramètres fixes et contexte étendu jusqu'à arrêt. Préentraînement par cibles décalées ; gradient modifie paramètres pendant entraînement uniquement dans l'expérience.
 - SFT adapte le modèle à des exemples d'instructions/réponses, n'est pas à lui seul l'ensemble du post-entraînement. Pas de prétention sur les modèles propriétaires.
+
+## Fil rouge exécutable
+
+La planche P10 emploie un découpage de démonstration en douze cartes dans `03_referentiel_scientifique/exemples.json`. Leur concaténation reconstitue la question exacte. L’expérience générale de `science/experiences.py` découpe la même question suivant une autre règle, qui isole les espaces. Les deux découpages illustrent la dépendance au tokeniseur.
+
+Pour P38–P40, un préfixe déjà fourni est complété par deux sélections gloutonnes. Les effectifs des continuations sont des données pédagogiques inventées et déclarées avant leur normalisation. Le résultat n’est ni mesuré sur un GPT, ni présenté comme la vérité d’une réponse du modèle. L’arrêt au deuxième choix est fixé par le protocole, indépendamment de la ponctuation.
+
+```sh
+python 08_audit/trace_scientifique.py
+python 08_audit/test_mutations.py
+```
+
+Vérifications privées dans l’édition Manning 2025, ch. 2 §2.2–2.5 pour le découpage et l’aller-retour token/ID et ch. 3 pour le masque causal. Aucun texte ni fichier du livre ne figure dans la trace.

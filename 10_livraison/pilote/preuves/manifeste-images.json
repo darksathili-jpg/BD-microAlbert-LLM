@@ -119,20 +119,29 @@
     {
       "id": "P10C3",
       "fichier": "assets/P10C3.png",
+      "version_precedente": {
+        "source": "archives-imagegen/P10.png",
+        "lot": "P10-secours",
+        "extraction_xyxy": [
+          3,
+          546,
+          721,
+          1083
+        ],
+        "dimensions": [
+          718,
+          537
+        ],
+        "sha256": "28cd336b27b0ee2d56a96b7a522d74bd4fd75245b9b74373e53fc7bfc712526c",
+        "decision": "Retenu après contrôle interne"
+      },
       "dimensions": [
-        718,
-        537
+        1448,
+        1086
       ],
-      "sha256": "28cd336b27b0ee2d56a96b7a522d74bd4fd75245b9b74373e53fc7bfc712526c",
-      "decision": "Retenu après contrôle interne",
-      "source": "archives-imagegen/P10.png",
-      "lot": "P10-secours",
-      "extraction_xyxy": [
-        3,
-        546,
-        721,
-        1083
-      ]
+      "sha256": "2da895377ce51c32009dfbf53ef5643215aa21a2ecbcaa1650148dae0dd64a2d",
+      "source": "ImageGen · illustration individuelle reprise à partir du cadrage validé et des références originales",
+      "decision": "Retenue après inspection de la case dans le SVG lettré"
     },
     {
       "id": "P10C4",
@@ -191,20 +200,29 @@
     {
       "id": "P11C3",
       "fichier": "assets/P11C3.png",
+      "version_precedente": {
+        "source": "archives-imagegen/P11.png",
+        "lot": "P11-secours",
+        "extraction_xyxy": [
+          3,
+          546,
+          721,
+          1083
+        ],
+        "dimensions": [
+          718,
+          537
+        ],
+        "sha256": "db13c037195c1fe7c07511fa8854e2313058f7d2804e978a1fa4cbfd8cf8ea24",
+        "decision": "Retenu après contrôle interne"
+      },
       "dimensions": [
-        718,
-        537
+        1448,
+        1086
       ],
-      "sha256": "db13c037195c1fe7c07511fa8854e2313058f7d2804e978a1fa4cbfd8cf8ea24",
-      "decision": "Retenu après contrôle interne",
-      "source": "archives-imagegen/P11.png",
-      "lot": "P11-secours",
-      "extraction_xyxy": [
-        3,
-        546,
-        721,
-        1083
-      ]
+      "sha256": "207f7fd7254e3549626f3fbdb0cb1ab5f2826dbd0d88bedae07cca77a90bc0d7",
+      "source": "ImageGen · illustration individuelle reprise à partir du cadrage validé et des références originales",
+      "decision": "Retenue après inspection de la case dans le SVG lettré"
     },
     {
       "id": "P11C4",
@@ -263,20 +281,29 @@
     {
       "id": "P12C3",
       "fichier": "assets/P12C3.png",
+      "version_precedente": {
+        "source": "archives-imagegen/P12.png",
+        "lot": "P12-secours",
+        "extraction_xyxy": [
+          3,
+          546,
+          721,
+          1083
+        ],
+        "dimensions": [
+          718,
+          537
+        ],
+        "sha256": "70bd879c7240b782e40f3bd87022071c854b089e546c6a0728582487d8184d43",
+        "decision": "Retenu après contrôle interne"
+      },
       "dimensions": [
-        718,
-        537
+        1448,
+        1086
       ],
-      "sha256": "70bd879c7240b782e40f3bd87022071c854b089e546c6a0728582487d8184d43",
-      "decision": "Retenu après contrôle interne",
-      "source": "archives-imagegen/P12.png",
-      "lot": "P12-secours",
-      "extraction_xyxy": [
-        3,
-        546,
-        721,
-        1083
-      ]
+      "sha256": "241dac4bbc5ccfc419811030051b679329db030124a400678bb233261ef65ee8",
+      "source": "ImageGen · illustration individuelle reprise à partir du cadrage validé et des références originales",
+      "decision": "Retenue après inspection de la case dans le SVG lettré"
     },
     {
       "id": "P12C4",

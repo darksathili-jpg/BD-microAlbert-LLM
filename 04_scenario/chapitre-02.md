@@ -42,7 +42,7 @@ Objectif : Découvrir la cible suivante. Décor : Cartes papier dans une bibliot
 - **P07C3 — Lina :** Mais « jus » serait aussi possible.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Cartes papier dans une bibliothèque. Lina : met en évidence le résultat décrit.
 
-- **P07C4 — MicroAlbert :** Pendant l'entraînement causal, le token réellement suivant sert de cible.
+- **P07C4 — MicroAlbert :** Ici, « lait » est le morceau attendu. Pour un modèle causal, la cible est le token suivant réellement observé.
   - Plan moyen : conclusion et transition vers la suite. Cartes papier dans une bibliothèque. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 08 — Un corpus, deux habitudes

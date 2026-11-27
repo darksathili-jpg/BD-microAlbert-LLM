@@ -1,7 +1,7 @@
 {
   "provenance": "expériences pédagogiques originales, pas GPT réel",
   "tokenisation": {
-    "text": "En NSI, quel langage utilise-t-on ?",
+    "text": "En NSI, quel langage de programmation utilise-t-on principalement ?",
     "tokens": [
       "En",
       " ",
@@ -12,11 +12,17 @@
       " ",
       "langage",
       " ",
+      "de",
+      " ",
+      "programmation",
+      " ",
       "utilise",
       "-",
       "t",
       "-",
       "on",
+      " ",
+      "principalement",
       " ",
       "?"
     ],
@@ -27,11 +33,14 @@
       ",": 3,
       "quel": 4,
       "langage": 5,
-      "utilise": 6,
-      "-": 7,
-      "t": 8,
-      "on": 9,
-      "?": 10
+      "de": 6,
+      "programmation": 7,
+      "utilise": 8,
+      "-": 9,
+      "t": 10,
+      "on": 11,
+      "principalement": 12,
+      "?": 13
     },
     "ids": [
       0,
@@ -44,14 +53,20 @@
       5,
       1,
       6,
-      7,
-      8,
-      7,
-      9,
       1,
-      10
+      7,
+      1,
+      8,
+      9,
+      10,
+      9,
+      11,
+      1,
+      12,
+      1,
+      13
     ],
-    "decoded": "En NSI, quel langage utilise-t-on ?"
+    "decoded": "En NSI, quel langage de programmation utilise-t-on principalement ?"
   },
   "attention": {
     "q": [

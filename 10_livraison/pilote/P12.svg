@@ -9,10 +9,10 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P12C1" inkscape:groupmode="layer" inkscape:label="Dialogue P12C1">
-<rect x="39" y="19" width="810" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<rect x="39" y="19" width="769" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
 <path d="M 300 149 L 318 194 L 336 149" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="77" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Avec notre vocabulaire, encode « le</text>
-<text x="77" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">chat » : le, espace, chat.</text>
+<text x="77" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">À toi : encode « le chat » avec les</text>
+<text x="77" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">identifiants de notre table.</text>
 </g>
 </g>
 <g id="P12C2" transform="translate(1214,143)">
@@ -42,10 +42,10 @@
 <g id="diagramme-P12C3" inkscape:groupmode="layer" inkscape:label="Diagramme P12C3">
 <rect x="28" y="522" width="1050" height="222" rx="20" fill="#101c38" stroke="#29d9ff" stroke-width="3"/>
 <text x="52" y="574" fill="#fff7dc" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
-<rect x="52" y="596" width="362" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="68" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">1, 2, 3  →  le chat</text>
-<rect x="52" y="662" width="382" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="68" y="702" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">1, 2, 4  →  le chien</text>
+<rect x="52" y="596" width="346" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="64" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">1, 2, 3  →  le chat</text>
+<rect x="52" y="662" width="365" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="64" y="702" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">1, 2, 4  →  le chien</text>
 </g>
 </g>
 <g id="P12C4" transform="translate(1214,942)">

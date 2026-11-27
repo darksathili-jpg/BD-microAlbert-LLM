@@ -34,13 +34,13 @@ Objectif : Interpréter des distances simples. Décor : Carte 2D au sol.
 ## Page 15 — Un même token, deux contextes
 Objectif : Distinguer embedding initial et contexte. Décor : Deux scènes : rivière et établissement bancaire.
 
-- **P15C1 — Lina :** « banque » dans « banque de données » et « banque qui prête » !
+- **P15C1 — Lina :** « Pour stocker les fichiers, cette banque de données… » et « Pour emprunter, cette banque propose un prêt… »
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Deux scènes : rivière et établissement bancaire. Lina : présente la situation.
 
 - **P15C2 — VECTOR :** Si banque est un même token dans notre exemple, son identifiant donne le même embedding initial.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux scènes : rivière et établissement bancaire. VECTOR : réagit ou montre le mécanisme décrit.
 
-- **P15C3 — MicroAlbert :** Les couches du modèle le transforment ensuite selon le contexte disponible.
+- **P15C3 — MicroAlbert :** À la position de « banque », les couches peuvent utiliser les tokens précédents. Ils diffèrent dans les deux exemples.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux scènes : rivière et établissement bancaire. MicroAlbert : met en évidence le résultat décrit.
 
 - **P15C4 — Max :** Le vecteur initial n'est pas une définition de dictionnaire.

@@ -35,7 +35,7 @@ def train(w=8.0, eta=.1, steps=8):
     return trace
 
 def build():
-    texte='En NSI, quel langage utilise-t-on ?'
+    texte='En NSI, quel langage de programmation utilise-t-on principalement ?'
     vocab={t:i for i,t in enumerate(dict.fromkeys(tokens(texte)))}
     ids=encode(texte,vocab)
     # Vecteurs Q/K/V choisis pour illustrer une tête ; pas des poids d'un modèle entraîné.

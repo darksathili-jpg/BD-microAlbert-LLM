@@ -3,13 +3,13 @@
 ## Page 01 — La question impossible
 Objectif : Distinguer assistant et modèle. Décor : Lycée, écran de chat.
 
-- **P01C1 — Lina :** En NSI, quel langage utilise-t-on principalement ?
+- **P01C1 — Lina :** En NSI, quel langage de programmation utilise-t-on principalement ?
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Lycée, écran de chat. Lina : présente la situation.
 
 - **P01C2 — Max :** La machine a déjà préparé sa réponse, non ?
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Lycée, écran de chat. Max : réagit ou montre le mécanisme décrit.
 
-- **P01C3 — Une réponse apparaît à l'écran  :** On utilise principalement Python.
+- **P01C3 — Une réponse apparaît à l'écran  :** En NSI, on utilise principalement le langage Python.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Lycée, écran de chat. Une réponse apparaît à l'écran  : met en évidence le résultat décrit.
 
 - **P01C4 — MicroAlbert :** Et si nous suivions le trajet de ta question ?
@@ -39,7 +39,7 @@ Objectif : Séparer entraînement et utilisation. Décor : Deux portes, horloge 
 - **P03C2 — Max :** Il apprend donc pendant chaque conversation ?
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux portes, horloge ancienne et nouvelle. Max : réagit ou montre le mécanisme décrit.
 
-- **P03C3 — MicroAlbert :** Pas nécessairement. Pendant la génération ordinaire, ses paramètres restent fixes.
+- **P03C3 — MicroAlbert :** Pendant une réponse habituelle, non. Ses paramètres restent fixes.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux portes, horloge ancienne et nouvelle. MicroAlbert : met en évidence le résultat décrit.
 
 - **P03C4 — Lina :** Visitons d'abord le passé de la machine !

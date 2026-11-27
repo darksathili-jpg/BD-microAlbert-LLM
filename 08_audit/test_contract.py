@@ -41,5 +41,5 @@ class Contract(unittest.TestCase):
   for i,x in enumerate(d):
    self.assertTrue(all(0<=p<=1 for p in x["distribution"].values())); self.assertAlmostEqual(sum(x["distribution"].values()),1); self.assertIn(x["selected"],x["distribution"])
    if i: self.assertEqual(x["prefix"],d[i-1]["prefix"]+d[i-1]["selected"])
-  self.assertEqual(d[-1]["prefix"]+d[-1]["selected"],"On utilise principalement Python.")
+  self.assertEqual(d[-1]["prefix"]+d[-1]["selected"],"En NSI, on utilise principalement le langage Python.")
 if __name__=="__main__": unittest.main(verbosity=2)

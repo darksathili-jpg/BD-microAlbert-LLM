@@ -34,7 +34,7 @@ Objectif : Représenter des positions. Décor : Train avec index 0 à 4.
 ## Page 19 — Le mélange impossible
 Objectif : Tester une permutation. Décor : Rails bifurqués.
 
-- **P19C1 — Lina :** Si j'échange chat et chien, leurs identifiants restent les mêmes.
+- **P19C1 — Lina :** Dans notre jeu, si j’échange les cartes « chat » et « chien », elles gardent leurs identifiants.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Rails bifurqués. Lina : présente la situation.
 
 - **P19C2 — Max :** Mais leurs positions changent.
@@ -52,7 +52,7 @@ Objectif : Relier encodage et positions. Décor : Carte de l'usine.
 - **P20C1 — Max :** Texte, découpage, identifiants, vecteurs, positions.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Carte de l'usine. Max : présente la situation.
 
-- **P20C2 — Lina :** Jusque-là, nous n'avons généré aucun token de réponse.
+- **P20C2 — Lina :** Dans cette reconstitution, nous préparons encore la question. La génération vient ensuite.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Carte de l'usine. Lina : réagit ou montre le mécanisme décrit.
 
 - **P20C3 — MicroAlbert :** Bien vu. Nous préparons les données que les couches vont transformer.

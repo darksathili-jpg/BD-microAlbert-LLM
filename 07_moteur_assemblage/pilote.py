@@ -57,7 +57,8 @@ def wrap(value, px, available):
 def diagram(page, data):
     if page == 10:
         tokens = [s.replace(' ', '␠') for s in data['question_tokens']]
-        rows = [tokens[:5], tokens[5:]]
+        split = tokens.index("␠programmation") + 1
+        rows = [tokens[:split], tokens[split:]]
     elif page == 11:
         rows = [[f'{token.strip() or "espace"}  →  {id_}' for token, id_ in data['toy_vocab'].items()]]
     elif page == 12:
@@ -71,10 +72,10 @@ def diagram(page, data):
     for i, row in enumerate(rows):
         x = 52
         for card in row:
-            w = round(width(card, 38)) + 32
+            w = round(width(card, 37)) + 24
             y = 596 + i * 66
-            parts += [rect(x, y, w, 54, '#d9f7ff', 10), label(x + 16, y + 40, card, 38)]
-            x += w + 12
+            parts += [rect(x, y, w, 54, '#d9f7ff', 10), label(x + 12, y + 40, card, 37)]
+            x += w + 8
         assert x <= 1078
     return parts
 

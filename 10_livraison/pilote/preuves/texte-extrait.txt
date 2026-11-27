@@ -1,7 +1,7 @@
-                                                                                   CHAPITRE 3 · 09
-L'usine TOKEN                                                       TOKEN représente le tokeniseur.
+                                                                                    CHAPITRE 3 · 09
+L'usine TOKEN                                                        TOKEN représente le tokeniseur.
 
-                                               Un token est-il toujours un mot ?
+                                                Un token est-il toujours un mot ?
  Bienvenue ! Je découpe le texte
  selon les règles de mon
  tokeniseur.
@@ -9,52 +9,51 @@ L'usine TOKEN                                                       TOKEN repré
 
 
 
-                        Non, il peut           Alors deux tokeniseurs peuvent
-                        correspondre à un      découper diﬀéremment !
-                        mot, à une partie de
-                        mot ou à d'autres
-                        unités, dont des
-                        espaces.
-La phrase démontée                                                                         CHAPITRE 3 · 10
+                        Non. Il peut contenir   Alors deux tokeniseurs peuvent
+                        un mot, un morceau      découper diﬀéremment !
+                        de mot, un signe ou
+                        un espace.
+La phrase démontée                                                              CHAPITRE 3 · 10
 
-  Voici « En NSI, quel langage                             Voici un découpage pédagogique. Le
-  utilise-t-on principalement ? »                          symbole ␠ représente un espace.
-
-
-
-
-                               Chaque carte doit                         En recollant les cartes, on doit
-                               conserver tous les                        retrouver exactement le
-                               caractères, y compris les                 texte.
-                               espaces.
+  Voici « En NSI, quel langage de               Dans notre découpage ﬁctif, ␠
+  programmation utilise-t-on                    représente un espace.
+  principalement ? »
 
 
 
 
- Exemple pédagogique ﬁctif
- En   ␠NSI        ,    ␠quel    ␠langage
- ␠utilise    -t       -on   ␠principalement   ␠?
-Le dictionnaire des numéros                                                         CHAPITRE 3 · 11
-
- Chaque token du vocabulaire reçoit              Dans notre mini-vocabulaire, « chat » a
- un identiﬁant entier.                           l’identiﬁant 3 et « chien » l’identiﬁant 4.
-
-
-
-
-                  4 n'est pas plus chien que 3                         Exact. Un identiﬁant est
-                  n'est chat !                                         une étiquette, pas une
-                                                                       mesure du sens.
+                    Chaque carte doit                         En recollant nos cartes dans
+                    conserver tous les                        l’ordre, on retrouve le texte à
+                    caractères, y compris les                 l’identique.
+                    espaces.
 
 
 
 
  Exemple pédagogique ﬁctif
- le → 1   espace → 2   chat → 3   chien → 4
+ En ␠NSI , ␠quel ␠langage ␠de ␠programmation
+ ␠utilise -t -on ␠principalement ␠?
+Le dictionnaire des numéros                                                             CHAPITRE 3 · 11
+
+ Chaque token du vocabulaire reçoit                  Dans notre mini-vocabulaire, « chat » a
+ un identiﬁant entier.                               l’identiﬁant 3 et « chien » l’identiﬁant 4.
+
+
+
+
+                       Ces numéros servent juste à                         Exact. Un identiﬁant est
+                       retrouver les cartes !                              une étiquette, pas une
+                                                                           mesure du sens.
+
+
+
+
+ Exemple pédagogique ﬁctif
+ le → 1   espace → 2     chat → 3   chien → 4
 Le déﬁ de reconstruction                                                        CHAPITRE 3 · 12
 
-  Avec notre vocabulaire, encode « le                 1, 2, 3 !
-  chat » : le, espace, chat.
+  À toi : encode « le chat » avec les                 1, 2, 3 !
+  identiﬁants de notre table.
 
 
 

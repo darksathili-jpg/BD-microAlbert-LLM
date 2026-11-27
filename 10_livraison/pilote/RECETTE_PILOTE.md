@@ -17,13 +17,17 @@
 ## Revue page par page
 
 - **P09.** Les quatre locuteurs sont identifiables. Le robot introduit le découpage, Lina questionne, TOKEN montre des fragments de tailles différentes, Max compare deux mécanismes. La légende précise que TOKEN représente le tokeniseur.
-- **P10.** L’insertion de la carte, la démonstration de TOKEN, le relevé de Max et le rapprochement des deux cartes forment une suite. Dix cartes sont affichées dans l’ordre. Le signe ␠ est extrait du PDF sans perte. L’exemple est explicitement fictif.
+- **P10.** L’insertion de la carte, la démonstration de TOKEN, le relevé de Max et le rapprochement des deux cartes forment une suite. Douze cartes sont affichées dans l’ordre. Le signe ␠ est extrait du PDF sans perte. L’exemple est explicitement fictif.
 - **P11.** Armoire, deux cartes, comparaison et étiquette se suivent. Le mini-vocabulaire illustre quatre correspondances. Le terme « identifiant » a été harmonisé dans le dialogue de Max.
 - **P12.** Présentation des trois cartes, réponse de Lina, décodage et passage vers les vecteurs. Les deux exemples aller-retour sont cohérents avec le vocabulaire fictif.
 
 ## Défauts et limites ouvertes
 
-- **Résolution native.** Sept cases à 333 ppp et neuf à 165 ppp selon `pdfimages -list`. Les images les moins définies proviennent d’illustrations produites par groupes et séparées mécaniquement. L’export PNG à 300 ppp préserve la géométrie du composite. La résolution native mesurée figure case par case dans le dossier de preuves. Netteté physique non vérifiée.
+- **Résolution native.** Dix cases à 333 ppp et six à 165 ppp selon `pdfimages -list`. Les images les moins définies proviennent d’illustrations produites par groupes et séparées mécaniquement. L’export PNG à 300 ppp préserve la géométrie du composite. La résolution native mesurée figure case par case dans le dossier de preuves. Netteté physique non vérifiée.
 - **Remise.** Le dossier de sortie prescrit n’est pas monté dans l’environnement. La création échoue car la racine est en lecture seule. Les fichiers restent dans l’espace de travail. L’aperçu local donne accès au PDF, au comparatif et à l’archive dans le navigateur du Cloud.
 - **Imprimeur.** L’épreuve est hors fond perdu. Aucun tirage physique ni profil d’imprimeur n’a été vérifié.
 - **Navigateur.** Les deux premiers essais Chromium en ligne de commande n’ont pas produit de capture. Les contrôles de rendu à l’échelle sont faits depuis le PDF via MuPDF. L’aperçu local a été ouvert dans Chrome du Cloud.
+
+## Reprise V2
+
+Les 17 sources V2 ont été importées. Le pilote reprend la question complète, distingue le découpage fictif, explicite la table d’identifiants et transforme la dernière page en exercice. Les trois cases portant les schémas des pages 10 à 12 ont été reprises individuellement. Les quatre défauts injectés sont détectés. La relecture des 44 autres pages est consignée dans `docs/AUDIT-48.md`.
