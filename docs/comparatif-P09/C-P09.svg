@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="106" fill="#151d2b" font-family="DejaVu Sans" font-size="75" font-weight="bold" text-anchor="start">L&#x27;usine TOKEN</text>
+<text x="2320" y="72" fill="#151d2b" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="end">CHAPITRE 3  ·  09</text>
+<text x="2320" y="113" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="end">TOKEN représente le tokeniseur.</text>
+<g id="P09C1" transform="translate(80,143)">
+<clipPath id="clip-P09C1"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P09C1" inkscape:groupmode="layer" inkscape:label="Illustration P09C1" clip-path="url(#clip-P09C1)">
+<svg width="1106" height="774" viewBox="8 8 708 527" preserveAspectRatio="xMidYMid slice"><image width="1448" height="1086" xlink:href="C-art.png"/></svg>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P09C1" inkscape:groupmode="layer" inkscape:label="Dialogue P09C1">
+<rect x="38" y="70" width="853" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 154 200 L 172 345 L 190 200" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="76" y="122" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Bienvenue ! Je découpe le texte selon</text>
+<text x="76" y="171" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">les règles de mon tokeniseur.</text>
+</g>
+</g>
+<g id="P09C2" transform="translate(1214,143)">
+<clipPath id="clip-P09C2"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P09C2" inkscape:groupmode="layer" inkscape:label="Illustration P09C2" clip-path="url(#clip-P09C2)">
+<svg width="1106" height="774" viewBox="732 8 707 527" preserveAspectRatio="xMidYMid slice"><image width="1448" height="1086" xlink:href="C-art.png"/></svg>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P09C2" inkscape:groupmode="layer" inkscape:label="Dialogue P09C2">
+<rect x="35" y="16" width="748" height="85" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 337 97 L 355 122 L 373 97" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="73" y="68" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Un token est-il toujours un mot ?</text>
+</g>
+</g>
+<g id="P09C3" transform="translate(80,942)">
+<clipPath id="clip-P09C3"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P09C3" inkscape:groupmode="layer" inkscape:label="Illustration P09C3" clip-path="url(#clip-P09C3)">
+<svg width="1106" height="774" viewBox="8 551 708 527" preserveAspectRatio="xMidYMid slice"><image width="1448" height="1086" xlink:href="C-art.png"/></svg>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P09C3" inkscape:groupmode="layer" inkscape:label="Dialogue P09C3">
+<rect x="458" y="22" width="600" height="232" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 485 250 L 407 272 L 521 250" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="496" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Non, il peut correspondre</text>
+<text x="496" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">à un mot, à une partie de</text>
+<text x="496" y="172" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">mot ou à d&#x27;autres unités,</text>
+<text x="496" y="221" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">dont des espaces.</text>
+</g>
+<g id="diagramme-P09C3" inkscape:groupmode="layer" inkscape:label="Diagramme P09C3">
+</g>
+</g>
+<g id="P09C4" transform="translate(1214,942)">
+<clipPath id="clip-P09C4"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P09C4" inkscape:groupmode="layer" inkscape:label="Illustration P09C4" clip-path="url(#clip-P09C4)">
+<svg width="1106" height="774" viewBox="732 551 707 527" preserveAspectRatio="xMidYMid slice"><image width="1448" height="1086" xlink:href="C-art.png"/></svg>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P09C4" inkscape:groupmode="layer" inkscape:label="Dialogue P09C4">
+<rect x="342" y="16" width="725" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 369 146 L 323 163 L 405 146" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="380" y="68" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Alors deux tokeniseurs peuvent</text>
+<text x="380" y="117" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">découper différemment !</text>
+</g>
+</g>
+</svg>

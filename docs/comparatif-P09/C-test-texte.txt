@@ -1,0 +1,4 @@
+P09C1 — texte exact dans le SVG et le PDF
+P09C2 — texte exact dans le SVG et le PDF
+P09C3 — texte exact dans le SVG et le PDF
+P09C4 — texte exact dans le SVG et le PDF

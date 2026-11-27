@@ -1,4 +1,5 @@
 """Construire le lecteur statique et ses exemples à partir des sources du pilote."""
+import html
 import json
 from pathlib import Path
 import shutil
@@ -14,7 +15,7 @@ def lire(chemin):
 
 def main(sortie):
     sortie.mkdir(parents=True, exist_ok=True)
-    for fichier in ("index.html", "style.css", "lecteur.js", "guide.html"):
+    for fichier in ("index.html", "style.css", "lecteur.js", "comparatif.html"):
         shutil.copy2(ROOT / "site" / fichier, sortie)
     images = sortie / "pilote"
     images.mkdir(exist_ok=True)
@@ -38,9 +39,19 @@ def main(sortie):
     for page in pages:
         for case in page["panels"]:
             case["description"] = descriptions.get(case["id"], "")
-    (sortie / "donnees.json").write_text(
-        json.dumps({"pages": pages, "examples": exemples}, ensure_ascii=False), encoding="utf-8"
-    )
+    donnees = json.dumps({"pages": pages, "examples": exemples}, ensure_ascii=False)
+    (sortie / "donnees.js").write_text("const MICROALBERT = " + donnees + ";\n", encoding="utf-8")
+    guide = (ROOT / "site/guide.html").read_text(encoding="utf-8")
+    guide = guide.replace("@@QUESTION@@", html.escape(exemples["question"]))
+    for animal in ("chat", "chien"):
+        code = ", ".join(str(vocab[token]) for token in ("le", " ", animal))
+        guide = guide.replace(f"@@CODE_{animal.upper()}@@", code)
+    guide = guide.replace("@@CODE_ESPACE@@", str(vocab[" "]))
+    (sortie / "guide.html").write_text(guide, encoding="utf-8")
+    essais = sortie / "essais"
+    essais.mkdir(exist_ok=True)
+    for fichier in ("A-P09.png", "C-P09.png", "COMPARATIF.md"):
+        shutil.copy2(ROOT / "docs/comparatif-P09" / fichier, essais)
     (sortie / ".nojekyll").touch()
 
 

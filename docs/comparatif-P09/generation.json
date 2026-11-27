@@ -1,0 +1,24 @@
+{
+  "A": {
+    "p": "/workspace/generated_images/exec-fe2c0967-50cf-4329-8247-5553f9975f38.png",
+    "prompt": "Create one landscape 4:3 comic page newly illustrated from scratch for MicroAlbert, chapter tokens page 09. Respect original four attached visual references, especially R01/R02, and the final attached model sheet. Exactly 4 rectangle panels arranged as even 2 × 2 grid, nearly edge-to-edge, separated by thin rigorous straight white gutters. Continuous spacious original cel-shaded Franco-Belgian cartoon science-fiction factory, architectural cobalt, violet, turquoise and warm light. Match original graphic style, level of polish, costumes, ages and silhouettes, violet hoodie brown-haired freckled Lina, blue hoodie curly-haired glasses Max, and small white blue robot TOKEN. All panels must read clearly left to right with varied framing, expressive poses and depth. Top left: TOKEN blue-eyed friendly small round-headed robot left third of panel introduces a token-cutting conveyor with Lina and Max observing at far right. Top right: close up of Lina in left third actively holding a transparent cyan blank card, pondering a question, Max watches at far right. Bottom left: focus on TOKEN in left half holding up fragments of distinct sizes, industrial cutter right. Bottom right: Max is in left half pointing towards two similar conveyors side by side on right segmenting the same blank strip differently. Reserve clear negative space along the TOP 25% of each panel for top area bubbles and keep speaker's head below that clear area. Art surfaces may show blank glow. No faux text on walls, no watermark. Use the same palette and physical set throughout. Use beautifully legible editorial comic speech balloons with black lettering and cream white fill. Show one correctly anchored bubble in each panel. The exact text, in left-to-right top-to-bottom order, is: “Bienvenue ! Je découpe le texte selon les règles de mon tokeniseur.” / “Un token est-il toujours un mot ?” / “Non, il peut correspondre à un mot, à une partie de mot ou à d'autres unités, dont des espaces.” / “Alors deux tokeniseurs peuvent découper différemment !” The exact header title is “L’usine TOKEN”. No other labels or texts. Integrate the production layout and dialogue into the final raster page in this one generation.",
+    "seconds": 240.024
+  },
+  "C": {
+    "p": "/workspace/generated_images/exec-cd5b4055-5818-415c-af87-8eb01f4c8cb7.png",
+    "prompt": "Create one landscape 4:3 comic page newly illustrated from scratch for MicroAlbert, chapter tokens page 09. Respect original four attached visual references, especially R01/R02, and the final attached model sheet. Exactly 4 rectangle panels arranged as even 2 × 2 grid, nearly edge-to-edge, separated by thin rigorous straight white gutters. Continuous spacious original cel-shaded Franco-Belgian cartoon science-fiction factory, architectural cobalt, violet, turquoise and warm light. Match original graphic style, level of polish, costumes, ages and silhouettes, violet hoodie brown-haired freckled Lina, blue hoodie curly-haired glasses Max, and small white blue robot TOKEN. All panels must read clearly left to right with varied framing, expressive poses and depth. Top left: TOKEN blue-eyed friendly small round-headed robot left third of panel introduces a token-cutting conveyor with Lina and Max observing at far right. Top right: close up of Lina in left third actively holding a transparent cyan blank card, pondering a question, Max watches at far right. Bottom left: focus on TOKEN in left half holding up fragments of distinct sizes, industrial cutter right. Bottom right: Max is in left half pointing towards two similar conveyors side by side on right segmenting the same blank strip differently. Reserve clear negative space along the TOP 25% of each panel for top area bubbles and keep speaker's head below that clear area. Art surfaces may show blank glow. No faux text on walls, no watermark. Use the same palette and physical set throughout. The result is just the continuous professional four-panel full-page art in a rigid 2×2 grid with symmetrical straight separators at precisely x=50%, y=50%; no outer margins. DO NOT render any speech balloons, letters, text, titles, captions, glyphs, numbers, speech tails or placeholder frames; illustration must extend across the negative space toward the highest row of pixels. All four speakers have ample illustrative background headroom for later independently editable bubbles. This is the background layer for a hand-lettered editorial comic page.",
+    "seconds": 72.757
+  },
+  "reference_set": [
+    "R01-univers.png",
+    "R02-tokens.png",
+    "R03-vecteurs-attention.png",
+    "R04-generation.png",
+    "rotations.png"
+  ],
+  "B": {
+    "source": "10_livraison/pilote/P09.png",
+    "mode": "Quatre illustrations individuelles, puis composition et lettrage du pilote V1",
+    "duration_seconds": null
+  }
+}

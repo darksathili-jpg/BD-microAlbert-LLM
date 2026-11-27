@@ -12,4 +12,4 @@ python site/preparer.py dist
 python -m http.server --directory dist
 ```
 
-Consulter la revue scientifique et la recette indépendante dans `docs/`.
+Consulter la [revue scientifique](docs/REVUE-SCIENTIFIQUE.md), la [recette indépendante](docs/RECETTE-INDEPENDANTE.md) et le [comparatif A/B/C](docs/comparatif-P09/COMPARATIF.md).

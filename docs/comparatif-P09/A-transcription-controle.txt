@@ -1,0 +1,7 @@
+A — relecture visuelle manuelle à 100 % ; les quatre répliques correspondent au storyboard.
+P09C1 Bienvenue ! Je découpe le texte selon les règles de mon tokeniseur.
+P09C2 Un token est-il toujours un mot ?
+P09C3 Non, il peut correspondre à un mot, à une partie de mot ou à d’autres unités, dont des espaces.
+P09C4 Alors deux tokeniseurs peuvent découper différemment !
+En-tête intégré : « MicroAlbert — L’usine TOKEN ».
+Aucune erreur conceptuelle observée sur cette planche.

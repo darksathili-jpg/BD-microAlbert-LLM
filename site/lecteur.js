@@ -8,6 +8,7 @@ const plein = document.querySelector("#plein");
 function afficher() {
   const choix = page.selectedOptions[0];
   planche.src = `pilote/P${page.value}.png`;
+  document.querySelector("#png").href = planche.src;
   planche.alt = `Planche ${choix.textContent}. Transcription ci-dessous.`;
   prev.disabled = page.selectedIndex === 0;
   next.disabled = page.selectedIndex === page.length - 1;
@@ -29,25 +30,42 @@ document.addEventListener("keydown", event => {
 });
 document.querySelector("#zoom").addEventListener("change", event => planche.style.setProperty("--zoom", `${event.target.value}%`));
 document.querySelector("#mode").addEventListener("change", event => document.body.dataset.mode = event.target.value);
-if (document.fullscreenEnabled) {
-  plein.hidden = false;
-  plein.addEventListener("click", async () => {
-    try {
-      if (document.fullscreenElement) await document.exitFullscreen();
-      else await lecture.requestFullscreen();
-    } catch {
-      document.querySelector("#etat").textContent = "Le plein écran est indisponible.";
-    }
-  });
-  document.addEventListener("fullscreenchange", () => {
-    plein.textContent = document.fullscreenElement ? "Quitter le plein écran" : "Plein écran";
-  });
+function actualiserPleinEcran() {
+  const ouvert = Boolean(document.fullscreenElement) || lecture.classList.contains("plein-cadre");
+  plein.textContent = ouvert ? "Quitter le plein écran" : "Plein écran";
+  plein.setAttribute("aria-pressed", String(ouvert));
 }
+function basculerPleinCadre(ouvert) {
+  lecture.classList.toggle("plein-cadre", ouvert);
+  for (const section of document.querySelectorAll("body > header, main > :not(#lecteur)")) {
+    section.inert = ouvert;
+  }
+  actualiserPleinEcran();
+}
+plein.hidden = false;
+plein.addEventListener("click", async () => {
+  if (document.fullscreenElement) {
+    await document.exitFullscreen();
+  } else if (lecture.classList.contains("plein-cadre")) {
+    basculerPleinCadre(false);
+  } else {
+    try {
+      await lecture.requestFullscreen();
+    } catch {
+      basculerPleinCadre(true);
+    }
+    actualiserPleinEcran();
+  }
+});
+document.addEventListener("fullscreenchange", actualiserPleinEcran);
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && lecture.classList.contains("plein-cadre")) {
+    basculerPleinCadre(false);
+    plein.focus();
+  }
+});
 document.querySelector('a[href="#transcription"]').addEventListener("click", () => document.querySelector("#transcription").open = true);
-async function charger() {
-  const response = await fetch("donnees.json");
-  if (!response.ok) throw new Error("Données indisponibles");
-  const data = await response.json();
+function charger(data) {
   const texte = document.querySelector("#texte");
   for (const plan of data.pages) {
     const titre = document.createElement("h3");
@@ -84,8 +102,4 @@ async function charger() {
   });
 }
 afficher();
-charger().catch(() => {
-  document.querySelector("#texte").textContent = "Transcription temporairement indisponible. Consultez le PDF.";
-  document.querySelector("#cartes").disabled = true;
-  document.querySelector("#decode button").disabled = true;
-});
+charger(MICROALBERT);
