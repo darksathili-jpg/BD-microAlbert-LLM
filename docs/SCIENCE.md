@@ -1,0 +1,10 @@
+# Socle scientifique commun
+Sebastian Raschka, Build a Large Language Model (From Scratch), Manning, 2025 (pagination imprimée). Ch. 1 §1.3, 1.6 : entraînement, GPT ; ch. 2 §2.2–2.8 : tokenisation, IDs, BPE, fenêtres, embeddings, positions ; ch. 3 §3.3–3.6 : Q/K/V, attention causale ; ch. 4 §4.5–4.7 : blocs GPT, logits et génération ; ch. 5 §5.1–5.3 : perte, validation, entraînement, température et top-k ; ch. 7 §7.1–7.8 : adaptation aux instructions et évaluation. Ch. 6 : classification (extension facultative). Figures 1.8, 2.19, 4.15, 5.15 : références conceptuelles, ne pas copier graphiquement.
+Code amont https://github.com/rasbt/LLMs-from-scratch (Apache-2.0 : vérifier licence au commit retenu, conserver notices et signaler modifications). PDF protégé, exclu de Git. Les exemples de cette archive sont originaux et simplifiés, pas les résultats d'un GPT réel. L'architecture GPT-2 n'est pas universelle. Un modèle de langage n'est pas un moteur de recherche ; une application peut lui fournir des outils et un contexte externe.
+
+## Invariants
+- Vocabulaire stable, IDs entiers, espaces et accents conservés lors d'un aller-retour sur le domaine choisi. Les valeurs de tokeniseurs réels doivent venir d'un appel réel identifié (version, encodage).
+- Embedding initial = table de vecteurs ; position selon architecture ; représentations contextualisées distinctes.
+- Attention causale : aucun accès aux positions futures ; softmax des scores masqués, somme des poids = 1 hors dropout, somme pondérée des V. Ne pas assimiler poids à explication causale humaine.
+- Sortie = logits, softmax = probabilités de tokens, non probabilités de vérité ; génération avec paramètres fixes et contexte étendu jusqu'à arrêt. Préentraînement par cibles décalées ; gradient modifie paramètres pendant entraînement uniquement dans l'expérience.
+- SFT adapte le modèle à des exemples d'instructions/réponses, n'est pas à lui seul l'ensemble du post-entraînement. Pas de prétention sur les modèles propriétaires.

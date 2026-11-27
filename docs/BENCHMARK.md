@@ -1,0 +1,8 @@
+# Banc d'essai : une page commune (P10, tokens)
+Utiliser mêmes dialogues, exemples, références et format 4:3. Commencer par mesurer l'existant B. Produire A (planche complète lettrée) et C (planche complète avec réserves de bulles, calques éditables). B = illustrations séparées + assemblage. Une tentative par approche, une retouche ciblée maximum pour les meilleures ; dans le budget explicitement autorisé. En cas de capacité absente, noter non testée. Si proche, tester sur une seconde page à schémas denses.
+
+## Evaluation indépendante
+Noter chaque dimension de 0 (absent) à 5 (excellent) avec observations et chemins de preuves : art 25, pédagogie 25, science 20, personnages 15, lisibilité 10, efficacité 5. Score = somme(note/5 × pondération). Consigner appels, temps observé, coût mesuré si accessible (sinon inconnu), réutilisation et facilité de correction. Comparer PNG final, pas les dessins bruts. Seuil proposé 85/100, aucune dimension qualitative sous 4, aucun défaut bloquant. Bloquants : erreur scientifique, texte illisible, bulles manquantes, personnage incohérent, planche non assemblée, contenu non éditable sans solution de correction, droits incertains. En l'absence de candidat acceptable, diagnostiquer et corriger avant d'élargir.
+
+## Recette
+Inspection à taille réelle et zoom, comparaison côte à côte avec R02, lecture dans l'ordre, exactitude des tokens et espaces, bulles reliées au locuteur, chevauchements, débordements, polices, résolution native effective (pas simple métadonnée DPI), transcription. Vérifier que les exportations correspondent aux sources. Montrer en premier 4 PNG et PDF ; rapport ensuite. Ne pas prétendre avoir imprimé si ce n'est pas fait.

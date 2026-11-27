@@ -1,2 +1,9 @@
 __pycache__/
 dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+private/
+Build-a-large-language-models.pdf
+node_modules/

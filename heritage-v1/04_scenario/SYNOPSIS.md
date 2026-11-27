@@ -1,0 +1,4 @@
+# Synopsis
+Lina pose une question à une IA en classe. MicroAlbert miniaturise les deux élèves pour explorer les mécanismes d'un modèle causal. Ils visitent d'abord le corpus puis la chaîne de représentation et de transformation, découvrent pourquoi les paramètres doivent être entraînés et reviennent au moment de la génération. Le modèle répond à la question initiale ; un faux certificat met ensuite leur esprit critique à l'épreuve. Le retour au lycée ouvre le tome suivant.
+
+Les dialogues sont fournis pour 192 cases. Les indications de cadrage sont des briefs initiaux ; les thumbnails et le découpage visuel détaillé sont à produire au P3, en préservant les dialogues et le contenu des calques. Les pages 9–12 constituent le pilote recommandé. Les chapitres Markdown sont des vues générées de la source JSON.

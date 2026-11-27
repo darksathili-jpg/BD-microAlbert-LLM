@@ -1,0 +1,14 @@
+test_assets (test_studio.Studio.test_assets) ... ok
+test_bigram (test_studio.Studio.test_bigram) ... ok
+test_causal (test_studio.Studio.test_causal) ... ok
+test_future_invariance (test_studio.Studio.test_future_invariance) ... ok
+test_gradient (test_studio.Studio.test_gradient) ... ok
+test_roundtrip (test_studio.Studio.test_roundtrip) ... ok
+test_softmax (test_studio.Studio.test_softmax) ... ok
+test_temperature (test_studio.Studio.test_temperature) ... ok
+test_v1_preserved (test_studio.Studio.test_v1_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.102s
+
+OK

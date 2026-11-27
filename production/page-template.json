@@ -1,0 +1,20 @@
+{
+  "id": "SNT-P10",
+  "status": "draft",
+  "references": [
+    "R02"
+  ],
+  "science_refs": [
+    "Raschka §2.2–2.5"
+  ],
+  "method": null,
+  "panels": [],
+  "editable_source": null,
+  "render_png": null,
+  "transcript": null,
+  "review": {
+    "blocking_defects": [],
+    "score": null,
+    "evidence": []
+  }
+}

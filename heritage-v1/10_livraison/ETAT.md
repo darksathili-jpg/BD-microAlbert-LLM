@@ -1,0 +1,2 @@
+# État des livrables
+Disponibles : quatre PNG intacts, scénario, storyboard initial, briefs, données numériques, tests, charte, spécifications et guide initial. À produire : model sheets, couverture définitive, thumbnails, 192 illustrations, lettrage, album 48 pages, PDF, lecteur et laboratoires, recette finale, publication. Les fichiers de production ne doivent pas être remplacés par des fichiers vides ou des maquettes trompeuses.

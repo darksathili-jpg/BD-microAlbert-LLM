@@ -1,0 +1,19 @@
+{
+  "phase": "pilot_benchmark_pending",
+  "pilot_approved": false,
+  "pages_final_verified": 0,
+  "volumes": {
+    "snt": {
+      "target_pages": 48,
+      "scenario": "heritage-v1"
+    },
+    "premiere": {
+      "target_pages": null
+    },
+    "terminale": {
+      "target_pages": null
+    }
+  },
+  "capabilities": "to_probe",
+  "publication": "not_configured"
+}
