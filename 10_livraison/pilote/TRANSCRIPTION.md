@@ -19,16 +19,16 @@ Le petit robot TOKEN représente le tokeniseur dans cette histoire.
 
 ## 11 — Le dictionnaire des numéros
 
-- **TOKEN** — Chaque token du vocabulaire reçoit un identifiant entier.
-- **Max** — Dans notre mini-vocabulaire, « chat » a l’identifiant 3 et « chien » l’identifiant 4.
-- **Lina** — Ces numéros servent juste à retrouver les cartes !
-  - Exemple pédagogique fictif. « le » → 1, espace → 2, « chat » → 3, « chien » → 4.
-- **MicroAlbert** — Exact. Un identifiant est une étiquette, pas une mesure du sens.
+- **TOKEN** — Chaque carte de notre question reçoit un identifiant entier, tiré du vocabulaire.
+- **Max** — Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !
+- **Lina** — On fait pareil pour les douze cartes, sans changer leur ordre.
+  - Exemple pédagogique fictif. En → 12 | ␠NSI → 47 | , → 8 | ␠quel → 21 | ␠langage → 36 | ␠de → 5 | ␠programmation → 73 | ␠utilise → 29 | -t → 51 | -on → 52 | ␠principalement → 84 | ␠? → 9.
+- **MicroAlbert** — Un identifiant est une étiquette, pas une mesure du sens.
 
 ## 12 — Le défi de reconstruction
 
-- **TOKEN** — À toi : encode « le chat » avec les identifiants de notre table.
-- **Lina** — 1, 2, 3 !
-- **Max** — Je décode 1, 2, 4 : « le chien ».
-  - Exemple pédagogique fictif. 1, 2, 3 → « le chat ». 1, 2, 4 → « le chien ».
-- **MicroAlbert** — Les identifiants sont prêts à entrer dans le modèle.
+- **TOKEN** — Encode la question de Lina avec les identifiants de la page précédente.
+- **Lina** — Voilà les douze identifiants, dans le bon ordre !
+- **Max** — Je décode les douze numéros : je retrouve exactement ta question !
+  - Exemple pédagogique fictif. [12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9] → « En NSI, quel langage de programmation utilise-t-on principalement ? ».
+- **MicroAlbert** — Notre question est maintenant une suite d’entiers, prête à entrer dans le modèle.

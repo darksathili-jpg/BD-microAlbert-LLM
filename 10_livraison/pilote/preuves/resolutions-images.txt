@@ -4,15 +4,15 @@ page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-pp
    1     1 image    1448  1086  rgb     3   8  image  yes       20  0   333   333 4096K  89%
    1     2 image    1448  1086  rgb     3   8  image  yes       23  0   333   333 4191K  91%
    1     3 image    1448  1086  rgb     3   8  image  yes       26  0   333   333 4159K  90%
-   2     4 image    1448  1086  rgb     3   8  image  yes       69  0   333   333 4230K  92%
-   2     5 image    1448  1086  rgb     3   8  image  yes       72  0   333   333 4139K  90%
-   2     6 image    1448  1086  rgb     3   8  image  yes       75  0   333   333 2743K  60%
-   2     7 image     718   537  rgb     3   8  image  yes       78  0   165   165  982K  87%
-   3     8 image     718   537  rgb     3   8  image  yes      132  0   165   165  996K  88%
-   3     9 image     718   537  rgb     3   8  image  yes      135  0   165   165  975K  86%
-   3    10 image    1448  1086  rgb     3   8  image  yes      138  0   333   333 2625K  57%
-   3    11 image     718   537  rgb     3   8  image  yes      141  0   165   165  895K  79%
-   4    12 image     718   537  rgb     3   8  image  yes      189  0   165   165  981K  87%
-   4    13 image     718   537  rgb     3   8  image  yes      192  0   165   165 1004K  89%
-   4    14 image    1448  1086  rgb     3   8  image  yes      195  0   333   333 2465K  54%
-   4    15 image    1448  1086  rgb     3   8  image  yes      198  0   333   333 4144K  90%
+   2     4 image    1448  1086  rgb     3   8  image  yes       70  0   333   333 4230K  92%
+   2     5 image    1448  1086  rgb     3   8  image  yes       73  0   333   333 4139K  90%
+   2     6 image    1448  1086  rgb     3   8  image  yes       76  0   333   333 2743K  60%
+   2     7 image     718   537  rgb     3   8  image  yes       79  0   165   165  982K  87%
+   3     8 image     718   537  rgb     3   8  image  yes      141  0   165   165  996K  88%
+   3     9 image     718   537  rgb     3   8  image  yes      144  0   165   165  975K  86%
+   3    10 image    1448  1086  rgb     3   8  image  yes      147  0   333   333 2625K  57%
+   3    11 image     718   537  rgb     3   8  image  yes      150  0   165   165  895K  79%
+   4    12 image     718   537  rgb     3   8  image  yes      210  0   165   165  981K  87%
+   4    13 image     718   537  rgb     3   8  image  yes      213  0   165   165 1004K  89%
+   4    14 image    1448  1086  rgb     3   8  image  yes      216  0   333   333 2465K  54%
+   4    15 image    1448  1086  rgb     3   8  image  yes      219  0   333   333 4144K  90%

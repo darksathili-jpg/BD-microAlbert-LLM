@@ -54,14 +54,65 @@ def wrap(value, px, available):
     return lines
 
 
+def surface_text(x, y, angle, lines, size, *, color="#e3fbff", bezel=False):
+    """Lettrage posé sur une surface déjà dessinée, en coordonnées de case."""
+    out = [f'<g transform="translate({x},{y}) rotate({angle})">']
+    if bezel:
+        w = round(max(width(line, size + 1) for line in lines)) + 24
+        out.append(rect(-w / 2, -size * .75, w, size * 1.55, '#123453', 8, '#46b9e6', 2))
+    line_height = size + 8
+    for i, line in enumerate(lines):
+        baseline = size * .34 + (i - (len(lines) - 1) / 2) * line_height
+        out.append(label(0, baseline, line, size, color=color, weight="bold", anchor="middle"))
+    return [*out, '</g>']
+
+
+def inscriptions(panel, data):
+    vocab = data["question_vocab"]
+    ids = data["question_ids"]
+    if panel == "P10C1":
+        return surface_text(470, 671, -5, ["TEXTE"], 19, color="#123453")
+    if panel == "P10C3":
+        return surface_text(590, 460, -1, [data["question_tokens"][0]], 40)
+    if panel == "P10C4":
+        split = data["question_tokens"].index(" utilise")
+        left, right = data["question_tokens"][split:split + 2]
+        return [
+            *surface_text(525, 483, 4, [left.replace(" ", "␠")], 41, color="#123453"),
+            *surface_text(796, 483, 4, [right], 43, color="#123453"),
+        ]
+    if panel == "P11C2":
+        return [
+            *surface_text(574, 464, -12, ["En", str(vocab["En"])], 42, color="#122f54"),
+            *surface_text(848, 471, 12, ["␠NSI", str(vocab[" NSI"])], 42, color="#122f54"),
+        ]
+    if panel == "P11C3":
+        return [
+            *surface_text(614, 269, 0, ["En", str(vocab["En"])], 42),
+            *surface_text(895, 269, 0, ["␠NSI", str(vocab[" NSI"])], 42),
+        ]
+    if panel == "P12C2":
+        labels = [" · ".join(map(str, ids[i:i + 4])) for i in (0, 4, 8)]
+        return [
+            *surface_text(294, 682, -4, [labels[0]], 30, bezel=True),
+            *surface_text(587, 723, 0, [labels[1]], 29, bezel=True),
+            *surface_text(901, 670, -2, [labels[2]], 30, bezel=True),
+        ]
+    if panel == "P12C3":
+        return surface_text(928, 390, -5, ["DÉCODER"], 34)
+    return []
+
+
 def diagram(page, data):
     if page == 10:
-        tokens = [s.replace(' ', '␠') for s in data['question_tokens']]
+        tokens = [s.replace(" ", "␠") for s in data["question_tokens"]]
         split = tokens.index("␠programmation") + 1
         rows = [tokens[:split], tokens[split:]]
+        title_y, first_row, gap = 590, 606, 66
     elif page == 11:
         cards = [f'{t.replace(" ", "␠")} → {data["question_vocab"][t]}' for t in data["question_tokens"]]
         rows = [cards[:5], cards[5:9], cards[9:]]
+        title_y, first_row, gap = 554, 568, 57
     elif page == 12:
         ids = data["question_ids"]
         reverse = {i: t for t, i in data["question_vocab"].items()}
@@ -69,21 +120,25 @@ def diagram(page, data):
         assert decoded == data["question"]
         first, second = decoded.split(" utilise", 1)
         rows = [[", ".join(map(str, ids))], [first], ["utilise" + second]]
+        title_y, first_row, gap = 542, 556, 60
     else:
         return []
-    compact = page in (11, 12)
-    font = 29 if compact else 37
-    start = 482 if compact else 522
-    parts = [rect(28, start, 1050, 744-start, '#101c38', 20, '#29d9ff', 3),
-             label(52, start+45, 'Exemple pédagogique fictif', 35 if compact else 39, color=CREAM, weight='bold')]
+
+    # La façade bleu nuit fait partie du dessin. Ne pas la recouvrir d'un cartouche.
+    parts = [label(40, title_y, 'Exemple pédagogique fictif', 36, color=CREAM, weight='bold')]
     for i, row in enumerate(rows):
-        x = 52
+        x = 40
+        y = first_row + i * gap
         for card in row:
-            w = round(width(card, font)) + 24
-            y = start+66+i*(59 if compact else 66)
-            parts += [rect(x, y, w, 49 if compact else 54, '#d9f7ff', 10), label(x + 12, y + (35 if compact else 40), card, font)]
+            w = round(width(card, 36)) + 24
+            if page == 12:
+                parts.append(label(x + 13, y + 34, card, 36, color='#e3fbff'))
+                parts.append(rect(x, y + 47, 1024, 2, '#3877a8'))
+            else:
+                parts += [rect(x, y, w, 49, '#d9f7ff', 8, '#63dcff', 2),
+                          label(x + 12, y + 36, card, 36)]
             x += w + 8
-        assert x <= 1078, (page, row, x)
+        assert x <= 1086, (page, row, x)
     return parts
 
 
@@ -115,6 +170,10 @@ def compose(page, data, output, draft, placements):
         else:
             raise FileNotFoundError(asset)
         parts += ['</g>', rect(0, 0, 1106, 774, 'none', 8, BLACK, 5)]
+        labels = inscriptions(id_, data)
+        if labels:
+            parts += [f'<g id="inscriptions-{id_}" inkscape:groupmode="layer" '
+                      f'inkscape:label="Inscriptions {id_}">', *labels, '</g>']
         parts += [f'<g id="dialogue-{id_}" inkscape:groupmode="layer" inkscape:label="Dialogue {id_}">']
         placement = placements.get(id_, {})
         lines = wrap(panel['text'], DIALOGUE_SIZE, placement.get('width', 712))

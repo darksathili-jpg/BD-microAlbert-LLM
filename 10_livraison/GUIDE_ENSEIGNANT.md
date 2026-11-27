@@ -12,17 +12,17 @@ Défi : 4 cartes : dort, dort, dort, mange. Donner la fréquence de dort.
 Correction : 3/4 = 75 %, fréquence observée et non probabilité universelle.
 
 ## Chapitre 3 — Tokens
-Défi : Encoder le chat et décoder 1,2,4 avec le vocabulaire V1.
+Défi : Encoder puis décoder les douze cartes de la question de Lina, avec la table fictive P11.
 
-Correction : 1,2,3 ; le chien. Le découpage dépend du tokeniseur.
+Correction : 12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9 donne « En NSI, quel langage de programmation utilise-t-on principalement ? ». ␠ représente un espace.
 
 ## Chapitre 4 — Vecteurs
-Défi : Sur la carte fictive, chat (1,2), chien (2,2), voiture (8,1). Qui est le plus proche de chat ?
+Défi : Sur la carte fictive, « En » (1,2), « ␠NSI » (2,2) et « , » (8,1). Quel point est le plus proche de « En » ?
 
-Correction : chien ; ces coordonnées sont fictives.
+Correction : « ␠NSI ». Ces coordonnées sont fictives.
 
 ## Chapitre 5 — Positions
-Défi : Échanger chat et chien dans Le chien suit le chat. Que change-t-on ?
+Défi : Échanger les cartes « ␠langage » et « ␠programmation » (positions 4 et 6). Que change-t-on ?
 
 Correction : Les positions changent ; la phrase change de sens.
 
@@ -37,7 +37,7 @@ Défi : Ordonner représentation, blocs, scores, probabilités.
 Correction : Représentation → blocs → scores → probabilités.
 
 ## Chapitre 8 — Perte
-Défi : La cible est dort. La perte diminue-t-elle quand sa probabilité passe de 0,25 à 0,75 ?
+Défi : La cible observée dans l’exemple d’entraînement est « ␠Python ». La perte diminue-t-elle quand sa probabilité passe de 0,25 à 0,75 ?
 
 Correction : Oui : environ 1,39 à 0,29.
 

@@ -18,8 +18,8 @@
 
 - **P09.** Les quatre locuteurs sont identifiables. Le robot introduit le découpage, Lina questionne, TOKEN montre des fragments de tailles différentes, Max compare deux mécanismes. La légende précise que TOKEN représente le tokeniseur.
 - **P10.** L’insertion de la carte, la démonstration de TOKEN, le relevé de Max et le rapprochement des deux cartes forment une suite. Douze cartes sont affichées dans l’ordre. Le signe ␠ est extrait du PDF sans perte. L’exemple est explicitement fictif.
-- **P11.** Armoire, deux cartes, comparaison et étiquette se suivent. Le mini-vocabulaire illustre quatre correspondances. Le terme « identifiant » a été harmonisé dans le dialogue de Max.
-- **P12.** Présentation des trois cartes, réponse de Lina, décodage et passage vers les vecteurs. Les deux exemples aller-retour sont cohérents avec le vocabulaire fictif.
+- **P11.** Armoire, deux cartes, comparaison et étiquette se suivent. Max montre les cartes « En » et « ␠NSI » avec leurs identifiants. La console présente les douze correspondances de la question.
+- **P12.** La console de Lina affiche les douze identifiants dans l’ordre. Celle de Max restitue la question exacte à partir du même vocabulaire fictif.
 
 ## Défauts et limites ouvertes
 

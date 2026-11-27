@@ -1,20 +1,20 @@
 # Chapitre 08 — La machine qui se trompe
 
 ## Page 29 — La prédiction ratée
-Objectif : Distinguer cible et prédiction. Décor : Table de quatre cartes.
+Objectif : Distinguer cible et prédiction. Décor : Banc d’entraînement, deux cartes de continuation et carte cible.
 
-- **P29C1 — GRADIENT :** Dans un exemple du corpus, après « le chat », la cible est « dort ».
-  - Plan large ou demi-ensemble : situer l’action et le locuteur. Table de quatre cartes. GRADIENT : présente la situation.
+- **P29C1 — GRADIENT :** Reprenons un exemple fictif d’entraînement. Après « En NSI, on utilise principalement le langage », le token observé est « ␠Python ».
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : présente la situation.
 
-- **P29C2 — Max :** Notre modèle miniature donne 0,25 à dort et 0,75 à mange.
-  - Plan rapproché : réaction ou manipulation concrète du locuteur. Table de quatre cartes. Max : réagit ou montre le mécanisme décrit.
+- **P29C2 — Max :** Dans cette distribution fictive d’entraînement, « ␠Python » reçoit 25 % et « ␠Java » 75 %.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Banc d’entraînement, deux cartes de continuation et carte cible. Max : réagit ou montre le mécanisme décrit.
 
-- **P29C3 — Lina :** La cible est bien dort même si mange est plus probable.
-  - Insert sur la démonstration, avec locuteur visible si nécessaire. Table de quatre cartes. Lina : met en évidence le résultat décrit.
-  - Calque : Distribution dort 0,25, mange 0,75 ; cible dort.
+- **P29C3 — Lina :** La cible observée reste « ␠Python », même si le modèle donne plus de chances à « ␠Java ».
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Banc d’entraînement, deux cartes de continuation et carte cible. Lina : met en évidence le résultat décrit.
+  - Calque : Exemple fictif d’entraînement, distinct de la génération P38. Afficher training_question_example : préfixe, deux probabilités, cible observée et espace initial ␠.
 
 - **P29C4 — GRADIENT :** Il faut une mesure de l'erreur, appelée perte.
-  - Plan moyen : conclusion et transition vers la suite. Table de quatre cartes. GRADIENT : conclut ou amorce la scène suivante.
+  - Plan moyen : conclusion et transition vers la suite. Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : conclut ou amorce la scène suivante.
 
 ## Page 30 — Le compteur de perte
 Objectif : Relier probabilité cible et perte. Décor : Deux jauges.

@@ -40,7 +40,7 @@ Objectif : Décrire la génération autorégressive. Décor : Anneau de cartes.
 - **P39C2 — MicroAlbert :** Le modèle calcule une nouvelle distribution pour le token suivant.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Anneau de cartes. MicroAlbert : réagit ou montre le mécanisme décrit.
 
-- **P39C3 — Lina :** Notre exemple propose un point à 80 % et « et » à 20 %.
+- **P39C3 — Lina :** Notre exemple donne 80 % au point et 20 % à « ␠et ».
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Anneau de cartes. Lina : met en évidence le résultat décrit.
   - Calque : Exemple pédagogique fictif. Tokens : . (80 %), ␠et (20 %). ␠ représente un espace. Le point ne signifie pas forcément arrêt.
 
@@ -53,7 +53,7 @@ Objectif : Restituer la chaîne de traitement. Décor : Retour à l'écran de ch
 - **P40C1 — Lina :** La réponse affichée est « En NSI, on utilise principalement le langage Python. »
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Retour à l'écran de chat. Lina : présente la situation.
 
-- **P40C2 — Max :** Notre démonstration a choisi des tokens successifs pour compléter la réponse, comme Max l’avait proposé.
+- **P40C2 — Max :** On a choisi deux tokens pour compléter le préfixe. La réponse prend forme au fil des choix.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Retour à l'écran de chat. Max : réagit ou montre le mécanisme décrit.
 
 - **P40C3 — MicroAlbert :** Les systèmes réels peuvent aussi limiter la longueur, émettre un token de fin ou utiliser des outils.

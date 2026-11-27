@@ -3,7 +3,7 @@
 ## Page 05 — La bibliothèque
 Objectif : Comprendre un corpus. Décor : Bibliothèque de documents fictifs.
 
-- **P05C1 — Max :** Des livres, du code, des articles…
+- **P05C1 — Max :** Des livres, du code, des articles… Toutes ces sources peuvent servir à l’entraînement ?
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Bibliothèque de documents fictifs. Max : présente la situation.
 
 - **P05C2 — MicroAlbert :** Un corpus d'entraînement est un ensemble de données sélectionnées pour entraîner un modèle.
@@ -16,19 +16,20 @@ Objectif : Comprendre un corpus. Décor : Bibliothèque de documents fictifs.
   - Plan moyen : conclusion et transition vers la suite. Bibliothèque de documents fictifs. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 06 — Le tri des données
-Objectif : Identifier qualité, droits et biais. Décor : Convoyeur de documents avec étiquettes.
+Objectif : Identifier qualité, droits et biais. Décor : Convoyeur de documents et de photos fictifs.
 
-- **P06C1 — Lina :** Ce document contient une adresse privée !
-  - Plan large ou demi-ensemble : situer l’action et le locuteur. Convoyeur de documents avec étiquettes. Lina : présente la situation.
+- **P06C1 — Lina :** Cette photo montre une adresse privée. On ne peut pas la traiter comme un document anodin !
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Convoyeur de documents et de photos fictifs. Lina : présente la situation.
 
-- **P06C2 — MicroAlbert :** Les données doivent être traitées avec précaution : qualité, droits, vie privée.
-  - Plan rapproché : réaction ou manipulation concrète du locuteur. Convoyeur de documents avec étiquettes. MicroAlbert : réagit ou montre le mécanisme décrit.
+- **P06C2 — MicroAlbert :** Une photo est faite de pixels. Même sans texte saisi, elle peut révéler des informations personnelles.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Convoyeur de documents et de photos fictifs. MicroAlbert : réagit ou montre le mécanisme décrit.
+  - Calque : Agrandir une zone neutre d’une photo fictive en grille de pixels RVB. Masquer entièrement l’adresse. Les pixels de la photo et les tokens textuels sont des unités distinctes.
 
 - **P06C3 — Max :** Et si les textes contiennent des préjugés ?
-  - Insert sur la démonstration, avec locuteur visible si nécessaire. Convoyeur de documents avec étiquettes. Max : met en évidence le résultat décrit.
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Convoyeur de documents et de photos fictifs. Max : met en évidence le résultat décrit.
 
-- **P06C4 — MicroAlbert :** Le modèle peut en reproduire. Le tri réduit certains risques sans les supprimer.
-  - Plan moyen : conclusion et transition vers la suite. Convoyeur de documents avec étiquettes. MicroAlbert : conclut ou amorce la scène suivante.
+- **P06C4 — MicroAlbert :** Oui, les données peuvent transmettre des biais. Le tri et le filtrage réduisent certains risques.
+  - Plan moyen : conclusion et transition vers la suite. Convoyeur de documents et de photos fictifs. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 07 — Le jeu de la phrase cachée
 Objectif : Découvrir la cible suivante. Décor : Cartes papier dans une bibliothèque.

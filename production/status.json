@@ -1,11 +1,11 @@
 {
-  "phase": "pilot_rejected_sources_corrected_exports_pending",
+  "phase": "pilot_corrected_exports_verified_awaiting_review",
   "pilot_approved": false,
-  "pages_final_verified": 0,
+  "pages_final_verified": 4,
   "volumes": {
     "snt": {
       "target_pages": 48,
-      "scenario": "heritage-v1"
+      "scenario": "05_storyboard/planches.json"
     },
     "premiere": {
       "target_pages": null

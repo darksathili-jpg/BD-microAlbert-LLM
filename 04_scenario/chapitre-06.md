@@ -6,12 +6,12 @@ Objectif : Comprendre la limite causale. Décor : Ponts lumineux entre cartes.
 - **P21C1 — ATTENTION :** Pour un modèle causal, chaque position peut consulter sa propre position et les précédentes.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Ponts lumineux entre cartes. ATTENTION : présente la situation.
 
-- **P21C2 — Lina :** Dans « Le chat boit son lait », lait peut consulter chat et boit.
+- **P21C2 — Lina :** Dans ma question, « ␠langage » vient après « ␠NSI ». Il peut donc consulter « ␠NSI ».
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Ponts lumineux entre cartes. Lina : réagit ou montre le mécanisme décrit.
 
-- **P21C3 — Max :** Mais boit ne peut pas consulter lait, qui est après lui.
+- **P21C3 — Max :** « ␠NSI » arrive plus tôt : il ne peut pas consulter « ␠langage ».
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.
-  - Calque : Découpage fictif. Exemples de liens depuis « lait » vers « chat » et « boit », et boucle vers « lait ». Aucun lien de « boit » vers « lait ».
+  - Calque : Utiliser question_tokens et leurs indices. Flèches d’exemple de la requête 4 (␠langage) vers la clé 1 (␠NSI) et vers elle-même. La requête 1 vers la clé 4 est masquée. Le schéma illustre des liens autorisés, sans prétendre montrer tous les liens ni leurs poids.
 
 - **P21C4 — MicroAlbert :** Exact ! Les futurs tokens sont masqués.
   - Plan moyen : conclusion et transition vers la suite. Ponts lumineux entre cartes. MicroAlbert : conclut ou amorce la scène suivante.
@@ -27,7 +27,7 @@ Objectif : Comprendre intuitivement trois transformations. Décor : Trois pupitr
 
 - **P22C3 — ATTENTION :** Oui. Les poids issus de ces scores servent à combiner les valeurs V autorisées.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Trois pupitres Q K V. ATTENTION : met en évidence le résultat décrit.
-  - Calque : Q et K → scores → poids ; poids et V → combinaison. Pas de futur.
+  - Calque : Vecteurs Q et K → scores → masque causal → softmax → poids. Combiner les valeurs V autorisées avec ces poids.
 
 - **P22C4 — Lina :** Ces nombres viennent de transformations apprises, pas de questions formulées en français.
   - Plan moyen : conclusion et transition vers la suite. Trois pupitres Q K V. Lina : conclut ou amorce la scène suivante.
@@ -45,21 +45,21 @@ Objectif : Calculer une somme pondérée. Décor : Balance numérique.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Balance numérique. Max : met en évidence le résultat décrit.
   - Calque : 0,25 × 2 + 0,75 × 6 = 5.
 
-- **P23C4 — MicroAlbert :** Dans un modèle, ces valeurs sont des vecteurs. Notre exemple utilise des nombres seuls.
+- **P23C4 — MicroAlbert :** On retrouve des moyennes pondérées en informatique embarquée, par exemple pour lisser des mesures de capteur. Ici, le modèle combine des vecteurs.
   - Plan moyen : conclusion et transition vers la suite. Balance numérique. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 24 — La porte interdite
 Objectif : Vérifier le masque. Décor : Grille triangulaire de quatre positions.
 
-- **P24C1 — Max :** J'essaie d'ouvrir un pont de la position 1 vers la position 3.
+- **P24C1 — Max :** Sur les quatre premières cartes de ta question, j’essaie un pont de la position 1 vers la position 3.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Grille triangulaire de quatre positions. Max : présente la situation.
 
 - **P24C2 — ATTENTION :** Refus : 3 est dans le futur de 1.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Grille triangulaire de quatre positions. ATTENTION : réagit ou montre le mécanisme décrit.
 
-- **P24C3 — Lina :** La position 3 peut consulter 0, 1, 2 et 3.
+- **P24C3 — Lina :** « ␠quel » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Grille triangulaire de quatre positions. Lina : met en évidence le résultat décrit.
-  - Calque : Matrice causale 4×4, lignes requêtes, colonnes clés, 1 autorisé, 0 masqué.
+  - Calque : Extrait des quatre premières cartes de question_tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.
 
 - **P24C4 — MicroAlbert :** Un poids d'attention n'est ni une preuve de vérité ni une explication complète du modèle.
   - Plan moyen : conclusion et transition vers la suite. Grille triangulaire de quatre positions. MicroAlbert : conclut ou amorce la scène suivante.

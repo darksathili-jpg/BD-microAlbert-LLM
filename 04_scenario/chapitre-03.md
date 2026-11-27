@@ -34,31 +34,31 @@ Objectif : Lire une segmentation réversible. Décor : Convoyeur de cartes.
 ## Page 11 — Le dictionnaire des numéros
 Objectif : Associer identifiants et tokens. Décor : Armoire de cases numérotées.
 
-- **P11C1 — TOKEN :** Chaque token du vocabulaire reçoit un identifiant entier.
+- **P11C1 — TOKEN :** Chaque carte de notre question reçoit un identifiant entier, tiré du vocabulaire.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Armoire de cases numérotées. TOKEN : présente la situation.
 
-- **P11C2 — Max :** Dans notre mini-vocabulaire, « chat » a l’identifiant 3 et « chien » l’identifiant 4.
-  - Plan rapproché : réaction ou manipulation concrète du locuteur. Armoire de cases numérotées. Max : réagit ou montre le mécanisme décrit.
+- **P11C2 — Max :** Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Max montre les deux cartes En (12) et ␠NSI (47) ; inscrire les deux associations sur les cartes ou dans leur proximité immédiate.
 
-- **P11C3 — Lina :** Ces numéros servent juste à retrouver les cartes !
+- **P11C3 — Lina :** On fait pareil pour les douze cartes, sans changer leur ordre.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Armoire de cases numérotées. Lina : met en évidence le résultat décrit.
-  - Calque : Mini-vocabulaire le=1, espace=2, chat=3, chien=4.
+  - Calque : Afficher les 12 couples token-identifiant de question_vocab, dans l’ordre de question_tokens ; ␠ représente un espace.
 
-- **P11C4 — MicroAlbert :** Exact. Un identifiant est une étiquette, pas une mesure du sens.
+- **P11C4 — MicroAlbert :** Un identifiant est une étiquette, pas une mesure du sens.
   - Plan moyen : conclusion et transition vers la suite. Armoire de cases numérotées. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 12 — Le défi de reconstruction
 Objectif : Encoder et décoder. Décor : Console et cartes détachables.
 
-- **P12C1 — TOKEN :** À toi : encode « le chat » avec les identifiants de notre table.
+- **P12C1 — TOKEN :** Encode la question de Lina avec les identifiants de la page précédente.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Console et cartes détachables. TOKEN : présente la situation.
 
-- **P12C2 — Lina :** 1, 2, 3 !
-  - Plan rapproché : réaction ou manipulation concrète du locuteur. Console et cartes détachables. Lina : réagit ou montre le mécanisme décrit.
+- **P12C2 — Lina :** Voilà les douze identifiants, dans le bon ordre !
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Lina valide la séquence d’identifiants de la question, dans son ordre initial.
 
-- **P12C3 — Max :** Je décode 1, 2, 4 : « le chien ».
-  - Insert sur la démonstration, avec locuteur visible si nécessaire. Console et cartes détachables. Max : met en évidence le résultat décrit.
-  - Calque : [1,2,3] → le chat ; [1,2,4] → le chien.
+- **P12C3 — Max :** Je décode les douze numéros : je retrouve exactement ta question !
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Max actionne la console : afficher la séquence d’entiers puis le texte original reconstruit.
+  - Calque : Afficher question_ids dans l’ordre, puis reconstruire exactement question en utilisant question_vocab.
 
-- **P12C4 — MicroAlbert :** Les identifiants sont prêts à entrer dans le modèle.
+- **P12C4 — MicroAlbert :** Notre question est maintenant une suite d’entiers, prête à entrer dans le modèle.
   - Plan moyen : conclusion et transition vers la suite. Console et cartes détachables. MicroAlbert : conclut ou amorce la scène suivante.

@@ -184,5 +184,28 @@
     52,
     84,
     9
-  ]
+  ],
+  "question_embeddings_2d": {
+    "En": [
+      1,
+      2
+    ],
+    " NSI": [
+      2,
+      2
+    ],
+    ",": [
+      8,
+      1
+    ]
+  },
+  "training_question_example": {
+    "prefix": "En NSI, on utilise principalement le langage",
+    "target": " Python",
+    "distribution": {
+      " Python": 0.25,
+      " Java": 0.75
+    },
+    "provenance": "Distribution illustrative d’entraînement distincte de la simulation de génération."
+  }
 }

@@ -9,10 +9,10 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P12C1" inkscape:groupmode="layer" inkscape:label="Dialogue P12C1">
-<rect x="39" y="19" width="769" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<rect x="39" y="19" width="810" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
 <path d="M 300 149 L 318 194 L 336 149" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="77" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">À toi : encode « le chat » avec les</text>
-<text x="77" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">identifiants de notre table.</text>
+<text x="77" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Encode la question de Lina avec les</text>
+<text x="77" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">identifiants de la page précédente.</text>
 </g>
 </g>
 <g id="P12C2" transform="translate(1214,143)">
@@ -21,10 +21,25 @@
 <image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P12C2.png"/>
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="inscriptions-P12C2" inkscape:groupmode="layer" inkscape:label="Inscriptions P12C2">
+<g transform="translate(294,682) rotate(-4)">
+<rect x="-125.5" y="-22.5" width="251" height="46.5" rx="8" fill="#123453" stroke="#46b9e6" stroke-width="2"/>
+<text x="0" y="10.200000000000001" fill="#e3fbff" font-family="DejaVu Sans" font-size="30" font-weight="bold" text-anchor="middle">12 · 47 · 8 · 21</text>
+</g>
+<g transform="translate(587,723) rotate(0)">
+<rect x="-121.5" y="-21.75" width="243" height="44.95" rx="8" fill="#123453" stroke="#46b9e6" stroke-width="2"/>
+<text x="0" y="9.860000000000001" fill="#e3fbff" font-family="DejaVu Sans" font-size="29" font-weight="bold" text-anchor="middle">36 · 5 · 73 · 29</text>
+</g>
+<g transform="translate(901,670) rotate(-2)">
+<rect x="-125.5" y="-22.5" width="251" height="46.5" rx="8" fill="#123453" stroke="#46b9e6" stroke-width="2"/>
+<text x="0" y="10.200000000000001" fill="#e3fbff" font-family="DejaVu Sans" font-size="30" font-weight="bold" text-anchor="middle">51 · 52 · 84 · 9</text>
+</g>
+</g>
 <g id="dialogue-P12C2" inkscape:groupmode="layer" inkscape:label="Dialogue P12C2">
-<rect x="184" y="20" width="236" height="85" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 299 101 L 317 155 L 335 101" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="222" y="72" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">1, 2, 3 !</text>
+<rect x="184" y="20" width="750" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 299 150 L 317 190 L 335 150" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="222" y="72" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Voilà les douze identifiants, dans</text>
+<text x="222" y="121" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">le bon ordre !</text>
 </g>
 </g>
 <g id="P12C3" transform="translate(80,942)">
@@ -33,19 +48,26 @@
 <image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P12C3.png"/>
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="inscriptions-P12C3" inkscape:groupmode="layer" inkscape:label="Inscriptions P12C3">
+<g transform="translate(928,390) rotate(-5)">
+<text x="0" y="11.56" fill="#e3fbff" font-family="DejaVu Sans" font-size="34" font-weight="bold" text-anchor="middle">DÉCODER</text>
+</g>
+</g>
 <g id="dialogue-P12C3" inkscape:groupmode="layer" inkscape:label="Dialogue P12C3">
-<rect x="413" y="25" width="534" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 440 155 L 400 170 L 476 155" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="451" y="77" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Je décode 1, 2, 4 : « le</text>
-<text x="451" y="126" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">chien ».</text>
+<rect x="413" y="25" width="595" height="183" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 416 155 L 400 170 L 416 185" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="451" y="77" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Je décode les douze</text>
+<text x="451" y="126" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">numéros : je retrouve</text>
+<text x="451" y="175" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">exactement ta question !</text>
 </g>
 <g id="diagramme-P12C3" inkscape:groupmode="layer" inkscape:label="Diagramme P12C3">
-<rect x="28" y="522" width="1050" height="222" rx="20" fill="#101c38" stroke="#29d9ff" stroke-width="3"/>
-<text x="52" y="574" fill="#fff7dc" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
-<rect x="52" y="596" width="346" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="64" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">1, 2, 3  →  le chat</text>
-<rect x="52" y="662" width="365" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
-<text x="64" y="702" fill="#151d2b" font-family="DejaVu Sans" font-size="37" font-weight="normal" text-anchor="start">1, 2, 4  →  le chien</text>
+<text x="40" y="542" fill="#fff7dc" font-family="DejaVu Sans" font-size="36" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
+<text x="53" y="590" fill="#e3fbff" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9</text>
+<rect x="40" y="603" width="1024" height="2" rx="0" fill="#3877a8" stroke="none" stroke-width="0"/>
+<text x="53" y="650" fill="#e3fbff" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">En NSI, quel langage de programmation</text>
+<rect x="40" y="663" width="1024" height="2" rx="0" fill="#3877a8" stroke="none" stroke-width="0"/>
+<text x="53" y="710" fill="#e3fbff" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">utilise-t-on principalement ?</text>
+<rect x="40" y="723" width="1024" height="2" rx="0" fill="#3877a8" stroke="none" stroke-width="0"/>
 </g>
 </g>
 <g id="P12C4" transform="translate(1214,942)">
@@ -55,10 +77,11 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P12C4" inkscape:groupmode="layer" inkscape:label="Dialogue P12C4">
-<rect x="66" y="72" width="784" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 397 202 L 415 280 L 433 202" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="104" y="124" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Les identifiants sont prêts à entrer</text>
-<text x="104" y="173" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">dans le modèle.</text>
+<rect x="66" y="72" width="795" height="183" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 397 251 L 415 280 L 433 251" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="104" y="124" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Notre question est maintenant une</text>
+<text x="104" y="173" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">suite d’entiers, prête à entrer dans</text>
+<text x="104" y="222" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">le modèle.</text>
 </g>
 </g>
 </svg>

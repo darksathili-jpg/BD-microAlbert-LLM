@@ -1,4 +1,4 @@
 /workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P09.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 8.28819MiB 0.000u 0:00.000
-/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P10.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 6.99002MiB 0.000u 0:00.000
-/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P11.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 5.5332MiB 0.000u 0:00.000
-/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P12.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 6.48652MiB 0.000u 0:00.000
+/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P10.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 7.12962MiB 0.000u 0:00.000
+/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P11.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 5.53432MiB 0.000u 0:00.000
+/workspace/work/BD-microAlbert-LLM/10_livraison/pilote/P12.png PNG 2835x2126 2835x2126+0+0 8-bit sRGB 6.3431MiB 0.000u 0:00.000

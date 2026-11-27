@@ -65,10 +65,10 @@
       {
         "id": "P02C2",
         "speaker": "MicroAlbert",
-        "text": "Le chat est une interface. Le modèle est un programme qui calcule des suites de tokens.",
+        "text": "Le chat est l’interface côté client. Ici, le serveur reçoit la question et lance le modèle.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Laboratoire, portail miniature. MicroAlbert : réagit ou montre le mécanisme décrit.",
-        "overlay": "",
+        "overlay": "Montrer client → requête via Internet → serveur qui prépare le contexte et lance le modèle. Les paquets réseau et les tokens sont deux découpages distincts.",
         "art_status": "A_GENERER"
       },
       {
@@ -83,7 +83,7 @@
       {
         "id": "P02C4",
         "speaker": "MicroAlbert",
-        "text": "Oui. Aujourd'hui, nous étudions le modèle de langage lui-même.",
+        "text": "Oui. Miniaturisons-nous : nous allons suivre ce que le modèle fait de ta question.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Laboratoire, portail miniature. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -194,7 +194,7 @@
       {
         "id": "P05C1",
         "speaker": "Max",
-        "text": "Des livres, du code, des articles…",
+        "text": "Des livres, du code, des articles… Toutes ces sources peuvent servir à l’entraînement ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Bibliothèque de documents fictifs. Max : présente la situation.",
         "overlay": "",
@@ -235,24 +235,24 @@
     "chapter_title": "La bibliothèque gigantesque",
     "title": "Le tri des données",
     "objective": "Identifier qualité, droits et biais",
-    "setting": "Convoyeur de documents avec étiquettes",
+    "setting": "Convoyeur de documents et de photos fictifs",
     "panels": [
       {
         "id": "P06C1",
         "speaker": "Lina",
-        "text": "Ce document contient une adresse privée !",
+        "text": "Cette photo montre une adresse privée. On ne peut pas la traiter comme un document anodin !",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Convoyeur de documents avec étiquettes. Lina : présente la situation.",
+        "action": "Convoyeur de documents et de photos fictifs. Lina : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P06C2",
         "speaker": "MicroAlbert",
-        "text": "Les données doivent être traitées avec précaution : qualité, droits, vie privée.",
+        "text": "Une photo est faite de pixels. Même sans texte saisi, elle peut révéler des informations personnelles.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Convoyeur de documents avec étiquettes. MicroAlbert : réagit ou montre le mécanisme décrit.",
-        "overlay": "",
+        "action": "Convoyeur de documents et de photos fictifs. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "Agrandir une zone neutre d’une photo fictive en grille de pixels RVB. Masquer entièrement l’adresse. Les pixels de la photo et les tokens textuels sont des unités distinctes.",
         "art_status": "A_GENERER"
       },
       {
@@ -260,16 +260,16 @@
         "speaker": "Max",
         "text": "Et si les textes contiennent des préjugés ?",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Convoyeur de documents avec étiquettes. Max : met en évidence le résultat décrit.",
+        "action": "Convoyeur de documents et de photos fictifs. Max : met en évidence le résultat décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P06C4",
         "speaker": "MicroAlbert",
-        "text": "Le modèle peut en reproduire. Le tri réduit certains risques sans les supprimer.",
+        "text": "Oui, les données peuvent transmettre des biais. Le tri et le filtrage réduisent certains risques.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Convoyeur de documents avec étiquettes. MicroAlbert : conclut ou amorce la scène suivante.",
+        "action": "Convoyeur de documents et de photos fictifs. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -562,7 +562,7 @@
       {
         "id": "P13C1",
         "speaker": "VECTOR",
-        "text": "Un identifiant me permet de récupérer une liste de nombres dans une table apprise.",
+        "text": "Notre carte « En » porte l’identifiant 12. Je prends son vecteur dans la table du modèle.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Salle des coordonnées lumineuses. VECTOR : présente la situation.",
         "overlay": "",
@@ -571,7 +571,7 @@
       {
         "id": "P13C2",
         "speaker": "Max",
-        "text": "Pour chat, deux nombres suffisent ?",
+        "text": "Notre dessin n’utilise que deux nombres par vecteur ?",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Salle des coordonnées lumineuses. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -580,16 +580,16 @@
       {
         "id": "P13C3",
         "speaker": "VECTOR",
-        "text": "Pour notre dessin, oui. Les vrais modèles utilisent des vecteurs beaucoup plus longs.",
+        "text": "Oui. Dans cette démonstration, la carte « En » a pour vecteur (1 ; 2). En pratique, on utilise souvent bien plus de nombres.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Salle des coordonnées lumineuses. VECTOR : met en évidence le résultat décrit.",
-        "overlay": "",
+        "overlay": "Table d’embeddings fictifs. Utiliser question_vocab pour l’identifiant du token En et question_embeddings_2d pour son vecteur. La table ne montre qu’un extrait.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P13C4",
         "speaker": "Lina",
-        "text": "Chaque token possède donc une représentation numérique de départ.",
+        "text": "Le vecteur de départ s’appelle un embedding. Il donne une liste de nombres au modèle.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Salle des coordonnées lumineuses. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -608,7 +608,7 @@
       {
         "id": "P14C1",
         "speaker": "VECTOR",
-        "text": "Plaçons chat en (1 ; 2), chien en (2 ; 2), voiture en (8 ; 1).",
+        "text": "Plaçons trois cartes de ta question : « En » en (1 ; 2), « ␠NSI » en (2 ; 2) et « , » en (8 ; 1).",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Carte 2D au sol. VECTOR : présente la situation.",
         "overlay": "",
@@ -617,7 +617,7 @@
       {
         "id": "P14C2",
         "speaker": "Lina",
-        "text": "Chat et chien sont proches sur cette carte fictive.",
+        "text": "Sur cette grille, « En » est près de « ␠NSI ». C’est comme lire les coordonnées d’un point sur une carte.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Carte 2D au sol. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -626,16 +626,16 @@
       {
         "id": "P14C3",
         "speaker": "Max",
-        "text": "La proximité reflète parfois des régularités apprises.",
+        "text": "Les coordonnées sont inventées ici. Dans un modèle, une proximité peut refléter des régularités apprises.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Carte 2D au sol. Max : met en évidence le résultat décrit.",
-        "overlay": "Carte 2D : chat (1,2), chien (2,2), voiture (8,1).",
+        "overlay": "Carte fictive à échelle uniforme des vecteurs de question_embeddings_2d. Afficher les tokens exacts, remplacer les espaces initiaux par ␠ et ajouter la légende.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P14C4",
         "speaker": "MicroAlbert",
-        "text": "Mais les axes ne portent pas forcément un sens humain précis.",
+        "text": "Les axes d’un embedding représentent des dimensions numériques. Ici, ils ne désignent ni latitude ni longitude.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Carte 2D au sol. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -649,41 +649,41 @@
     "chapter_title": "La galaxie des vecteurs",
     "title": "Un même token, deux contextes",
     "objective": "Distinguer embedding initial et contexte",
-    "setting": "Deux scènes : rivière et établissement bancaire",
+    "setting": "Deux bandes de cartes, préfixes distincts et même token virgule",
     "panels": [
       {
         "id": "P15C1",
         "speaker": "Lina",
-        "text": "« Pour stocker les fichiers, cette banque de données… » et « Pour emprunter, cette banque propose un prêt… »",
+        "text": "Pour la même virgule, prenons deux débuts : « En NSI, » et « En seconde, ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Deux scènes : rivière et établissement bancaire. Lina : présente la situation.",
+        "action": "Deux bandes de cartes, préfixes distincts et même token virgule. Lina : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P15C2",
         "speaker": "VECTOR",
-        "text": "Si banque est un même token dans notre exemple, son identifiant donne le même embedding initial.",
+        "text": "Si notre tokeniseur donne le même identifiant à la virgule, son embedding de départ est le même.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Deux scènes : rivière et établissement bancaire. VECTOR : réagit ou montre le mécanisme décrit.",
+        "action": "Deux bandes de cartes, préfixes distincts et même token virgule. VECTOR : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P15C3",
         "speaker": "MicroAlbert",
-        "text": "À la position de « banque », les couches peuvent utiliser les tokens précédents. Ils diffèrent dans les deux exemples.",
+        "text": "À la position de la virgule, les couches peuvent utiliser les tokens précédents. Ils diffèrent dans les deux exemples.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Deux scènes : rivière et établissement bancaire. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "",
+        "action": "Deux bandes de cartes, préfixes distincts et même token virgule. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Comparer les préfixes « En NSI, » et « En seconde, ». Montrer la même carte virgule et son identifiant canonique sur les deux rails. Mettre en évidence les tokens qui précèdent la virgule, sans en faire des sorties calculées.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P15C4",
         "speaker": "Max",
-        "text": "Le vecteur initial n'est pas une définition de dictionnaire.",
+        "text": "Donc le même token peut finir avec des représentations différentes selon ce qui précède.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Deux scènes : rivière et établissement bancaire. Max : conclut ou amorce la scène suivante.",
+        "action": "Deux bandes de cartes, préfixes distincts et même token virgule. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -700,7 +700,7 @@
       {
         "id": "P16C1",
         "speaker": "VECTOR",
-        "text": "Quelle distance horizontale sépare chat et chien ?",
+        "text": "Quel écart horizontal sépare « En » et « ␠NSI » sur notre carte ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Grille, carnet. VECTOR : présente la situation.",
         "overlay": "",
@@ -718,16 +718,16 @@
       {
         "id": "P16C3",
         "speaker": "Lina",
-        "text": "Et voiture est plus loin de chat sur notre dessin.",
+        "text": "Et la virgule est plus loin de « En » sur notre carte.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Grille, carnet. Lina : met en évidence le résultat décrit.",
-        "overlay": "Grille avec échelle uniforme ; distance horizontale = 1.",
+        "overlay": "Réutiliser la carte question_embeddings_2d. Calculer l’écart horizontal entre En et ␠NSI en soustrayant les abscisses.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P16C4",
         "speaker": "MicroAlbert",
-        "text": "Ce sont des coordonnées inventées, pas des embeddings extraits d'un LLM.",
+        "text": "Ces distances comparent nos vecteurs fictifs. Les coordonnées d’un vrai modèle sont apprises.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Grille, carnet. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -741,24 +741,24 @@
     "chapter_title": "Le secret de l’ordre",
     "title": "Le train des tokens",
     "objective": "Comprendre l'ordre",
-    "setting": "Deux trains de cartes",
+    "setting": "Deux trains de cartes, question canonique et permutation",
     "panels": [
       {
         "id": "P17C1",
         "speaker": "Max",
-        "text": "« Le chien suit le chat » et « Le chat suit le chien » ont les mêmes mots !",
+        "text": "Dans ma question, « ␠langage » passe avant « ␠programmation ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Deux trains de cartes. Max : présente la situation.",
+        "action": "Deux trains de cartes, question canonique et permutation. Max : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P17C2",
         "speaker": "Lina",
-        "text": "Mais les deux phrases ne racontent pas la même chose.",
+        "text": "Si on échange ces deux cartes, on lit « quel programmation de langage… ». L’ordre compte !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Deux trains de cartes. Lina : réagit ou montre le mécanisme décrit.",
-        "overlay": "",
+        "action": "Deux trains de cartes, question canonique et permutation. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "Afficher les cartes question_tokens dans l’ordre canonique, puis toutes dans le même ordre sauf échange des éléments d’index 4 et 6. ␠ rend les espaces visibles.",
         "art_status": "A_GENERER"
       },
       {
@@ -766,7 +766,7 @@
         "speaker": "MicroAlbert",
         "text": "L'ordre est essentiel. Le modèle reçoit une information de position.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Deux trains de cartes. MicroAlbert : met en évidence le résultat décrit.",
+        "action": "Deux trains de cartes, question canonique et permutation. MicroAlbert : met en évidence le résultat décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
@@ -775,7 +775,7 @@
         "speaker": "VECTOR",
         "text": "Numérotons les places sur notre train.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Deux trains de cartes. VECTOR : conclut ou amorce la scène suivante.",
+        "action": "Deux trains de cartes, question canonique et permutation. VECTOR : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -787,23 +787,23 @@
     "chapter_title": "Le secret de l’ordre",
     "title": "Les places numérotées",
     "objective": "Représenter des positions",
-    "setting": "Train avec index 0 à 4",
+    "setting": "Train avec douze positions numérotées de 0 à 11",
     "panels": [
       {
         "id": "P18C1",
         "speaker": "VECTOR",
-        "text": "La première place porte 0, la suivante 1, puis 2…",
+        "text": "« En » occupe la place 0. « ␠NSI » occupe la place 1. Puis vient la virgule, place 2.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Train avec index 0 à 4. VECTOR : présente la situation.",
+        "action": "Train avec douze positions numérotées de 0 à 11. VECTOR : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P18C2",
         "speaker": "Max",
-        "text": "Ces numéros sont différents des identifiants des tokens.",
+        "text": "La place de « En » est 0, mais son identifiant est 12.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Train avec index 0 à 4. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Train avec douze positions numérotées de 0 à 11. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
@@ -812,16 +812,16 @@
         "speaker": "MicroAlbert",
         "text": "Les architectures utilisent divers mécanismes pour représenter les positions.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Train avec index 0 à 4. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Indices de position 0 à 4 ; unités de mots fictives.",
+        "action": "Train avec douze positions numérotées de 0 à 11. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Construire le train en numérotant question_tokens à partir de 0. Mettre les positions et question_ids sur deux lignes séparées. La dernière position est 11.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P18C4",
         "speaker": "Lina",
-        "text": "Notre numérotation illustre le principe, pas une recette universelle.",
+        "text": "Ce train montre les douze positions de notre exemple.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Train avec index 0 à 4. Lina : conclut ou amorce la scène suivante.",
+        "action": "Train avec douze positions numérotées de 0 à 11. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -838,7 +838,7 @@
       {
         "id": "P19C1",
         "speaker": "Lina",
-        "text": "Dans notre jeu, si j’échange les cartes « chat » et « chien », elles gardent leurs identifiants.",
+        "text": "Dans notre jeu, « ␠langage » et « ␠programmation » gardent leurs identifiants quand on les échange.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Rails bifurqués. Lina : présente la situation.",
         "overlay": "",
@@ -847,10 +847,10 @@
       {
         "id": "P19C2",
         "speaker": "Max",
-        "text": "Mais leurs positions changent.",
+        "text": "Leurs positions 4 et 6 s’échangent. Remettons les cartes en ordre pour la suite.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Rails bifurqués. Max : réagit ou montre le mécanisme décrit.",
-        "overlay": "",
+        "overlay": "Comparer les cartes d’index 4 et 6. Montrer leur permutation puis leur remise en place. Dériver les identifiants de question_vocab dans les deux états.",
         "art_status": "A_GENERER"
       },
       {
@@ -865,7 +865,7 @@
       {
         "id": "P19C4",
         "speaker": "VECTOR",
-        "text": "Direction la salle de l'attention !",
+        "text": "Les cartes ont retrouvé leur place. Direction la salle de l’attention !",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Rails bifurqués. VECTOR : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -939,7 +939,7 @@
       {
         "id": "P21C2",
         "speaker": "Lina",
-        "text": "Dans « Le chat boit son lait », lait peut consulter chat et boit.",
+        "text": "Dans ma question, « ␠langage » vient après « ␠NSI ». Il peut donc consulter « ␠NSI ».",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Ponts lumineux entre cartes. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -948,10 +948,10 @@
       {
         "id": "P21C3",
         "speaker": "Max",
-        "text": "Mais boit ne peut pas consulter lait, qui est après lui.",
+        "text": "« ␠NSI » arrive plus tôt : il ne peut pas consulter « ␠langage ».",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.",
-        "overlay": "Découpage fictif. Exemples de liens depuis « lait » vers « chat » et « boit », et boucle vers « lait ». Aucun lien de « boit » vers « lait ».",
+        "overlay": "Utiliser question_tokens et leurs indices. Flèches d’exemple de la requête 4 (␠langage) vers la clé 1 (␠NSI) et vers elle-même. La requête 1 vers la clé 4 est masquée. Le schéma illustre des liens autorisés, sans prétendre montrer tous les liens ni leurs poids.",
         "art_status": "A_GENERER"
       },
       {
@@ -997,7 +997,7 @@
         "text": "Oui. Les poids issus de ces scores servent à combiner les valeurs V autorisées.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Trois pupitres Q K V. ATTENTION : met en évidence le résultat décrit.",
-        "overlay": "Q et K → scores → poids ; poids et V → combinaison. Pas de futur.",
+        "overlay": "Vecteurs Q et K → scores → masque causal → softmax → poids. Combiner les valeurs V autorisées avec ces poids.",
         "art_status": "A_GENERER"
       },
       {
@@ -1049,7 +1049,7 @@
       {
         "id": "P23C4",
         "speaker": "MicroAlbert",
-        "text": "Dans un modèle, ces valeurs sont des vecteurs. Notre exemple utilise des nombres seuls.",
+        "text": "On retrouve des moyennes pondérées en informatique embarquée, par exemple pour lisser des mesures de capteur. Ici, le modèle combine des vecteurs.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Balance numérique. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1068,7 +1068,7 @@
       {
         "id": "P24C1",
         "speaker": "Max",
-        "text": "J'essaie d'ouvrir un pont de la position 1 vers la position 3.",
+        "text": "Sur les quatre premières cartes de ta question, j’essaie un pont de la position 1 vers la position 3.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Grille triangulaire de quatre positions. Max : présente la situation.",
         "overlay": "",
@@ -1086,10 +1086,10 @@
       {
         "id": "P24C3",
         "speaker": "Lina",
-        "text": "La position 3 peut consulter 0, 1, 2 et 3.",
+        "text": "« ␠quel » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Grille triangulaire de quatre positions. Lina : met en évidence le résultat décrit.",
-        "overlay": "Matrice causale 4×4, lignes requêtes, colonnes clés, 1 autorisé, 0 masqué.",
+        "overlay": "Extrait des quatre premières cartes de question_tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.",
         "art_status": "A_GENERER"
       },
       {
@@ -1293,33 +1293,33 @@
     "chapter_title": "La machine qui se trompe",
     "title": "La prédiction ratée",
     "objective": "Distinguer cible et prédiction",
-    "setting": "Table de quatre cartes",
+    "setting": "Banc d’entraînement, deux cartes de continuation et carte cible",
     "panels": [
       {
         "id": "P29C1",
         "speaker": "GRADIENT",
-        "text": "Dans un exemple du corpus, après « le chat », la cible est « dort ».",
+        "text": "Reprenons un exemple fictif d’entraînement. Après « En NSI, on utilise principalement le langage », le token observé est « ␠Python ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Table de quatre cartes. GRADIENT : présente la situation.",
+        "action": "Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P29C2",
         "speaker": "Max",
-        "text": "Notre modèle miniature donne 0,25 à dort et 0,75 à mange.",
+        "text": "Dans cette distribution fictive d’entraînement, « ␠Python » reçoit 25 % et « ␠Java » 75 %.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Table de quatre cartes. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Banc d’entraînement, deux cartes de continuation et carte cible. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P29C3",
         "speaker": "Lina",
-        "text": "La cible est bien dort même si mange est plus probable.",
+        "text": "La cible observée reste « ␠Python », même si le modèle donne plus de chances à « ␠Java ».",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Table de quatre cartes. Lina : met en évidence le résultat décrit.",
-        "overlay": "Distribution dort 0,25, mange 0,75 ; cible dort.",
+        "action": "Banc d’entraînement, deux cartes de continuation et carte cible. Lina : met en évidence le résultat décrit.",
+        "overlay": "Exemple fictif d’entraînement, distinct de la génération P38. Afficher training_question_example : préfixe, deux probabilités, cible observée et espace initial ␠.",
         "art_status": "A_GENERER"
       },
       {
@@ -1327,7 +1327,7 @@
         "speaker": "GRADIENT",
         "text": "Il faut une mesure de l'erreur, appelée perte.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Table de quatre cartes. GRADIENT : conclut ou amorce la scène suivante.",
+        "action": "Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -1776,7 +1776,7 @@
       {
         "id": "P39C3",
         "speaker": "Lina",
-        "text": "Notre exemple propose un point à 80 % et « et » à 20 %.",
+        "text": "Notre exemple donne 80 % au point et 20 % à « ␠et ».",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Anneau de cartes. Lina : met en évidence le résultat décrit.",
         "overlay": "Exemple pédagogique fictif. Tokens : . (80 %), ␠et (20 %). ␠ représente un espace. Le point ne signifie pas forcément arrêt.",
@@ -1813,7 +1813,7 @@
       {
         "id": "P40C2",
         "speaker": "Max",
-        "text": "Notre démonstration a choisi des tokens successifs pour compléter la réponse, comme Max l’avait proposé.",
+        "text": "On a choisi deux tokens pour compléter le préfixe. La réponse prend forme au fil des choix.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Retour à l'écran de chat. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -2029,23 +2029,23 @@
     "chapter_title": "Le piège des hallucinations",
     "title": "Le faux certificat",
     "objective": "Repérer une hallucination",
-    "setting": "Écran avec citation inventée",
+    "setting": "Écran avec publication sociale fictive et capture du faux certificat",
     "panels": [
       {
         "id": "P45C1",
         "speaker": "Max",
         "text": "Le modèle affirme : « Le langage Zorblang est obligatoire en NSI ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Écran avec citation inventée. Max : présente la situation.",
+        "action": "Écran avec publication sociale fictive et capture du faux certificat. Max : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P45C2",
         "speaker": "Lina",
-        "text": "Il invente même un document officiel !",
+        "text": "La capture circule sur un réseau social. Même si elle ressemble à un document officiel, je vérifie avant de la partager.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Écran avec citation inventée. Lina : réagit ou montre le mécanisme décrit.",
+        "action": "Écran avec publication sociale fictive et capture du faux certificat. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
@@ -2054,8 +2054,8 @@
         "speaker": "MicroAlbert",
         "text": "Un texte plausible peut être faux. Une probabilité de token n'est pas une probabilité de vérité.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Écran avec citation inventée. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Zorblang et sa citation explicitement inventés ; ne pas imiter un logo officiel.",
+        "action": "Écran avec publication sociale fictive et capture du faux certificat. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Ajouter la mention lisible « Exemple inventé » sur le calque de la publication et du certificat fictifs. Ne pas imiter un logo officiel.",
         "art_status": "A_GENERER"
       },
       {
@@ -2063,7 +2063,7 @@
         "speaker": "Max",
         "text": "Vérifions plutôt dans une source officielle.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Écran avec citation inventée. Max : conclut ou amorce la scène suivante.",
+        "action": "Écran avec publication sociale fictive et capture du faux certificat. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -2080,7 +2080,7 @@
       {
         "id": "P46C1",
         "speaker": "Lina",
-        "text": "Je vérifie l'origine, la date et le contenu de la source.",
+        "text": "Je remonte à la page du ministère sur le Web et je vérifie l’auteur, la date et le contenu.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Bibliothèque officielle, loupe. Lina : présente la situation.",
         "overlay": "",

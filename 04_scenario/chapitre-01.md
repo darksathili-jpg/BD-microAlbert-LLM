@@ -21,13 +21,14 @@ Objectif : Situer le LLM dans un système. Décor : Laboratoire, portail miniatu
 - **P02C1 — Max :** Est-ce que le chat est le modèle ?
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Laboratoire, portail miniature. Max : présente la situation.
 
-- **P02C2 — MicroAlbert :** Le chat est une interface. Le modèle est un programme qui calcule des suites de tokens.
+- **P02C2 — MicroAlbert :** Le chat est l’interface côté client. Ici, le serveur reçoit la question et lance le modèle.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Laboratoire, portail miniature. MicroAlbert : réagit ou montre le mécanisme décrit.
+  - Calque : Montrer client → requête via Internet → serveur qui prépare le contexte et lance le modèle. Les paquets réseau et les tokens sont deux découpages distincts.
 
 - **P02C3 — Lina :** Et l'application peut ajouter des instructions ou des outils ?
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Laboratoire, portail miniature. Lina : met en évidence le résultat décrit.
 
-- **P02C4 — MicroAlbert :** Oui. Aujourd'hui, nous étudions le modèle de langage lui-même.
+- **P02C4 — MicroAlbert :** Oui. Miniaturisons-nous : nous allons suivre ce que le modèle fait de ta question.
   - Plan moyen : conclusion et transition vers la suite. Laboratoire, portail miniature. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 03 — Deux horloges
