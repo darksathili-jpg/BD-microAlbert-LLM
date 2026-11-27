@@ -1,0 +1,91 @@
+"use strict";
+const page = document.querySelector("#page");
+const lecture = document.querySelector("#lecteur");
+const planche = document.querySelector("#planche");
+const prev = document.querySelector("#prev");
+const next = document.querySelector("#next");
+const plein = document.querySelector("#plein");
+function afficher() {
+  const choix = page.selectedOptions[0];
+  planche.src = `pilote/P${page.value}.png`;
+  planche.alt = `Planche ${choix.textContent}. Transcription ci-dessous.`;
+  prev.disabled = page.selectedIndex === 0;
+  next.disabled = page.selectedIndex === page.length - 1;
+  document.querySelector("#etat").textContent = `Planche ${page.selectedIndex + 1} sur ${page.length}`;
+}
+function tourner(sens) {
+  const cible = page.selectedIndex + sens;
+  if (cible < 0 || cible >= page.length) return;
+  page.selectedIndex = cible;
+  afficher();
+}
+page.addEventListener("change", afficher);
+prev.addEventListener("click", () => tourner(-1));
+next.addEventListener("click", () => tourner(1));
+document.addEventListener("keydown", event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest("select,input,textarea,[contenteditable]")) return;
+  if (event.key === "ArrowLeft") tourner(-1);
+  if (event.key === "ArrowRight") tourner(1);
+});
+document.querySelector("#zoom").addEventListener("change", event => planche.style.setProperty("--zoom", `${event.target.value}%`));
+document.querySelector("#mode").addEventListener("change", event => document.body.dataset.mode = event.target.value);
+if (document.fullscreenEnabled) {
+  plein.hidden = false;
+  plein.addEventListener("click", async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await lecture.requestFullscreen();
+    } catch {
+      document.querySelector("#etat").textContent = "Le plein écran est indisponible.";
+    }
+  });
+  document.addEventListener("fullscreenchange", () => {
+    plein.textContent = document.fullscreenElement ? "Quitter le plein écran" : "Plein écran";
+  });
+}
+document.querySelector('a[href="#transcription"]').addEventListener("click", () => document.querySelector("#transcription").open = true);
+async function charger() {
+  const response = await fetch("donnees.json");
+  if (!response.ok) throw new Error("Données indisponibles");
+  const data = await response.json();
+  const texte = document.querySelector("#texte");
+  for (const plan of data.pages) {
+    const titre = document.createElement("h3");
+    titre.textContent = `${plan.page} — ${plan.title}`;
+    const dialogues = document.createElement("ol");
+    for (const cas of plan.panels) {
+      const ligne = document.createElement("li");
+      ligne.textContent = `${cas.speaker} — ${cas.text}`;
+      if (cas.description) {
+        const note = document.createElement("p");
+        note.textContent = cas.description;
+        ligne.append(note);
+      }
+      dialogues.append(ligne);
+    }
+    texte.append(titre, dialogues);
+  }
+  document.querySelector("#cartes").addEventListener("click", () => {
+    const cartes = data.examples.question_tokens.map(token => {
+      const carte = document.createElement("li");
+      carte.textContent = token.replaceAll(" ", "␠");
+      return carte;
+    });
+    document.querySelector("#tokens").replaceChildren(...cartes);
+    document.querySelector("#phrase").textContent = data.examples.question_tokens.join("");
+  });
+  const vocabulaire = new Map(Object.entries(data.examples.toy_vocab).map(([token, id]) => [String(id), token]));
+  document.querySelector("#decode").addEventListener("submit", event => {
+    event.preventDefault();
+    const ids = document.querySelector("#ids").value.split(",").map(id => id.trim());
+    document.querySelector("#resultat").textContent = ids.every(id => vocabulaire.has(id))
+      ? `Texte reconstruit : « ${ids.map(id => vocabulaire.get(id)).join("")} »`
+      : "Utilise uniquement les identifiants 1 à 4, séparés par des virgules.";
+  });
+}
+afficher();
+charger().catch(() => {
+  document.querySelector("#texte").textContent = "Transcription temporairement indisponible. Consultez le PDF.";
+  document.querySelector("#cartes").disabled = true;
+  document.querySelector("#decode button").disabled = true;
+});

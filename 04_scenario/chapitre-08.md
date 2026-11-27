@@ -1,0 +1,64 @@
+# Chapitre 08 — La machine qui se trompe
+
+## Page 29 — La prédiction ratée
+Objectif : Distinguer cible et prédiction. Décor : Table de quatre cartes.
+
+- **P29C1 — GRADIENT :** Dans un exemple du corpus, après « le chat », la cible est « dort ».
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Table de quatre cartes. GRADIENT : présente la situation.
+
+- **P29C2 — Max :** Notre modèle miniature donne 0,25 à dort et 0,75 à mange.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Table de quatre cartes. Max : réagit ou montre le mécanisme décrit.
+
+- **P29C3 — Lina :** La cible est bien dort même si mange est plus probable.
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Table de quatre cartes. Lina : met en évidence le résultat décrit.
+  - Calque : Distribution dort 0,25, mange 0,75 ; cible dort.
+
+- **P29C4 — GRADIENT :** Il faut une mesure de l'erreur, appelée perte.
+  - Plan moyen : conclusion et transition vers la suite. Table de quatre cartes. GRADIENT : conclut ou amorce la scène suivante.
+
+## Page 30 — Le compteur de perte
+Objectif : Relier probabilité cible et perte. Décor : Deux jauges.
+
+- **P30C1 — GRADIENT :** Quand la probabilité du token cible augmente, la perte usuelle diminue.
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Deux jauges. GRADIENT : présente la situation.
+
+- **P30C2 — Lina :** À 0,25, elle vaut environ 1,39 ; à 0,75, environ 0,29.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux jauges. Lina : réagit ou montre le mécanisme décrit.
+
+- **P30C3 — Max :** On ne pénalise pas simplement la longueur de la réponse !
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux jauges. Max : met en évidence le résultat décrit.
+  - Calque : Pertes −ln(0,25) ≈ 1,39 ; −ln(0,75) ≈ 0,29.
+
+- **P30C4 — MicroAlbert :** Ce sont des valeurs de l'opposé du logarithme naturel de la probabilité cible. Le calcul est facultatif en SNT.
+  - Plan moyen : conclusion et transition vers la suite. Deux jauges. MicroAlbert : conclut ou amorce la scène suivante.
+
+## Page 31 — Des milliers d'exemples
+Objectif : Comprendre la moyenne des pertes. Décor : Convoyeur de cibles.
+
+- **P31C1 — GRADIENT :** Nous mesurons la perte sur plusieurs positions et exemples.
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Convoyeur de cibles. GRADIENT : présente la situation.
+
+- **P31C2 — Max :** Si deux pertes valent 1 et 3, leur moyenne vaut 2.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Convoyeur de cibles. Max : réagit ou montre le mécanisme décrit.
+
+- **P31C3 — Lina :** Une seule bonne prédiction ne prouve pas que le modèle est bon partout.
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Convoyeur de cibles. Lina : met en évidence le résultat décrit.
+  - Calque : (1+3)/2 = 2.
+
+- **P31C4 — MicroAlbert :** L'objectif d'entraînement concerne beaucoup de données.
+  - Plan moyen : conclusion et transition vers la suite. Convoyeur de cibles. MicroAlbert : conclut ou amorce la scène suivante.
+
+## Page 32 — La salle de contrôle
+Objectif : Distinguer entraînement et évaluation. Décor : Deux coffres train/test.
+
+- **P32C1 — Lina :** Utilisons les mêmes phrases pour vérifier les progrès !
+  - Plan large ou demi-ensemble : situer l’action et le locuteur. Deux coffres train/test. Lina : présente la situation.
+
+- **P32C2 — MicroAlbert :** Gardons aussi des données séparées, non utilisées pour les mises à jour.
+  - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux coffres train/test. MicroAlbert : réagit ou montre le mécanisme décrit.
+
+- **P32C3 — Max :** Sinon, le modèle pourrait bien réussir les exemples déjà rencontrés.
+  - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux coffres train/test. Max : met en évidence le résultat décrit.
+
+- **P32C4 — GRADIENT :** Une baisse de perte ne garantit ni vérité ni absence de biais.
+  - Plan moyen : conclusion et transition vers la suite. Deux coffres train/test. GRADIENT : conclut ou amorce la scène suivante.

@@ -1,0 +1,297 @@
+{
+  "outil": "ImageGen intégré · version de modèle non exposée",
+  "date": "2026-11-27",
+  "references": [
+    "R01-univers.png",
+    "R02-tokens.png",
+    "R03-vecteurs-attention.png",
+    "R04-generation.png"
+  ],
+  "rotations_initiales": "exec-9eb7b79f-ba77-4eaf-b805-63def4edab84.png",
+  "consigne_individuelle": "Une illustration 4:3 à fond perdu, BD franco-belge aux contours marqués, aplats et ombres, laboratoire voûté cyan et violet avec accents ambrés. Références R01–R04 et modèle initial. TOKEN blanc et bleu, Lina et Max 15–16 ans. Aucun texte ni bulle et zone dégagée dans le quart supérieur.",
+  "lots_et_etudes": {
+    "P09-fin": {
+      "path": "/workspace/generated_images/exec-b15f0157-b472-42a3-867f-e54ebef46715.png",
+      "prompt": "Two full-bleed rectangular panels side by side separated by a thin straight cream line exactly at horizontal midpoint. LEFT: close-up Lina alone, quizzical eyebrow, hoodie violet and freckles, gold hoops, holding a blank cyan card, face below upper quarter and left of center. RIGHT: medium Max wearing blue hoodie and black rectangular glasses pointing to two parallel conveyor splitters, each split differently, face below upper quarter close to left side of this panel. Both images same blue skylit lab as R02. Use the supplied MicroAlbert original PNGs for an exceptionally faithful Franco-Belgian graphic novel style and the exact character visual designs: expressive hand-drawn ink lines, warm faces, precise cel shading, blue cyan violet vaulted futuristic lab with amber contrasts. Match ages 15–16 of Lina and Max. NO text, letters, digits, speech balloons, numbers, captions, words or logos. Keep upper left of each individual image clear for eventual lettering. Full bleed. Use largest native landscape aspect close to 2:1."
+    },
+    "P10-secours": {
+      "path": "/workspace/generated_images/exec-5145a696-533a-465d-b1d7-3f156a686d5a.png",
+      "prompt": "Four new comic illustrations in 2x2 with divider only at exact central x and y, no gutters. Top-left: wide Lina at conveyor releasing her blank card. Top-right: TOKEN holding a transparent blank card. Bottom-left: Max tracing a card, bottom third quiet dark for technical diagram. Bottom-right: MicroAlbert demonstratively joining blank cards. Each character is at the left of their own frame, face below upper quarter. Blue vaulted lab with luminous cyan conveyor throughout. Use the supplied MicroAlbert original PNGs for an exceptionally faithful Franco-Belgian graphic novel style and the exact character visual designs: expressive hand-drawn ink lines, warm faces, precise cel shading, blue cyan violet vaulted futuristic lab with amber contrasts. Match ages 15–16 of Lina and Max. NO text, letters, digits, speech balloons, numbers, captions, words or logos. Keep upper left of each individual image clear for eventual lettering. Full bleed. Use largest native landscape aspect close to 4:3."
+    },
+    "P11-secours": {
+      "path": "/workspace/generated_images/exec-eb8a28e0-81fe-4857-8553-b02f0a3cc128.png",
+      "prompt": "Four new comic illustrations in 2x2 with divider only at exact central x and y, no gutters. Top-left: friendly white cyan TOKEN robot at left by a huge rack of smooth blue square drawers. Top-right: medium Max with two blank cards and black rectangular glasses, blue hoodie. Bottom-left: playful Lina with purple hoodie, brown bun, freckles and only two blank cyan tiles at same height, keep bottom third solid navy for diagram added later. Bottom-right: smiling MicroAlbert attaches a tiny blank tag to one glass tile. Each character is at left of their frame, face below upper quarter. Use the supplied MicroAlbert original PNGs for an exceptionally faithful Franco-Belgian graphic novel style and the exact character visual designs: expressive hand-drawn ink lines, warm faces, precise cel shading, blue cyan violet vaulted futuristic lab with amber contrasts. Match ages 15–16 of Lina and Max. NO text, letters, digits, speech balloons, numbers, captions, words or logos. Keep upper left of each individual image clear for eventual lettering. Full bleed. Use largest native landscape aspect close to 4:3."
+    },
+    "P12-secours": {
+      "path": "/workspace/generated_images/exec-673aafdf-cca6-4599-ad60-381947b09e89.png",
+      "prompt": "Four new comic illustrations in 2x2 with divider only at exact central x and y, no gutters. Top-left: white cyan TOKEN at a reconstruction console with three blank tiles. Top-right: Lina excitedly pushes one button. Bottom-left: Max swipes blank tiles, lower third plain dark navy space for technical overlay. Bottom-right: MicroAlbert opens a circular cyan-purple portal for Lina and Max. Blue vaulted lab, characters on left and face below upper quarter of each frame. Use the supplied MicroAlbert original PNGs for an exceptionally faithful Franco-Belgian graphic novel style and the exact character visual designs: expressive hand-drawn ink lines, warm faces, precise cel shading, blue cyan violet vaulted futuristic lab with amber contrasts. Match ages 15–16 of Lina and Max. NO text, letters, digits, speech balloons, numbers, captions, words or logos. Keep upper left of each individual image clear for eventual lettering. Full bleed. Use largest native landscape aspect close to 4:3."
+    },
+    "rot_corrected": {
+      "path": "/workspace/generated_images/exec-8763c04b-074b-442d-bc78-263247875771.png",
+      "prompt": "Edit the first image (the model rotation sheet). Preserve the first three rows pixel-faithfully. Keep all four poses and outlines in fourth row. Remove ONLY the yellow paint accents from the TOKEN robot in the fourth row: switch all yellow marks to steel blue or white, using original R02 (second attached image) as color reference. Keep all other dimensions and composition, no text."
+    },
+    "expressions": {
+      "path": "/workspace/generated_images/exec-012a0c6b-fb9c-4f30-acd0-2f79e1cb818b.png",
+      "prompt": "Professional animation expressions sheet landscape. Exactly four rows of six separate cropped heads. Row 1 MicroAlbert, row 2 Lina, row 3 Max, row 4 TOKEN white and blue no yellow. Columns in order curiosity, surprise, concentration, doubt, joy, reassurance. Maintain exact hairstyles, costumes and visual line from the refs. Lina and Max aged 15–16. Light blue plain background, no letters or numbers."
+    },
+    "poses": {
+      "path": "/workspace/generated_images/exec-8edd952f-6cfd-46e5-a70b-0e496571e892.png",
+      "prompt": "Storyboard model sheet landscape, clean background. Four rows and exactly six distinct full-body acting poses per row: each character presenting, pointing low, reading a cyan card, leaning in to inspect, turning away, stepping forward. Row 1 MicroAlbert, row 2 Lina, row 3 Max, row 4 white and blue TOKEN with no yellow. Maintain exact designs from originals and ages of 15–16 for Lina and Max. No labels or text."
+    },
+    "decor": {
+      "path": "/workspace/generated_images/exec-c3f93367-8f50-42f3-8f72-8be4a58e99d3.png",
+      "prompt": "Landscape production concept art for an original Franco-Belgian comic. Four evenly sized rectangular detailed artwork specimens in a strict 2x2 grid: top left is blue vaulted main token factory hall with arched windows and circular violet hatch, top right is the cyan conveyor and splitter device, bottom left is the orderly drawer bank with cyan rim lights, bottom right is the reconstruction console with three blank cards and circular door beyond. Each room belongs to the same facility with same ink lines, cel shading, architecture, cyan and violet with amber details. No characters, letters or icons. Thin ivory separator."
+    }
+  },
+  "cases": [
+    {
+      "id": "P09C1",
+      "fichier": "assets/P09C1.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "2368069d2ec263d996147ecacb137329faaa30bcc372dff0fba683b4f502aebe",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-90a82614-45f3-4e8e-8979-4f60800c06fe.png",
+      "brief": "Plan large du hall, TOKEN salue devant le convoyeur, Lina, Max et MicroAlbert près du portail."
+    },
+    {
+      "id": "P09C2",
+      "fichier": "assets/P09C2.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "291338a8ffb9d167708e95350d63704018e40885a43f19bff58c4a4f7cfa5bf2",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-ecbb3f94-82d7-4c5f-983d-f74e12279c41.png",
+      "brief": "Gros plan Lina avec sourcil interrogateur, carte cyan vierge, regard vers TOKEN."
+    },
+    {
+      "id": "P09C3",
+      "fichier": "assets/P09C3.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "b87b74d5ab033466a8b1cde5e6bb550b12cecb599d5f026e3dfbc7fba995bef9",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-c9f55bd3-3572-4387-a0c4-e4fd206d8405.png",
+      "brief": "Insert : TOKEN ouvre le séparateur ; trois fragments luminescents de tailles différentes."
+    },
+    {
+      "id": "P09C4",
+      "fichier": "assets/P09C4.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "19f5c0e0806696c6afa755c8bf4af8c363408c9e7170a676743cb51fcb823861",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-3ff89708-16ee-48ed-845c-32ebfc8a6b2f.png",
+      "brief": "Plan moyen de Max pointant deux mécanismes de découpage parallèles."
+    },
+    {
+      "id": "P10C1",
+      "fichier": "assets/P10C1.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "ccebb4c806f4637e75e04ba94c2c8d587f783fbc6fbd04c5f49c27add333159b",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-9c6dfa7e-6f6c-40d2-83f4-d8a873d95fb4.png",
+      "brief": "Lina insère une carte vierge dans le convoyeur, Max et TOKEN en arrière-plan."
+    },
+    {
+      "id": "P10C2",
+      "fichier": "assets/P10C2.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "9f72854bcae36eb8390a07ae973ad91fe5679c3c5ed2f820782e47c8a684ae48",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-d90bf19a-1528-424d-8341-e711fd6d685d.png",
+      "brief": "TOKEN montre une carte cyan transparente, le convoyeur et le séparateur restent visibles."
+    },
+    {
+      "id": "P10C3",
+      "fichier": "assets/P10C3.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "28cd336b27b0ee2d56a96b7a522d74bd4fd75245b9b74373e53fc7bfc712526c",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P10.png",
+      "lot": "P10-secours",
+      "extraction_xyxy": [
+        3,
+        546,
+        721,
+        1083
+      ]
+    },
+    {
+      "id": "P10C4",
+      "fichier": "assets/P10C4.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "99282a9e5b472b38bf1e814c1c7fbcb0aa3c9520b9be004f68a6992af5e93284",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P10.png",
+      "lot": "P10-secours",
+      "extraction_xyxy": [
+        727,
+        546,
+        1445,
+        1083
+      ]
+    },
+    {
+      "id": "P11C1",
+      "fichier": "assets/P11C1.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "cf5665d06e17a07ecf9bbf16f2a7b0c88d1493586a8e153ec44896e4f3dfb1f0",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P11.png",
+      "lot": "P11-secours",
+      "extraction_xyxy": [
+        3,
+        3,
+        721,
+        540
+      ]
+    },
+    {
+      "id": "P11C2",
+      "fichier": "assets/P11C2.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "d58fb61a950bd320f145666715c9fa04c4cafd337b4e5f3c862b28a58186fb97",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P11.png",
+      "lot": "P11-secours",
+      "extraction_xyxy": [
+        727,
+        3,
+        1445,
+        540
+      ]
+    },
+    {
+      "id": "P11C3",
+      "fichier": "assets/P11C3.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "db13c037195c1fe7c07511fa8854e2313058f7d2804e978a1fa4cbfd8cf8ea24",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P11.png",
+      "lot": "P11-secours",
+      "extraction_xyxy": [
+        3,
+        546,
+        721,
+        1083
+      ]
+    },
+    {
+      "id": "P11C4",
+      "fichier": "assets/P11C4.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "29da8ff78494295f12f5afe2e94d9a0498a12053e97f91d2b60d18b2e15cf1d3",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P11.png",
+      "lot": "P11-secours",
+      "extraction_xyxy": [
+        727,
+        546,
+        1445,
+        1083
+      ]
+    },
+    {
+      "id": "P12C1",
+      "fichier": "assets/P12C1.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "32eb3d78c229a80d5a6eec83f9dee5efd4eb83f5ca47a221cd1eed08ed297801",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P12.png",
+      "lot": "P12-secours",
+      "extraction_xyxy": [
+        3,
+        3,
+        721,
+        540
+      ]
+    },
+    {
+      "id": "P12C2",
+      "fichier": "assets/P12C2.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "3a7cf46552f0fb9dc6deb6a1248d1893312e4df49666e4c9529149f87e0d3625",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P12.png",
+      "lot": "P12-secours",
+      "extraction_xyxy": [
+        727,
+        3,
+        1445,
+        540
+      ]
+    },
+    {
+      "id": "P12C3",
+      "fichier": "assets/P12C3.png",
+      "dimensions": [
+        718,
+        537
+      ],
+      "sha256": "70bd879c7240b782e40f3bd87022071c854b089e546c6a0728582487d8184d43",
+      "decision": "Retenu après contrôle interne",
+      "source": "archives-imagegen/P12.png",
+      "lot": "P12-secours",
+      "extraction_xyxy": [
+        3,
+        546,
+        721,
+        1083
+      ]
+    },
+    {
+      "id": "P12C4",
+      "fichier": "assets/P12C4.png",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sha256": "6291177b63555ad3477d756f172e2c6351e623809778c327c99cdd4203c20ba4",
+      "decision": "Retenu après contrôle interne",
+      "source": "exec-794089ea-55c3-4c1a-a04a-b8110c17afe9.png",
+      "brief": "MicroAlbert ouvre un portail circulaire vers une nouvelle salle, devant Lina et Max."
+    }
+  ],
+  "variante_ecartee": {
+    "P10C3": "exec-80dcd5f1-3975-49a9-a0b5-8b452da08224.png · la version groupée isole Max et ménage le lettrage."
+  }
+}

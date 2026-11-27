@@ -1,0 +1,134 @@
+{
+  "question": "En NSI, quel langage utilise-t-on principalement ?",
+  "question_tokens": [
+    "En",
+    " NSI",
+    ",",
+    " quel",
+    " langage",
+    " utilise",
+    "-t",
+    "-on",
+    " principalement",
+    " ?"
+  ],
+  "tokenizer_note": "Segmentation fictive, réversible, non issue d’un modèle commercial ; espaces inclus.",
+  "toy_vocab": {
+    "le": 1,
+    " ": 2,
+    "chat": 3,
+    "chien": 4
+  },
+  "toy_corpus_continuations": [
+    "dort",
+    "dort",
+    "dort",
+    "mange"
+  ],
+  "embeddings_2d": {
+    "chat": [
+      1,
+      2
+    ],
+    "chien": [
+      2,
+      2
+    ],
+    "voiture": [
+      8,
+      1
+    ]
+  },
+  "causal_mask": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "attention": {
+    "values": [
+      2,
+      6
+    ],
+    "weights": [
+      0.25,
+      0.75
+    ],
+    "result": 5
+  },
+  "training_distribution": {
+    "dort": 0.25,
+    "mange": 0.75
+  },
+  "loss_values": [
+    {
+      "p": 0.25,
+      "loss": 1.3862943611198906
+    },
+    {
+      "p": 0.75,
+      "loss": 0.2876820724517809
+    }
+  ],
+  "gradient": {
+    "target": 3,
+    "eta": 0.1,
+    "states": [
+      {
+        "w": 8,
+        "loss": 25,
+        "slope": 10
+      },
+      {
+        "w": 7,
+        "loss": 16,
+        "slope": 8
+      },
+      {
+        "w": 6.2,
+        "loss": 10.240000000000002,
+        "slope": 6.4
+      }
+    ]
+  },
+  "generation": [
+    {
+      "prefix": "On utilise principalement",
+      "distribution": {
+        " Python": 0.75,
+        " Java": 0.15,
+        " C": 0.1
+      },
+      "selected": " Python"
+    },
+    {
+      "prefix": "On utilise principalement Python",
+      "distribution": {
+        ".": 0.8,
+        " et": 0.2
+      },
+      "selected": "."
+    }
+  ],
+  "generation_note": "Probabilités et découpage fictifs ; contexte réel contient aussi la question et éventuellement les instructions. Les préfixes sont déjà générés. Arrêt décidé séparément."
+}

@@ -1,0 +1,14 @@
+id,test,resultat,preuve,date,correctif
+G0.1,Intégrité des quatre références,PASS,SHA256-references.txt,2026-11-27,Aucun
+G0.2,ImageGen avec quatre fichiers référence,PASS,manifeste-images.json,2026-11-27,Corrigé les accents de TOKEN dans les rotations
+G1.1,48 pages 192 cases dans le storyboard,PASS,08_audit/RESULTATS_EXECUTION.txt,2026-11-27,Aucun
+G1.2,Illustrations couverture et crédits de l'album,BLOQUÉ,RECETTE_PILOTE.md,2026-11-27,Attendre G4
+G2,Revue interne du pilote et contrôle des exemples,PASS,08_audit/REVUE_EDITORIALE.md,2026-11-27,Précisions répercutées dans la source
+G3,Comparatif visuel et contrôle des seize cases,PASS,comparatif-references-pilote.jpg,2026-11-27,Ajusté les positions du lettrage
+G4,Acceptation humaine du pilote,ATTENTE VALIDATION,MicroAlbert-Chapitre-03.pdf,2026-11-27,Décision du propriétaire
+G5.1,Dimensions et texte extractible,PASS,verifications.txt,2026-11-27,Aucun
+G5.2,Simulation impression à taille réelle,PASS,simulation-impression-P09.png à P12,2026-11-27,Résolution par case indiquée
+G5.3,Tirage physique,NON TESTÉ,RECETTE_PILOTE.md,2026-11-27,À vérifier sur papier
+G6,Album complet,BLOQUÉ,RECETTE_PILOTE.md,2026-11-27,Attendre G4
+G7,Lecteur final,NON TESTÉ,RECETTE_PILOTE.md,2026-11-27,À réaliser avec l'album
+G8,Publication GitHub,BLOQUÉ,RECETTE_PILOTE.md,2026-11-27,Destination requise pour publication

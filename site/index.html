@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MicroAlbert — L’usine à tokens</title><link rel="stylesheet" href="style.css"><script src="lecteur.js" defer></script></head>
+<body>
+<header><p>MicroAlbert · Seconde SNT</p><h1>L’usine à tokens</h1><nav aria-label="Ressources"><a href="pilote/MicroAlbert-Chapitre-03.pdf">PDF du chapitre</a><a href="#transcription">Transcription</a><a href="guide.html">Guide enseignant</a></nav></header>
+<main>
+<section aria-label="Lecteur" id="lecteur">
+<div class="controls">
+<button id="prev" aria-label="Planche précédente">Précédente</button>
+<label>Planche <select id="page"><option value="09">09 · L’usine TOKEN</option><option value="10">10 · La phrase démontée</option><option value="11">11 · Le dictionnaire des numéros</option><option value="12">12 · Le défi de reconstruction</option></select></label>
+<button id="next" aria-label="Planche suivante">Suivante</button>
+<label>Zoom <select id="zoom"><option value="100">100 %</option><option value="150">150 %</option><option value="200">200 %</option></select></label>
+<label>Affichage <select id="mode"><option value="clair">Clair</option><option value="sombre">Sombre</option><option value="projecteur">Vidéoprojecteur</option></select></label>
+<button id="plein" hidden>Plein écran</button>
+</div>
+<div class="image-zone"><img id="planche" src="pilote/P09.png" alt="Planche 09. L’usine TOKEN. Transcription ci-dessous." width="2835" height="2126"></div>
+<p id="etat" role="status"></p>
+</section>
+<details id="transcription"><summary>Transcription des quatre planches</summary><div id="texte"></div></details>
+<section class="atelier"><h2>Atelier · reconstruire une phrase</h2><p>Exemple pédagogique fictif. Le symbole ␠ représente un espace.</p><p>Choisis la question ou le mini-vocabulaire du chapitre.</p>
+<button id="cartes">Afficher les tokens de la question</button>
+<ul id="tokens" aria-label="Tokens, dans l’ordre"></ul>
+<p id="phrase" role="status"></p>
+<form id="decode"><label>Identifiants séparés par des virgules <input id="ids" value="1, 2, 3"></label> <button>Décoder</button></form>
+<p id="resultat" role="status"></p></section>
+</main>
+</body></html>

@@ -1,0 +1,15 @@
+test_attention (__main__.Contract.test_attention) ... ok
+test_corpus (__main__.Contract.test_corpus) ... ok
+test_embeddings (__main__.Contract.test_embeddings) ... ok
+test_generation (__main__.Contract.test_generation) ... ok
+test_gradient (__main__.Contract.test_gradient) ... ok
+test_loss (__main__.Contract.test_loss) ... ok
+test_mask (__main__.Contract.test_mask) ... ok
+test_refs (__main__.Contract.test_refs) ... ok
+test_structure (__main__.Contract.test_structure) ... ok
+test_tokenization (__main__.Contract.test_tokenization) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.015s
+
+OK

@@ -1,0 +1,2210 @@
+[
+  {
+    "page": 1,
+    "chapter": 1,
+    "chapter_title": "La mystérieuse machine",
+    "title": "La question impossible",
+    "objective": "Distinguer assistant et modèle",
+    "setting": "Lycée, écran de chat",
+    "panels": [
+      {
+        "id": "P01C1",
+        "speaker": "Lina",
+        "text": "En NSI, quel langage utilise-t-on principalement ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Lycée, écran de chat. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P01C2",
+        "speaker": "Max",
+        "text": "La machine a déjà préparé sa réponse, non ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Lycée, écran de chat. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P01C3",
+        "speaker": "Une réponse apparaît à l'écran ",
+        "text": "On utilise principalement Python.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Lycée, écran de chat. Une réponse apparaît à l'écran  : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P01C4",
+        "speaker": "MicroAlbert",
+        "text": "Et si nous suivions le trajet de ta question ?",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Lycée, écran de chat. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "chapter": 1,
+    "chapter_title": "La mystérieuse machine",
+    "title": "Le portail",
+    "objective": "Situer le LLM dans un système",
+    "setting": "Laboratoire, portail miniature",
+    "panels": [
+      {
+        "id": "P02C1",
+        "speaker": "Max",
+        "text": "Est-ce que le chat est le modèle ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Laboratoire, portail miniature. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P02C2",
+        "speaker": "MicroAlbert",
+        "text": "Le chat est une interface. Le modèle est un programme qui calcule des suites de tokens.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Laboratoire, portail miniature. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P02C3",
+        "speaker": "Lina",
+        "text": "Et l'application peut ajouter des instructions ou des outils ?",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Laboratoire, portail miniature. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P02C4",
+        "speaker": "MicroAlbert",
+        "text": "Oui. Aujourd'hui, nous étudions le modèle de langage lui-même.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Laboratoire, portail miniature. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "chapter": 1,
+    "chapter_title": "La mystérieuse machine",
+    "title": "Deux horloges",
+    "objective": "Séparer entraînement et utilisation",
+    "setting": "Deux portes, horloge ancienne et nouvelle",
+    "panels": [
+      {
+        "id": "P03C1",
+        "speaker": "MicroAlbert",
+        "text": "Avant de répondre, le modèle a été entraîné.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux portes, horloge ancienne et nouvelle. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P03C2",
+        "speaker": "Max",
+        "text": "Il apprend donc pendant chaque conversation ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux portes, horloge ancienne et nouvelle. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P03C3",
+        "speaker": "MicroAlbert",
+        "text": "Pas nécessairement. Pendant la génération ordinaire, ses paramètres restent fixes.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux portes, horloge ancienne et nouvelle. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P03C4",
+        "speaker": "Lina",
+        "text": "Visitons d'abord le passé de la machine !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux portes, horloge ancienne et nouvelle. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "chapter": 1,
+    "chapter_title": "La mystérieuse machine",
+    "title": "Le contrat de mission",
+    "objective": "Formuler une hypothèse",
+    "setting": "Carte des salles, carnet",
+    "panels": [
+      {
+        "id": "P04C1",
+        "speaker": "Lina",
+        "text": "Mon hypothèse : le modèle cherche une réponse toute faite.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Carte des salles, carnet. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P04C2",
+        "speaker": "Max",
+        "text": "Moi, je pense qu'il assemble des morceaux de texte.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Carte des salles, carnet. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P04C3",
+        "speaker": "MicroAlbert",
+        "text": "Nous allons tester vos hypothèses. LLM signifie grand modèle de langage.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Carte des salles, carnet. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P04C4",
+        "speaker": "Lina",
+        "text": "Mission acceptée !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Carte des salles, carnet. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "chapter": 2,
+    "chapter_title": "La bibliothèque gigantesque",
+    "title": "La bibliothèque",
+    "objective": "Comprendre un corpus",
+    "setting": "Bibliothèque de documents fictifs",
+    "panels": [
+      {
+        "id": "P05C1",
+        "speaker": "Max",
+        "text": "Des livres, du code, des articles…",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Bibliothèque de documents fictifs. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P05C2",
+        "speaker": "MicroAlbert",
+        "text": "Un corpus d'entraînement est un ensemble de données sélectionnées pour entraîner un modèle.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Bibliothèque de documents fictifs. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P05C3",
+        "speaker": "Lina",
+        "text": "Tous les modèles utilisent-ils les mêmes textes ?",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Bibliothèque de documents fictifs. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P05C4",
+        "speaker": "MicroAlbert",
+        "text": "Non. Les corpus varient selon les modèles.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Bibliothèque de documents fictifs. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "chapter": 2,
+    "chapter_title": "La bibliothèque gigantesque",
+    "title": "Le tri des données",
+    "objective": "Identifier qualité, droits et biais",
+    "setting": "Convoyeur de documents avec étiquettes",
+    "panels": [
+      {
+        "id": "P06C1",
+        "speaker": "Lina",
+        "text": "Ce document contient une adresse privée !",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Convoyeur de documents avec étiquettes. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P06C2",
+        "speaker": "MicroAlbert",
+        "text": "Les données doivent être traitées avec précaution : qualité, droits, vie privée.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Convoyeur de documents avec étiquettes. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P06C3",
+        "speaker": "Max",
+        "text": "Et si les textes contiennent des préjugés ?",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Convoyeur de documents avec étiquettes. Max : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P06C4",
+        "speaker": "MicroAlbert",
+        "text": "Le modèle peut en reproduire. Le tri réduit certains risques sans les supprimer.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Convoyeur de documents avec étiquettes. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "chapter": 2,
+    "chapter_title": "La bibliothèque gigantesque",
+    "title": "Le jeu de la phrase cachée",
+    "objective": "Découvrir la cible suivante",
+    "setting": "Cartes papier dans une bibliothèque",
+    "panels": [
+      {
+        "id": "P07C1",
+        "speaker": "MicroAlbert",
+        "text": "Cachez la fin de « Le chat boit du lait ».",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Cartes papier dans une bibliothèque. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P07C2",
+        "speaker": "Max",
+        "text": "Avec « Le chat boit du », je propose « lait ».",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Cartes papier dans une bibliothèque. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P07C3",
+        "speaker": "Lina",
+        "text": "Mais « jus » serait aussi possible.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Cartes papier dans une bibliothèque. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P07C4",
+        "speaker": "MicroAlbert",
+        "text": "Pendant l'entraînement causal, le token réellement suivant sert de cible.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Cartes papier dans une bibliothèque. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 8,
+    "chapter": 2,
+    "chapter_title": "La bibliothèque gigantesque",
+    "title": "Un corpus, deux habitudes",
+    "objective": "Compter des continuations",
+    "setting": "Deux piles de cartes, défi",
+    "panels": [
+      {
+        "id": "P08C1",
+        "speaker": "Max",
+        "text": "Après « le chat », trois cartes disent « dort », une dit « mange ».",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux piles de cartes, défi. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P08C2",
+        "speaker": "Lina",
+        "text": "Dans notre petit corpus, 3 sur 4 donnent « dort ».",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux piles de cartes, défi. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P08C3",
+        "speaker": "MicroAlbert",
+        "text": "C'est une fréquence observée, pas la probabilité d'un vrai LLM.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux piles de cartes, défi. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Quatre cartes : dort, dort, dort, mange. Fréquence 3/4 = 75 %.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P08C4",
+        "speaker": "Max",
+        "text": "Avec un autre corpus, les habitudes pourraient changer !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux piles de cartes, défi. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "chapter": 3,
+    "chapter_title": "L’usine à tokens",
+    "title": "L'usine TOKEN",
+    "objective": "Distinguer caractères et tokens",
+    "setting": "Hall de découpage",
+    "panels": [
+      {
+        "id": "P09C1",
+        "speaker": "TOKEN",
+        "text": "Bienvenue ! Je découpe le texte selon les règles de mon tokeniseur.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Hall de découpage. TOKEN : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P09C2",
+        "speaker": "Lina",
+        "text": "Un token est-il toujours un mot ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Hall de découpage. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P09C3",
+        "speaker": "TOKEN",
+        "text": "Non, il peut correspondre à un mot, à une partie de mot ou à d'autres unités, dont des espaces.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Hall de découpage. TOKEN : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P09C4",
+        "speaker": "Max",
+        "text": "Alors deux tokeniseurs peuvent découper différemment !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Hall de découpage. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "chapter": 3,
+    "chapter_title": "L’usine à tokens",
+    "title": "La phrase démontée",
+    "objective": "Lire une segmentation réversible",
+    "setting": "Convoyeur de cartes",
+    "panels": [
+      {
+        "id": "P10C1",
+        "speaker": "Lina",
+        "text": "Voici « En NSI, quel langage utilise-t-on principalement ? »",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Convoyeur de cartes. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P10C2",
+        "speaker": "TOKEN",
+        "text": "Voici un découpage pédagogique. Le symbole ␠ représente un espace.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Convoyeur de cartes. TOKEN : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P10C3",
+        "speaker": "Max",
+        "text": "Chaque carte doit conserver tous les caractères, y compris les espaces.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Convoyeur de cartes. Max : met en évidence le résultat décrit.",
+        "overlay": "Afficher la segmentation canonique de question_tokens dans exemples.json ; rendre les espaces visibles.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P10C4",
+        "speaker": "MicroAlbert",
+        "text": "En recollant les cartes, on doit retrouver exactement le texte.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Convoyeur de cartes. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "chapter": 3,
+    "chapter_title": "L’usine à tokens",
+    "title": "Le dictionnaire des numéros",
+    "objective": "Associer identifiants et tokens",
+    "setting": "Armoire de cases numérotées",
+    "panels": [
+      {
+        "id": "P11C1",
+        "speaker": "TOKEN",
+        "text": "Chaque token du vocabulaire reçoit un identifiant entier.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Armoire de cases numérotées. TOKEN : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P11C2",
+        "speaker": "Max",
+        "text": "Dans notre mini-vocabulaire, « chat » a l’identifiant 3 et « chien » l’identifiant 4.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Armoire de cases numérotées. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P11C3",
+        "speaker": "Lina",
+        "text": "4 n'est pas plus chien que 3 n'est chat !",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Armoire de cases numérotées. Lina : met en évidence le résultat décrit.",
+        "overlay": "Mini-vocabulaire le=1, espace=2, chat=3, chien=4.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P11C4",
+        "speaker": "MicroAlbert",
+        "text": "Exact. Un identifiant est une étiquette, pas une mesure du sens.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Armoire de cases numérotées. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "chapter": 3,
+    "chapter_title": "L’usine à tokens",
+    "title": "Le défi de reconstruction",
+    "objective": "Encoder et décoder",
+    "setting": "Console et cartes détachables",
+    "panels": [
+      {
+        "id": "P12C1",
+        "speaker": "TOKEN",
+        "text": "Avec notre vocabulaire, encode « le chat » : le, espace, chat.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Console et cartes détachables. TOKEN : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P12C2",
+        "speaker": "Lina",
+        "text": "1, 2, 3 !",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Console et cartes détachables. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P12C3",
+        "speaker": "Max",
+        "text": "Je décode 1, 2, 4 : « le chien ».",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Console et cartes détachables. Max : met en évidence le résultat décrit.",
+        "overlay": "[1,2,3] → le chat ; [1,2,4] → le chien.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P12C4",
+        "speaker": "MicroAlbert",
+        "text": "Les identifiants sont prêts à entrer dans le modèle.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Console et cartes détachables. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "chapter": 4,
+    "chapter_title": "La galaxie des vecteurs",
+    "title": "La galaxie VECTOR",
+    "objective": "Définir un embedding",
+    "setting": "Salle des coordonnées lumineuses",
+    "panels": [
+      {
+        "id": "P13C1",
+        "speaker": "VECTOR",
+        "text": "Un identifiant me permet de récupérer une liste de nombres dans une table apprise.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Salle des coordonnées lumineuses. VECTOR : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P13C2",
+        "speaker": "Max",
+        "text": "Pour chat, deux nombres suffisent ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Salle des coordonnées lumineuses. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P13C3",
+        "speaker": "VECTOR",
+        "text": "Pour notre dessin, oui. Les vrais modèles utilisent des vecteurs beaucoup plus longs.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Salle des coordonnées lumineuses. VECTOR : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P13C4",
+        "speaker": "Lina",
+        "text": "Chaque token possède donc une représentation numérique de départ.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Salle des coordonnées lumineuses. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "chapter": 4,
+    "chapter_title": "La galaxie des vecteurs",
+    "title": "Une carte approximative",
+    "objective": "Interpréter des distances simples",
+    "setting": "Carte 2D au sol",
+    "panels": [
+      {
+        "id": "P14C1",
+        "speaker": "VECTOR",
+        "text": "Plaçons chat en (1 ; 2), chien en (2 ; 2), voiture en (8 ; 1).",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Carte 2D au sol. VECTOR : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P14C2",
+        "speaker": "Lina",
+        "text": "Chat et chien sont proches sur cette carte fictive.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Carte 2D au sol. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P14C3",
+        "speaker": "Max",
+        "text": "La proximité reflète parfois des régularités apprises.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Carte 2D au sol. Max : met en évidence le résultat décrit.",
+        "overlay": "Carte 2D : chat (1,2), chien (2,2), voiture (8,1).",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P14C4",
+        "speaker": "MicroAlbert",
+        "text": "Mais les axes ne portent pas forcément un sens humain précis.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Carte 2D au sol. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "chapter": 4,
+    "chapter_title": "La galaxie des vecteurs",
+    "title": "Un même token, deux contextes",
+    "objective": "Distinguer embedding initial et contexte",
+    "setting": "Deux scènes : rivière et établissement bancaire",
+    "panels": [
+      {
+        "id": "P15C1",
+        "speaker": "Lina",
+        "text": "« banque » dans « banque de données » et « banque qui prête » !",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux scènes : rivière et établissement bancaire. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P15C2",
+        "speaker": "VECTOR",
+        "text": "Si banque est un même token dans notre exemple, son identifiant donne le même embedding initial.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux scènes : rivière et établissement bancaire. VECTOR : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P15C3",
+        "speaker": "MicroAlbert",
+        "text": "Les couches du modèle le transforment ensuite selon le contexte disponible.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux scènes : rivière et établissement bancaire. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P15C4",
+        "speaker": "Max",
+        "text": "Le vecteur initial n'est pas une définition de dictionnaire.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux scènes : rivière et établissement bancaire. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "chapter": 4,
+    "chapter_title": "La galaxie des vecteurs",
+    "title": "Le défi des coordonnées",
+    "objective": "Comparer des représentations",
+    "setting": "Grille, carnet",
+    "panels": [
+      {
+        "id": "P16C1",
+        "speaker": "VECTOR",
+        "text": "Quelle distance horizontale sépare chat et chien ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Grille, carnet. VECTOR : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P16C2",
+        "speaker": "Max",
+        "text": "Une unité.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Grille, carnet. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P16C3",
+        "speaker": "Lina",
+        "text": "Et voiture est plus loin de chat sur notre dessin.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Grille, carnet. Lina : met en évidence le résultat décrit.",
+        "overlay": "Grille avec échelle uniforme ; distance horizontale = 1.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P16C4",
+        "speaker": "MicroAlbert",
+        "text": "Ce sont des coordonnées inventées, pas des embeddings extraits d'un LLM.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Grille, carnet. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "chapter": 5,
+    "chapter_title": "Le secret de l’ordre",
+    "title": "Le train des tokens",
+    "objective": "Comprendre l'ordre",
+    "setting": "Deux trains de cartes",
+    "panels": [
+      {
+        "id": "P17C1",
+        "speaker": "Max",
+        "text": "« Le chien suit le chat » et « Le chat suit le chien » ont les mêmes mots !",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux trains de cartes. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P17C2",
+        "speaker": "Lina",
+        "text": "Mais les deux phrases ne racontent pas la même chose.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux trains de cartes. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P17C3",
+        "speaker": "MicroAlbert",
+        "text": "L'ordre est essentiel. Le modèle reçoit une information de position.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux trains de cartes. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P17C4",
+        "speaker": "VECTOR",
+        "text": "Numérotons les places sur notre train.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux trains de cartes. VECTOR : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "chapter": 5,
+    "chapter_title": "Le secret de l’ordre",
+    "title": "Les places numérotées",
+    "objective": "Représenter des positions",
+    "setting": "Train avec index 0 à 4",
+    "panels": [
+      {
+        "id": "P18C1",
+        "speaker": "VECTOR",
+        "text": "La première place porte 0, la suivante 1, puis 2…",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Train avec index 0 à 4. VECTOR : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P18C2",
+        "speaker": "Max",
+        "text": "Ces numéros sont différents des identifiants des tokens.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Train avec index 0 à 4. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P18C3",
+        "speaker": "MicroAlbert",
+        "text": "Les architectures utilisent divers mécanismes pour représenter les positions.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Train avec index 0 à 4. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Indices de position 0 à 4 ; unités de mots fictives.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P18C4",
+        "speaker": "Lina",
+        "text": "Notre numérotation illustre le principe, pas une recette universelle.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Train avec index 0 à 4. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "chapter": 5,
+    "chapter_title": "Le secret de l’ordre",
+    "title": "Le mélange impossible",
+    "objective": "Tester une permutation",
+    "setting": "Rails bifurqués",
+    "panels": [
+      {
+        "id": "P19C1",
+        "speaker": "Lina",
+        "text": "Si j'échange chat et chien, leurs identifiants restent les mêmes.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Rails bifurqués. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P19C2",
+        "speaker": "Max",
+        "text": "Mais leurs positions changent.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Rails bifurqués. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P19C3",
+        "speaker": "MicroAlbert",
+        "text": "Le contexte et les positions influencent les calculs dans les couches.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Rails bifurqués. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P19C4",
+        "speaker": "VECTOR",
+        "text": "Direction la salle de l'attention !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Rails bifurqués. VECTOR : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "chapter": 5,
+    "chapter_title": "Le secret de l’ordre",
+    "title": "Le plan du trajet",
+    "objective": "Relier encodage et positions",
+    "setting": "Carte de l'usine",
+    "panels": [
+      {
+        "id": "P20C1",
+        "speaker": "Max",
+        "text": "Texte, découpage, identifiants, vecteurs, positions.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Carte de l'usine. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P20C2",
+        "speaker": "Lina",
+        "text": "Jusque-là, nous n'avons généré aucun token de réponse.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Carte de l'usine. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P20C3",
+        "speaker": "MicroAlbert",
+        "text": "Bien vu. Nous préparons les données que les couches vont transformer.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Carte de l'usine. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P20C4",
+        "speaker": "ATTENTION",
+        "text": "Entrez, les liens sont prêts !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Carte de l'usine. ATTENTION : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "chapter": 6,
+    "chapter_title": "Le réseau de l’attention",
+    "title": "Le réseau de l'attention",
+    "objective": "Comprendre la limite causale",
+    "setting": "Ponts lumineux entre cartes",
+    "panels": [
+      {
+        "id": "P21C1",
+        "speaker": "ATTENTION",
+        "text": "Pour un modèle causal, chaque position peut consulter sa propre position et les précédentes.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Ponts lumineux entre cartes. ATTENTION : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P21C2",
+        "speaker": "Lina",
+        "text": "Dans « Le chat boit son lait », lait peut consulter chat et boit.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Ponts lumineux entre cartes. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P21C3",
+        "speaker": "Max",
+        "text": "Mais boit ne peut pas consulter lait, qui est après lui.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.",
+        "overlay": "Flèches autorisées depuis lait vers chat/boit ; aucune depuis boit vers lait.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P21C4",
+        "speaker": "MicroAlbert",
+        "text": "Exact ! Les futurs tokens sont masqués.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Ponts lumineux entre cartes. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "chapter": 6,
+    "chapter_title": "Le réseau de l’attention",
+    "title": "Q, K et V",
+    "objective": "Comprendre intuitivement trois transformations",
+    "setting": "Trois pupitres Q K V",
+    "panels": [
+      {
+        "id": "P22C1",
+        "speaker": "ATTENTION",
+        "text": "Q est une requête numérique, K une clé numérique, V une valeur numérique.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Trois pupitres Q K V. ATTENTION : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P22C2",
+        "speaker": "Max",
+        "text": "Q et K servent à calculer des scores de compatibilité ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Trois pupitres Q K V. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P22C3",
+        "speaker": "ATTENTION",
+        "text": "Oui. Les poids issus de ces scores servent à combiner les valeurs V autorisées.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Trois pupitres Q K V. ATTENTION : met en évidence le résultat décrit.",
+        "overlay": "Q et K → scores → poids ; poids et V → combinaison. Pas de futur.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P22C4",
+        "speaker": "Lina",
+        "text": "Ces nombres viennent de transformations apprises, pas de questions formulées en français.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Trois pupitres Q K V. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "chapter": 6,
+    "chapter_title": "Le réseau de l’attention",
+    "title": "Le mélange des valeurs",
+    "objective": "Calculer une somme pondérée",
+    "setting": "Balance numérique",
+    "panels": [
+      {
+        "id": "P23C1",
+        "speaker": "ATTENTION",
+        "text": "Deux valeurs simplifiées : 2 et 6. Leurs poids sont 0,25 et 0,75.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Balance numérique. ATTENTION : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P23C2",
+        "speaker": "Lina",
+        "text": "0,25 × 2 + 0,75 × 6 = 5.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Balance numérique. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P23C3",
+        "speaker": "Max",
+        "text": "La valeur de poids 0,75 contribue davantage.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Balance numérique. Max : met en évidence le résultat décrit.",
+        "overlay": "0,25 × 2 + 0,75 × 6 = 5.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P23C4",
+        "speaker": "MicroAlbert",
+        "text": "Dans un modèle, ces valeurs sont des vecteurs. Notre exemple utilise des nombres seuls.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Balance numérique. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "chapter": 6,
+    "chapter_title": "Le réseau de l’attention",
+    "title": "La porte interdite",
+    "objective": "Vérifier le masque",
+    "setting": "Grille triangulaire de quatre positions",
+    "panels": [
+      {
+        "id": "P24C1",
+        "speaker": "Max",
+        "text": "J'essaie d'ouvrir un pont de la position 1 vers la position 3.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Grille triangulaire de quatre positions. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P24C2",
+        "speaker": "ATTENTION",
+        "text": "Refus : 3 est dans le futur de 1.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Grille triangulaire de quatre positions. ATTENTION : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P24C3",
+        "speaker": "Lina",
+        "text": "La position 3 peut consulter 0, 1, 2 et 3.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Grille triangulaire de quatre positions. Lina : met en évidence le résultat décrit.",
+        "overlay": "Matrice causale 4×4, lignes requêtes, colonnes clés, 1 autorisé, 0 masqué.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P24C4",
+        "speaker": "MicroAlbert",
+        "text": "Un poids d'attention n'est ni une preuve de vérité ni une explication complète du modèle.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Grille triangulaire de quatre positions. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "chapter": 7,
+    "chapter_title": "La citadelle Transformer",
+    "title": "La citadelle Transformer",
+    "objective": "Assembler les mécanismes",
+    "setting": "Tour à étages",
+    "panels": [
+      {
+        "id": "P25C1",
+        "speaker": "MicroAlbert",
+        "text": "Voici un Transformer de type décodeur causal.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Tour à étages. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P25C2",
+        "speaker": "Max",
+        "text": "Un étage contient-il seulement de l'attention ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Tour à étages. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P25C3",
+        "speaker": "MicroAlbert",
+        "text": "Non. Il comporte aussi d'autres transformations, notamment un réseau de neurones appliqué à chaque position.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Tour à étages. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P25C4",
+        "speaker": "Lina",
+        "text": "Plusieurs blocs transforment les représentations successivement.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Tour à étages. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "chapter": 7,
+    "chapter_title": "La citadelle Transformer",
+    "title": "Les ateliers successifs",
+    "objective": "Comprendre les couches",
+    "setting": "Deux ateliers de traitement",
+    "panels": [
+      {
+        "id": "P26C1",
+        "speaker": "VECTOR",
+        "text": "Les vecteurs traversent plusieurs blocs et évoluent.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux ateliers de traitement. VECTOR : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P26C2",
+        "speaker": "ATTENTION",
+        "text": "Chaque bloc utilise ses propres paramètres appris.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux ateliers de traitement. ATTENTION : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P26C3",
+        "speaker": "MicroAlbert",
+        "text": "Des connexions résiduelles et des normalisations contribuent aussi au fonctionnement.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux ateliers de traitement. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P26C4",
+        "speaker": "Max",
+        "text": "Ce n'est donc pas un unique tableau de liens.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux ateliers de traitement. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "chapter": 7,
+    "chapter_title": "La citadelle Transformer",
+    "title": "Les scores de sortie",
+    "objective": "Distinguer scores et probabilités",
+    "setting": "Console du vocabulaire",
+    "panels": [
+      {
+        "id": "P27C1",
+        "speaker": "MicroAlbert",
+        "text": "À la sortie, le modèle calcule des scores pour les tokens du vocabulaire.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Console du vocabulaire. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P27C2",
+        "speaker": "Lina",
+        "text": "Ces scores peuvent être négatifs ?",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Console du vocabulaire. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P27C3",
+        "speaker": "MicroAlbert",
+        "text": "Oui. Une transformation appelée softmax permet d'obtenir des probabilités.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Console du vocabulaire. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Scores → softmax → distribution ; pas de probabilités inventées non étiquetées.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P27C4",
+        "speaker": "Max",
+        "text": "Elles sont positives ou nulles en pratique et leur somme vaut 1.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Console du vocabulaire. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "chapter": 7,
+    "chapter_title": "La citadelle Transformer",
+    "title": "Retour en arrière",
+    "objective": "Identifier les paramètres",
+    "setting": "Alarme, porte atelier entraînement",
+    "panels": [
+      {
+        "id": "P28C1",
+        "speaker": "Lina",
+        "text": "Qui a réglé tous les nombres des tables et des blocs ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Alarme, porte atelier entraînement. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P28C2",
+        "speaker": "MicroAlbert",
+        "text": "L'entraînement ajuste les paramètres à partir de nombreux exemples.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Alarme, porte atelier entraînement. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P28C3",
+        "speaker": "Max",
+        "text": "Donc il faut visiter l’atelier GRADIENT pour savoir comment ils ont été réglés !",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Alarme, porte atelier entraînement. Max : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P28C4",
+        "speaker": "GRADIENT",
+        "text": "Préparez vos carnets, nous allons mesurer des erreurs.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Alarme, porte atelier entraînement. GRADIENT : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "chapter": 8,
+    "chapter_title": "La machine qui se trompe",
+    "title": "La prédiction ratée",
+    "objective": "Distinguer cible et prédiction",
+    "setting": "Table de quatre cartes",
+    "panels": [
+      {
+        "id": "P29C1",
+        "speaker": "GRADIENT",
+        "text": "Dans un exemple du corpus, après « le chat », la cible est « dort ».",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Table de quatre cartes. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P29C2",
+        "speaker": "Max",
+        "text": "Notre modèle miniature donne 0,25 à dort et 0,75 à mange.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Table de quatre cartes. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P29C3",
+        "speaker": "Lina",
+        "text": "La cible est bien dort même si mange est plus probable.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Table de quatre cartes. Lina : met en évidence le résultat décrit.",
+        "overlay": "Distribution dort 0,25, mange 0,75 ; cible dort.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P29C4",
+        "speaker": "GRADIENT",
+        "text": "Il faut une mesure de l'erreur, appelée perte.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Table de quatre cartes. GRADIENT : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "chapter": 8,
+    "chapter_title": "La machine qui se trompe",
+    "title": "Le compteur de perte",
+    "objective": "Relier probabilité cible et perte",
+    "setting": "Deux jauges",
+    "panels": [
+      {
+        "id": "P30C1",
+        "speaker": "GRADIENT",
+        "text": "Quand la probabilité du token cible augmente, la perte usuelle diminue.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux jauges. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P30C2",
+        "speaker": "Lina",
+        "text": "À 0,25, elle vaut environ 1,39 ; à 0,75, environ 0,29.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux jauges. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P30C3",
+        "speaker": "Max",
+        "text": "On ne pénalise pas simplement la longueur de la réponse !",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux jauges. Max : met en évidence le résultat décrit.",
+        "overlay": "Pertes −ln(0,25) ≈ 1,39 ; −ln(0,75) ≈ 0,29.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P30C4",
+        "speaker": "MicroAlbert",
+        "text": "Ce sont des valeurs de l'opposé du logarithme naturel de la probabilité cible. Le calcul est facultatif en SNT.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux jauges. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "chapter": 8,
+    "chapter_title": "La machine qui se trompe",
+    "title": "Des milliers d'exemples",
+    "objective": "Comprendre la moyenne des pertes",
+    "setting": "Convoyeur de cibles",
+    "panels": [
+      {
+        "id": "P31C1",
+        "speaker": "GRADIENT",
+        "text": "Nous mesurons la perte sur plusieurs positions et exemples.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Convoyeur de cibles. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P31C2",
+        "speaker": "Max",
+        "text": "Si deux pertes valent 1 et 3, leur moyenne vaut 2.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Convoyeur de cibles. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P31C3",
+        "speaker": "Lina",
+        "text": "Une seule bonne prédiction ne prouve pas que le modèle est bon partout.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Convoyeur de cibles. Lina : met en évidence le résultat décrit.",
+        "overlay": "(1+3)/2 = 2.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P31C4",
+        "speaker": "MicroAlbert",
+        "text": "L'objectif d'entraînement concerne beaucoup de données.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Convoyeur de cibles. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "chapter": 8,
+    "chapter_title": "La machine qui se trompe",
+    "title": "La salle de contrôle",
+    "objective": "Distinguer entraînement et évaluation",
+    "setting": "Deux coffres train/test",
+    "panels": [
+      {
+        "id": "P32C1",
+        "speaker": "Lina",
+        "text": "Utilisons les mêmes phrases pour vérifier les progrès !",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux coffres train/test. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P32C2",
+        "speaker": "MicroAlbert",
+        "text": "Gardons aussi des données séparées, non utilisées pour les mises à jour.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux coffres train/test. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P32C3",
+        "speaker": "Max",
+        "text": "Sinon, le modèle pourrait bien réussir les exemples déjà rencontrés.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux coffres train/test. Max : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P32C4",
+        "speaker": "GRADIENT",
+        "text": "Une baisse de perte ne garantit ni vérité ni absence de biais.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux coffres train/test. GRADIENT : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "chapter": 9,
+    "chapter_title": "La quête du paramètre idéal",
+    "title": "Le paramètre mystérieux",
+    "objective": "Introduire l'optimisation",
+    "setting": "Vallée parabolique",
+    "panels": [
+      {
+        "id": "P33C1",
+        "speaker": "GRADIENT",
+        "text": "Voici un mini-problème indépendant du vrai LLM : perte = (w − 3)².",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Vallée parabolique. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P33C2",
+        "speaker": "Max",
+        "text": "Si w vaut 8, la perte vaut 25.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Vallée parabolique. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P33C3",
+        "speaker": "Lina",
+        "text": "Si w vaut 3, elle vaut 0.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Vallée parabolique. Lina : met en évidence le résultat décrit.",
+        "overlay": "L(w) = (w − 3)² ; graphique avec minimum (3,0).",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P33C4",
+        "speaker": "GRADIENT",
+        "text": "Notre but est de réduire la perte en modifiant le paramètre w.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Vallée parabolique. GRADIENT : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "chapter": 9,
+    "chapter_title": "La quête du paramètre idéal",
+    "title": "Chaud ou froid",
+    "objective": "Comprendre le signe de pente",
+    "setting": "Robot sur la pente",
+    "panels": [
+      {
+        "id": "P34C1",
+        "speaker": "Max",
+        "text": "À w = 5, la perte vaut 4.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Robot sur la pente. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P34C2",
+        "speaker": "Lina",
+        "text": "Aller vers 4 réduit la perte à 1.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Robot sur la pente. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P34C3",
+        "speaker": "GRADIENT",
+        "text": "La pente locale est positive à droite du minimum et négative à gauche.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Robot sur la pente. GRADIENT : met en évidence le résultat décrit.",
+        "overlay": "L(5)=4, L(4)=1 ; signe de pente.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P34C4",
+        "speaker": "MicroAlbert",
+        "text": "Le gradient généralise cette information à de nombreux paramètres.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Robot sur la pente. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "chapter": 9,
+    "chapter_title": "La quête du paramètre idéal",
+    "title": "Le pas de réglage",
+    "objective": "Suivre une itération",
+    "setting": "Console de réglage",
+    "panels": [
+      {
+        "id": "P35C1",
+        "speaker": "GRADIENT",
+        "text": "Dans notre exemple, w = 8 et la pente vaut 10. Avec un pas de 0,1, on retranche 1.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Console de réglage. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P35C2",
+        "speaker": "Max",
+        "text": "Le nouveau w vaut 7 et la perte vaut 16.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Console de réglage. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P35C3",
+        "speaker": "Lina",
+        "text": "On recommence : la pente vaut 8, donc w devient 6,2.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Console de réglage. Lina : met en évidence le résultat décrit.",
+        "overlay": "Table w=8,7,6,2 ; pertes 25,16,10,24 ; pas 0,1.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P35C4",
+        "speaker": "MicroAlbert",
+        "text": "La perte vaut alors 10,24. Un pas trop grand peut faire augmenter la perte.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Console de réglage. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "chapter": 9,
+    "chapter_title": "La quête du paramètre idéal",
+    "title": "L'entraînement terminé",
+    "objective": "Comprendre le rôle du gradient",
+    "setting": "Grande salle de paramètres",
+    "panels": [
+      {
+        "id": "P36C1",
+        "speaker": "GRADIENT",
+        "text": "Dans un vrai modèle, la rétropropagation calcule des gradients et un optimiseur ajuste les paramètres.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Grande salle de paramètres. GRADIENT : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P36C2",
+        "speaker": "Max",
+        "text": "Les paramètres ne sont pas une liste de réponses enregistrées telles quelles.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Grande salle de paramètres. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P36C3",
+        "speaker": "MicroAlbert",
+        "text": "Ils encodent des régularités apprises ; une mémorisation de certains passages reste possible.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Grande salle de paramètres. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P36C4",
+        "speaker": "Lina",
+        "text": "Pour générer notre réponse maintenant, nous gardons ces paramètres fixes.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Grande salle de paramètres. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "chapter": 10,
+    "chapter_title": "La bataille du prochain token",
+    "title": "La question revient",
+    "objective": "Suivre la question initiale",
+    "setting": "Console de départ réactivée",
+    "panels": [
+      {
+        "id": "P37C1",
+        "speaker": "Lina",
+        "text": "En NSI, quel langage utilise-t-on principalement ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Console de départ réactivée. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P37C2",
+        "speaker": "TOKEN",
+        "text": "Je code le contexte fourni, y compris les éventuelles instructions de l'application.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Console de départ réactivée. TOKEN : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P37C3",
+        "speaker": "VECTOR",
+        "text": "Les identifiants deviennent des représentations numériques.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Console de départ réactivée. VECTOR : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P37C4",
+        "speaker": "MicroAlbert",
+        "text": "Après les blocs, une couche de sortie calcule les scores du prochain token.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Console de départ réactivée. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "chapter": 10,
+    "chapter_title": "La bataille du prochain token",
+    "title": "Le choix",
+    "objective": "Lire une distribution",
+    "setting": "Table de probabilités",
+    "panels": [
+      {
+        "id": "P38C1",
+        "speaker": "Max",
+        "text": "Le début de réponse déjà généré est « On utilise principalement » !",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Table de probabilités. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P38C2",
+        "speaker": "MicroAlbert",
+        "text": "Notre exemple fictif propose « Python » à 75 %, « Java » à 15 % et « C » à 10 %.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Table de probabilités. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P38C3",
+        "speaker": "Lina",
+        "text": "Si on choisit le plus probable, on obtient Python.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Table de probabilités. Lina : met en évidence le résultat décrit.",
+        "overlay": "Exemple pédagogique fictif. Préfixe déjà généré « On utilise principalement ». Tokens : ␠Python 75 %, ␠Java 15 %, ␠C 10 %. ␠ représente un espace.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P38C4",
+        "speaker": "Max",
+        "text": "Avec un tirage pondéré, un autre token pourrait sortir.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Table de probabilités. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "chapter": 10,
+    "chapter_title": "La bataille du prochain token",
+    "title": "Une boucle de plus",
+    "objective": "Décrire la génération autorégressive",
+    "setting": "Anneau de cartes",
+    "panels": [
+      {
+        "id": "P39C1",
+        "speaker": "TOKEN",
+        "text": "On ajoute « Python » à la suite du contexte déjà fourni.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Anneau de cartes. TOKEN : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P39C2",
+        "speaker": "MicroAlbert",
+        "text": "Le modèle calcule une nouvelle distribution pour le token suivant.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Anneau de cartes. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P39C3",
+        "speaker": "Lina",
+        "text": "Notre exemple propose un point à 80 % et « et » à 20 %.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Anneau de cartes. Lina : met en évidence le résultat décrit.",
+        "overlay": "Exemple pédagogique fictif. Tokens : . (80 %), ␠et (20 %). ␠ représente un espace. Le point ne signifie pas forcément arrêt.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P39C4",
+        "speaker": "Max",
+        "text": "On ajoute le point, puis on peut s'arrêter si le système décide de terminer.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Anneau de cartes. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "chapter": 10,
+    "chapter_title": "La bataille du prochain token",
+    "title": "La réponse complète",
+    "objective": "Restituer la chaîne de traitement",
+    "setting": "Retour à l'écran de chat",
+    "panels": [
+      {
+        "id": "P40C1",
+        "speaker": "Lina",
+        "text": "La réponse affichée est « On utilise principalement Python. »",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Retour à l'écran de chat. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P40C2",
+        "speaker": "Max",
+        "text": "Elle a été produite token après token, pas copiée automatiquement d'une fiche.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Retour à l'écran de chat. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P40C3",
+        "speaker": "MicroAlbert",
+        "text": "Les systèmes réels peuvent aussi limiter la longueur, émettre un token de fin ou utiliser des outils.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Retour à l'écran de chat. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P40C4",
+        "speaker": "Lina",
+        "text": "Je peux enfin raconter le voyage de ma question !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Retour à l'écran de chat. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "chapter": 11,
+    "chapter_title": "La naissance de l’assistant",
+    "title": "Le modèle et l'assistant",
+    "objective": "Distinguer préentraînement et adaptation",
+    "setting": "Deux robots, modèle et interface",
+    "panels": [
+      {
+        "id": "P41C1",
+        "speaker": "Max",
+        "text": "Un modèle qui complète du texte sait-il forcément suivre toutes les consignes ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux robots, modèle et interface. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P41C2",
+        "speaker": "MicroAlbert",
+        "text": "Non. Il peut nécessiter une adaptation supplémentaire.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux robots, modèle et interface. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P41C3",
+        "speaker": "Lina",
+        "text": "On lui présente des exemples de consignes et de réponses ?",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux robots, modèle et interface. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P41C4",
+        "speaker": "MicroAlbert",
+        "text": "Oui, c'est un exemple de post-entraînement supervisé.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux robots, modèle et interface. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "chapter": 11,
+    "chapter_title": "La naissance de l’assistant",
+    "title": "Des exemples de dialogue",
+    "objective": "Comprendre l'adaptation supervisée",
+    "setting": "Table de fiches",
+    "panels": [
+      {
+        "id": "P42C1",
+        "speaker": "MicroAlbert",
+        "text": "Une fiche dit « Explique simplement la tokenisation », avec une réponse adaptée.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Table de fiches. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P42C2",
+        "speaker": "Max",
+        "text": "L'entraînement ajuste des paramètres pour favoriser des réponses du type souhaité.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Table de fiches. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P42C3",
+        "speaker": "Lina",
+        "text": "Il ne suffit donc pas de changer la couleur de l'interface !",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Table de fiches. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P42C4",
+        "speaker": "MicroAlbert",
+        "text": "Exact. D'autres méthodes peuvent également orienter le comportement.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Table de fiches. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "chapter": 11,
+    "chapter_title": "La naissance de l’assistant",
+    "title": "Les préférences",
+    "objective": "Comprendre l'évaluation de réponses",
+    "setting": "Deux réponses fictives A et B",
+    "panels": [
+      {
+        "id": "P43C1",
+        "speaker": "Lina",
+        "text": "A donne une réponse claire, B invente un détail.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Deux réponses fictives A et B. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P43C2",
+        "speaker": "Max",
+        "text": "Nous préférons A sur cet exemple.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Deux réponses fictives A et B. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P43C3",
+        "speaker": "MicroAlbert",
+        "text": "Des méthodes de post-entraînement peuvent exploiter des préférences humaines ou d'autres signaux.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Deux réponses fictives A et B. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P43C4",
+        "speaker": "Lina",
+        "text": "Cela n'assure toujours pas que chaque réponse soit vraie.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Deux réponses fictives A et B. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "chapter": 11,
+    "chapter_title": "La naissance de l’assistant",
+    "title": "Le contexte de conversation",
+    "objective": "Distinguer contexte, outils et mémoire",
+    "setting": "Chat, carnet et loupe",
+    "panels": [
+      {
+        "id": "P44C1",
+        "speaker": "Max",
+        "text": "Pourquoi l'assistant se souvient-il de ce que je viens de dire ?",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Chat, carnet et loupe. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P44C2",
+        "speaker": "MicroAlbert",
+        "text": "L'application peut transmettre des messages précédents dans le contexte.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Chat, carnet et loupe. MicroAlbert : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P44C3",
+        "speaker": "Lina",
+        "text": "Un outil de recherche peut aussi lui fournir des informations ?",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Chat, carnet et loupe. Lina : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P44C4",
+        "speaker": "MicroAlbert",
+        "text": "Oui, si le système en dispose. Cela ne signifie pas qu'il modifie ses paramètres à chaque message.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Chat, carnet et loupe. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "chapter": 12,
+    "chapter_title": "Le piège des hallucinations",
+    "title": "Le faux certificat",
+    "objective": "Repérer une hallucination",
+    "setting": "Écran avec citation inventée",
+    "panels": [
+      {
+        "id": "P45C1",
+        "speaker": "Max",
+        "text": "Le modèle affirme : « Le langage Zorblang est obligatoire en NSI ».",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Écran avec citation inventée. Max : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P45C2",
+        "speaker": "Lina",
+        "text": "Il invente même un document officiel !",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Écran avec citation inventée. Lina : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P45C3",
+        "speaker": "MicroAlbert",
+        "text": "Un texte plausible peut être faux. Une probabilité de token n'est pas une probabilité de vérité.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Écran avec citation inventée. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Zorblang et sa citation explicitement inventés ; ne pas imiter un logo officiel.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P45C4",
+        "speaker": "Max",
+        "text": "Vérifions plutôt dans une source officielle.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Écran avec citation inventée. Max : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "chapter": 12,
+    "chapter_title": "Le piège des hallucinations",
+    "title": "L'enquête",
+    "objective": "Contrôler une information",
+    "setting": "Bibliothèque officielle, loupe",
+    "panels": [
+      {
+        "id": "P46C1",
+        "speaker": "Lina",
+        "text": "Je vérifie l'origine, la date et le contenu de la source.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Bibliothèque officielle, loupe. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P46C2",
+        "speaker": "Max",
+        "text": "Je compare avec le programme et les ressources du professeur.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Bibliothèque officielle, loupe. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P46C3",
+        "speaker": "MicroAlbert",
+        "text": "Une référence donnée par un modèle doit être vérifiée indépendamment.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Bibliothèque officielle, loupe. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P46C4",
+        "speaker": "Lina",
+        "text": "Et je ne lui envoie pas d'informations personnelles inutiles.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Bibliothèque officielle, loupe. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "chapter": 12,
+    "chapter_title": "Le piège des hallucinations",
+    "title": "Le défi final",
+    "objective": "Restituer sans aide",
+    "setting": "Six cartes mélangées",
+    "panels": [
+      {
+        "id": "P47C1",
+        "speaker": "MicroAlbert",
+        "text": "Remettez les cartes en ordre : texte, tokens/identifiants, vecteurs/positions, blocs, probabilités, sélection.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Six cartes mélangées. MicroAlbert : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P47C2",
+        "speaker": "Max",
+        "text": "Puis on ajoute le token et on recommence !",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Six cartes mélangées. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P47C3",
+        "speaker": "Lina",
+        "text": "L'entraînement est une autre phase : il ajuste les paramètres à partir des erreurs.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Six cartes mélangées. Lina : met en évidence le résultat décrit.",
+        "overlay": "Six cartes de restitution ; la flèche boucle après ajout du token.",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P47C4",
+        "speaker": "MicroAlbert",
+        "text": "Vous avez distingué les deux mécanismes essentiels.",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Six cartes mélangées. MicroAlbert : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "chapter": 12,
+    "chapter_title": "Le piège des hallucinations",
+    "title": "Le retour au lycée",
+    "objective": "Mobiliser esprit critique",
+    "setting": "Lycée, carnet refermé",
+    "panels": [
+      {
+        "id": "P48C1",
+        "speaker": "Lina",
+        "text": "Un LLM causal produit du texte en calculant des probabilités de tokens à partir d'un contexte.",
+        "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
+        "action": "Lycée, carnet refermé. Lina : présente la situation.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P48C2",
+        "speaker": "Max",
+        "text": "Ses paramètres ont été appris ; la réponse peut être utile mais fausse.",
+        "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
+        "action": "Lycée, carnet refermé. Max : réagit ou montre le mécanisme décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P48C3",
+        "speaker": "MicroAlbert",
+        "text": "Utilisez-le comme un outil, vérifiez ses affirmations et protégez vos données.",
+        "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
+        "action": "Lycée, carnet refermé. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      },
+      {
+        "id": "P48C4",
+        "speaker": "Lina",
+        "text": "Prochaine mission : fabriquer notre propre petit modèle de langage !",
+        "shot": "Plan moyen : conclusion et transition vers la suite.",
+        "action": "Lycée, carnet refermé. Lina : conclut ou amorce la scène suivante.",
+        "overlay": "",
+        "art_status": "A_GENERER"
+      }
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+
+** (process:3594): WARNING **: 18:59:49.066: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3594): WARNING **: 18:59:49.070: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:49.080: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:49.080: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3594): WARNING **: 18:59:49.135: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3594): WARNING **: 18:59:49.135: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3594): WARNING **: 18:59:49.158: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3600): WARNING **: 18:59:50.108: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3600): WARNING **: 18:59:50.112: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:50.119: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:50.119: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3600): WARNING **: 18:59:50.166: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3600): WARNING **: 18:59:50.166: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3600): WARNING **: 18:59:50.186: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3606): WARNING **: 18:59:52.208: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3606): WARNING **: 18:59:52.214: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:52.221: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:52.221: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3606): WARNING **: 18:59:52.289: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3606): WARNING **: 18:59:52.289: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3606): WARNING **: 18:59:52.316: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3612): WARNING **: 18:59:53.046: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3612): WARNING **: 18:59:53.051: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:53.057: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:53.057: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3612): WARNING **: 18:59:53.104: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3612): WARNING **: 18:59:53.104: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3612): WARNING **: 18:59:53.124: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3619): WARNING **: 18:59:54.838: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3619): WARNING **: 18:59:54.844: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:54.851: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:54.851: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3619): WARNING **: 18:59:54.912: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3619): WARNING **: 18:59:54.912: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3619): WARNING **: 18:59:54.940: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3625): WARNING **: 18:59:55.258: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3625): WARNING **: 18:59:55.263: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:55.270: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:55.270: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3625): WARNING **: 18:59:55.318: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3625): WARNING **: 18:59:55.318: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3625): WARNING **: 18:59:55.338: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3634): WARNING **: 18:59:56.767: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3634): WARNING **: 18:59:56.773: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:56.789: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:56.789: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3634): WARNING **: 18:59:56.854: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3634): WARNING **: 18:59:56.854: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3634): WARNING **: 18:59:56.873: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.
+
+** (process:3640): WARNING **: 18:59:57.379: Unable to create profile directory (Read-only file system) (30)
+
+** (inkscape:3640): WARNING **: 18:59:57.383: Failed to wrap object of type 'PangoFT2FontMap'. Hint: this error is commonly caused by failing to call a library init() function.
+** Message: 18:59:57.390: Cannot create profile directory /home/agent/.config/inkscape.
+** Message: 18:59:57.390: Inkscape will run with default settings, and new settings will not be saved. 
+
+** (inkscape:3640): WARNING **: 18:59:57.439: Could not create directory '/home/agent/.config/inkscape'
+
+** (inkscape:3640): WARNING **: 18:59:57.439: Could not create extension error log file '/home/agent/.config/inkscape/extension-errors.log'
+
+** (inkscape:3640): WARNING **: 18:59:57.463: Failed to wrap object of type 'GtkRecentManager'. Hint: this error is commonly caused by failing to call a library init() function.

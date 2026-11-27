@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="106" fill="#151d2b" font-family="DejaVu Sans" font-size="75" font-weight="bold" text-anchor="start">Le dictionnaire des numéros</text>
+<text x="2320" y="100" fill="#151d2b" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="end">CHAPITRE 3  ·  11</text>
+<g id="P11C1" transform="translate(80,143)">
+<clipPath id="clip-P11C1"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P11C1" inkscape:groupmode="layer" inkscape:label="Illustration P11C1" clip-path="url(#clip-P11C1)">
+<image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P11C1.png"/>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P11C1" inkscape:groupmode="layer" inkscape:label="Dialogue P11C1">
+<rect x="35" y="22" width="806" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 137 152 L 155 305 L 173 152" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="73" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Chaque token du vocabulaire reçoit</text>
+<text x="73" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">un identifiant entier.</text>
+</g>
+</g>
+<g id="P11C2" transform="translate(1214,143)">
+<clipPath id="clip-P11C2"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P11C2" inkscape:groupmode="layer" inkscape:label="Illustration P11C2" clip-path="url(#clip-P11C2)">
+<image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P11C2.png"/>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P11C2" inkscape:groupmode="layer" inkscape:label="Dialogue P11C2">
+<rect x="40" y="17" width="902" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 284 147 L 302 176 L 320 147" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="78" y="69" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Dans notre mini-vocabulaire, « chat » a</text>
+<text x="78" y="118" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">l’identifiant 3 et « chien » l’identifiant 4.</text>
+</g>
+</g>
+<g id="P11C3" transform="translate(80,942)">
+<clipPath id="clip-P11C3"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P11C3" inkscape:groupmode="layer" inkscape:label="Illustration P11C3" clip-path="url(#clip-P11C3)">
+<image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P11C3.png"/>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P11C3" inkscape:groupmode="layer" inkscape:label="Dialogue P11C3">
+<rect x="405" y="22" width="652" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 432 152 L 357 163 L 468 152" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="443" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">4 n&#x27;est pas plus chien que 3</text>
+<text x="443" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">n&#x27;est chat !</text>
+</g>
+<g id="diagramme-P11C3" inkscape:groupmode="layer" inkscape:label="Diagramme P11C3">
+<rect x="28" y="522" width="1050" height="222" rx="20" fill="#101c38" stroke="#29d9ff" stroke-width="3"/>
+<text x="52" y="574" fill="#fff7dc" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
+<rect x="52" y="596" width="170" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="68" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">le  →  1</text>
+<rect x="234" y="596" width="271" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="250" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">espace  →  2</text>
+<rect x="517" y="596" width="219" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="533" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">chat  →  3</text>
+<rect x="748" y="596" width="239" height="54" rx="10" fill="#d9f7ff" stroke="none" stroke-width="0"/>
+<text x="764" y="636" fill="#151d2b" font-family="DejaVu Sans" font-size="38" font-weight="normal" text-anchor="start">chien  →  4</text>
+</g>
+</g>
+<g id="P11C4" transform="translate(1214,942)">
+<clipPath id="clip-P11C4"><rect width="1106" height="774" rx="8"/></clipPath>
+<g id="art-P11C4" inkscape:groupmode="layer" inkscape:label="Illustration P11C4" clip-path="url(#clip-P11C4)">
+<image width="1106" height="774" preserveAspectRatio="xMidYMid slice" xlink:href="assets/P11C4.png"/>
+</g>
+<rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P11C4" inkscape:groupmode="layer" inkscape:label="Dialogue P11C4">
+<rect x="463" y="22" width="570" height="183" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 490 201 L 400 230 L 526 201" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="501" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Exact. Un identifiant est</text>
+<text x="501" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">une étiquette, pas une</text>
+<text x="501" y="172" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">mesure du sens.</text>
+</g>
+</g>
+</svg>

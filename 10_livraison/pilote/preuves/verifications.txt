@@ -1,0 +1,5 @@
+P09 OK : dimensions, dialogues, calques, ressources, extraction PDF.
+P10 OK : dimensions, dialogues, calques, ressources, extraction PDF.
+P11 OK : dimensions, dialogues, calques, ressources, extraction PDF.
+P12 OK : dimensions, dialogues, calques, ressources, extraction PDF.
+4 pages à 240 × 180 mm, PNG 2835 × 2126 et polices PDF incorporées.

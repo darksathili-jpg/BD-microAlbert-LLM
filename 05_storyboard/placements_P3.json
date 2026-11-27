@@ -1,0 +1,3254 @@
+[
+  {
+    "page": 1,
+    "cases": {
+      "P01C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P01C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P01C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P01C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 2,
+    "cases": {
+      "P02C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P02C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P02C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P02C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 3,
+    "cases": {
+      "P03C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P03C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P03C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P03C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 4,
+    "cases": {
+      "P04C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P04C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P04C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P04C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 5,
+    "cases": {
+      "P05C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P05C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P05C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P05C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 6,
+    "cases": {
+      "P06C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P06C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P06C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P06C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 7,
+    "cases": {
+      "P07C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P07C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P07C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P07C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 8,
+    "cases": {
+      "P08C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P08C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P08C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P08C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 9,
+    "cases": {
+      "P09C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P09C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P09C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P09C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 10,
+    "cases": {
+      "P10C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P10C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P10C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P10C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 11,
+    "cases": {
+      "P11C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P11C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P11C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P11C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 12,
+    "cases": {
+      "P12C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P12C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P12C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P12C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 13,
+    "cases": {
+      "P13C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P13C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P13C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P13C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 14,
+    "cases": {
+      "P14C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P14C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P14C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P14C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 15,
+    "cases": {
+      "P15C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P15C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P15C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P15C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 16,
+    "cases": {
+      "P16C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P16C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P16C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P16C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 17,
+    "cases": {
+      "P17C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P17C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P17C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P17C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 18,
+    "cases": {
+      "P18C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P18C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P18C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P18C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 19,
+    "cases": {
+      "P19C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P19C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P19C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P19C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 20,
+    "cases": {
+      "P20C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P20C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P20C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P20C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 21,
+    "cases": {
+      "P21C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P21C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P21C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P21C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 22,
+    "cases": {
+      "P22C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P22C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P22C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P22C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 23,
+    "cases": {
+      "P23C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P23C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P23C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P23C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 24,
+    "cases": {
+      "P24C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P24C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P24C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P24C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 25,
+    "cases": {
+      "P25C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P25C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P25C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P25C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 26,
+    "cases": {
+      "P26C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P26C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P26C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P26C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 27,
+    "cases": {
+      "P27C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P27C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P27C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P27C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 28,
+    "cases": {
+      "P28C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P28C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P28C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P28C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 29,
+    "cases": {
+      "P29C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P29C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P29C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P29C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 30,
+    "cases": {
+      "P30C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P30C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P30C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P30C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 31,
+    "cases": {
+      "P31C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P31C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P31C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P31C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 32,
+    "cases": {
+      "P32C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P32C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P32C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P32C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 33,
+    "cases": {
+      "P33C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P33C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P33C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P33C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 34,
+    "cases": {
+      "P34C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P34C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P34C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P34C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 35,
+    "cases": {
+      "P35C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P35C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P35C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P35C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 36,
+    "cases": {
+      "P36C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P36C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P36C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P36C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 37,
+    "cases": {
+      "P37C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P37C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P37C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P37C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 38,
+    "cases": {
+      "P38C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P38C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P38C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P38C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 39,
+    "cases": {
+      "P39C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P39C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P39C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P39C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 40,
+    "cases": {
+      "P40C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P40C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P40C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P40C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 41,
+    "cases": {
+      "P41C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P41C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P41C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P41C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 42,
+    "cases": {
+      "P42C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P42C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P42C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P42C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 43,
+    "cases": {
+      "P43C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P43C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P43C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P43C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 44,
+    "cases": {
+      "P44C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P44C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P44C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P44C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 45,
+    "cases": {
+      "P45C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P45C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P45C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P45C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 46,
+    "cases": {
+      "P46C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P46C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P46C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P46C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 47,
+    "cases": {
+      "P47C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P47C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P47C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION",
+        "reserve_schema": [
+          28,
+          522,
+          1050,
+          222
+        ]
+      },
+      "P47C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  },
+  {
+    "page": 48,
+    "cases": {
+      "P48C1": {
+        "cadre": [
+          80,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P48C2": {
+        "cadre": [
+          1214,
+          143,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P48C3": {
+        "cadre": [
+          80,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      },
+      "P48C4": {
+        "cadre": [
+          1214,
+          942,
+          1106,
+          774
+        ],
+        "zone_bulle_reference": [
+          36,
+          28,
+          790,
+          185
+        ],
+        "statut_geometry": "A_AJUSTER_SUR_L_ILLUSTRATION"
+      }
+    }
+  }
+]
