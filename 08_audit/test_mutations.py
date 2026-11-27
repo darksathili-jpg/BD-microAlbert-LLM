@@ -35,6 +35,17 @@ class TraceMutations(unittest.TestCase):
     def test_reference_sources_are_accepted(self):
         self.assertEqual(evaluate(self.root), [])
 
+    def test_wrong_question_id_is_detected(self):
+        self.edit_examples(lambda d: d["question_ids"].__setitem__(0, 999))
+        self.assertIn("QUESTION_IDS", evaluate(self.root))
+
+    def test_legacy_off_topic_diagram_is_detected(self):
+        path = self.root / PILOT / "P11.svg"
+        svg = path.read_text(encoding="utf-8")
+        path.write_text(svg.replace("En → 12", "chat → 3"), encoding="utf-8")
+        self.assertIn("QUESTION_CONTINUITY_P11", evaluate(self.root))
+        self.assertIn("OFF_TOPIC_P11", evaluate(self.root))
+
     def test_missing_token_space_is_detected(self):
         def mutate(examples):
             tokens = examples["question_tokens"]

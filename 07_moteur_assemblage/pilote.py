@@ -60,23 +60,30 @@ def diagram(page, data):
         split = tokens.index("␠programmation") + 1
         rows = [tokens[:split], tokens[split:]]
     elif page == 11:
-        rows = [[f'{token.strip() or "espace"}  →  {id_}' for token, id_ in data['toy_vocab'].items()]]
+        cards = [f'{t.replace(" ", "␠")} → {data["question_vocab"][t]}' for t in data["question_tokens"]]
+        rows = [cards[:5], cards[5:9], cards[9:]]
     elif page == 12:
-        vocab = data['toy_vocab']
-        rows = [[f'{vocab["le"]}, {vocab[" "]}, {vocab[noun]}  →  le {noun}']
-                for noun in ('chat', 'chien')]
+        ids = data["question_ids"]
+        reverse = {i: t for t, i in data["question_vocab"].items()}
+        decoded = "".join(reverse[i] for i in ids)
+        assert decoded == data["question"]
+        first, second = decoded.split(" utilise", 1)
+        rows = [[", ".join(map(str, ids))], [first], ["utilise" + second]]
     else:
         return []
-    parts = [rect(28, 522, 1050, 222, '#101c38', 20, '#29d9ff', 3),
-             label(52, 574, 'Exemple pédagogique fictif', 39, color=CREAM, weight='bold')]
+    compact = page in (11, 12)
+    font = 29 if compact else 37
+    start = 482 if compact else 522
+    parts = [rect(28, start, 1050, 744-start, '#101c38', 20, '#29d9ff', 3),
+             label(52, start+45, 'Exemple pédagogique fictif', 35 if compact else 39, color=CREAM, weight='bold')]
     for i, row in enumerate(rows):
         x = 52
         for card in row:
-            w = round(width(card, 37)) + 24
-            y = 596 + i * 66
-            parts += [rect(x, y, w, 54, '#d9f7ff', 10), label(x + 12, y + 40, card, 37)]
+            w = round(width(card, font)) + 24
+            y = start+66+i*(59 if compact else 66)
+            parts += [rect(x, y, w, 49 if compact else 54, '#d9f7ff', 10), label(x + 12, y + (35 if compact else 40), card, font)]
             x += w + 8
-        assert x <= 1078
+        assert x <= 1078, (page, row, x)
     return parts
 
 
@@ -161,9 +168,9 @@ def main():
                 transcription.append('  - Exemple pédagogique fictif. Cartes dans l’ordre : ' +
                                      ' | '.join(tokens) + '. ␠ représente un espace.')
             elif panel['overlay'] and n == 11:
-                transcription.append('  - Exemple pédagogique fictif. « le » → 1, espace → 2, « chat » → 3, « chien » → 4.')
+                transcription.append('  - Exemple pédagogique fictif. ' + ' | '.join(f'{t.replace(" ", "␠")} → {data["question_vocab"][t]}' for t in data["question_tokens"]) + '.')
             elif panel['overlay'] and n == 12:
-                transcription.append('  - Exemple pédagogique fictif. 1, 2, 3 → « le chat ». 1, 2, 4 → « le chien ».')
+                transcription.append('  - Exemple pédagogique fictif. ' + str(data["question_ids"]) + ' → « ' + data["question"] + ' ».')
         transcription.append('')
     (args.output / 'TRANSCRIPTION.md').write_text('\n'.join(transcription), encoding='utf-8')
 

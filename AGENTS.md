@@ -10,3 +10,6 @@ Livrer des bandes dessinées originales, lisibles et scientifiquement exactes, p
 - Le rapport final distingue tests locaux, contrôles humains, essais non réalisés et publication réelle. Aucun score automatique ne remplace une lecture visuelle.
 
 Dépôt officiel : darksathili-jpg/BD-microAlbert-LLM, branche main.
+
+## Correction de production obligatoire (pilote rejeté)
+P09–P12 : conserver la même question et le même vocabulaire `question_vocab` ; P11 montre ses 12 couples, P12 ses 12 identifiants et sa reconstruction. Les anciens `toy_vocab` et exemples animaliers ne sont plus autorisés dans le pilote, ni ses guides ou son lecteur. Le moteur et les sources ont été corrigés ; régénérer les SVG, PNG, PDF et transcription avant toute demande de validation. Exécuter `08_audit/trace_scientifique.py`, `08_audit/test_mutations.py` et `07_moteur_assemblage/verifier_pilote.py` ; inspecter les rendus réels et intégrer les données sur les cartes/consoles. Ne pas contourner les contrôles ni publier des exports périmés. L’audit des 44 pages restantes reste nécessaire.

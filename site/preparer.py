@@ -24,17 +24,15 @@ def main(sortie):
     exemples = lire("03_referentiel_scientifique/exemples.json")
     assert "".join(exemples["question_tokens"]) == exemples["question"]
     pages = lire("05_storyboard/planches.json")[8:12]
-    vocab = exemples["toy_vocab"]
+    vocab = exemples["question_vocab"]
     descriptions = {
         "P10C3": "Exemple pédagogique fictif, dans l’ordre : " + " | ".join(
             carte.replace(" ", "␠") for carte in exemples["question_tokens"]
         ) + ". ␠ représente un espace.",
         "P11C3": "Exemple pédagogique fictif. " + ", ".join(
-            f"{token.strip() or 'espace'} → {identifiant}" for token, identifiant in vocab.items()
+            f"{token.replace(' ', '␠')} → {vocab[token]}" for token in exemples["question_tokens"]
         ) + ".",
-        "P12C3": "Exemple pédagogique fictif. " + " ; ".join(
-            f'{vocab["le"]}, {vocab[" "]}, {vocab[nom]} → le {nom}' for nom in ("chat", "chien")
-        ) + ".",
+        "P12C3": "Exemple pédagogique fictif. " + str(exemples["question_ids"]) + " → " + exemples["question"] + ".",
     }
     for page in pages:
         for case in page["panels"]:
@@ -43,10 +41,7 @@ def main(sortie):
     (sortie / "donnees.js").write_text("const MICROALBERT = " + donnees + ";\n", encoding="utf-8")
     guide = (ROOT / "site/guide.html").read_text(encoding="utf-8")
     guide = guide.replace("@@QUESTION@@", html.escape(exemples["question"]))
-    for animal in ("chat", "chien"):
-        code = ", ".join(str(vocab[token]) for token in ("le", " ", animal))
-        guide = guide.replace(f"@@CODE_{animal.upper()}@@", code)
-    guide = guide.replace("@@CODE_ESPACE@@", str(vocab[" "]))
+    guide = guide.replace("@@QUESTION_IDS@@", ", ".join(map(str, exemples["question_ids"])))
     (sortie / "guide.html").write_text(guide, encoding="utf-8")
     essais = sortie / "essais"
     essais.mkdir(exist_ok=True)

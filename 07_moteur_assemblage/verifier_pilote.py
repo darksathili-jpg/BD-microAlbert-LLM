@@ -32,7 +32,10 @@ def verify(output, draft):
     assert fonts and all(row.split()[-5:-2] == ['yes', 'yes', 'yes'] for row in fonts)
     examples = load('03_referentiel_scientifique/exemples.json')
     assert ''.join(examples['question_tokens']) == examples['question']
-    assert examples['toy_vocab'] == {'le': 1, ' ': 2, 'chat': 3, 'chien': 4}
+    vocab = examples["question_vocab"]
+    assert [vocab[t] for t in examples["question_tokens"]] == examples["question_ids"]
+    reverse = {i: t for t, i in vocab.items()}
+    assert "".join(reverse[i] for i in examples["question_ids"]) == examples["question"]
     for idx, page in enumerate(load('05_storyboard/planches.json')[8:12], start=1):
         name = f"P{page['page']:02}"
         with Image.open(output / f'{name}.png') as bitmap:
@@ -58,6 +61,12 @@ def verify(output, draft):
         if idx == 2:
             for token in examples['question_tokens']:
                 assert token.replace(' ', '␠') in pdf_text
+        if idx == 3:
+            for token, identifier in vocab.items():
+                assert normalize(f'{token.replace(" ", "␠")} → {identifier}') in pdf_text
+        if idx == 4:
+            assert normalize(", ".join(map(str, examples["question_ids"]))) in pdf_text
+            assert normalize(examples["question"]) in pdf_text
         print(f'{name} OK : dimensions, dialogues, calques, ressources, extraction PDF.')
     print('4 pages à 240 × 180 mm, PNG 2835 × 2126 et polices PDF incorporées.')
 

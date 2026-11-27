@@ -17,8 +17,8 @@ class Contract(unittest.TestCase):
   self.assertEqual(len(ids),192); self.assertEqual(len(set(ids)),192)
  def test_tokenization(self):
   d=load("03_referentiel_scientifique/exemples.json"); self.assertEqual("".join(d["question_tokens"]),d["question"])
-  v=d["toy_vocab"]; self.assertEqual([v[x] for x in ["le"," ","chat"]],[1,2,3]); self.assertEqual(len(set(v.values())),len(v))
-  rev={i:t for t,i in v.items()}; self.assertEqual("".join(rev[i] for i in [1,2,4]),"le chien")
+  v=d["question_vocab"]; self.assertEqual([v[t] for t in d["question_tokens"]],d["question_ids"]); self.assertEqual(len(set(v.values())),len(v))
+  rev={i:t for t,i in v.items()}; self.assertEqual("".join(rev[i] for i in d["question_ids"]),d["question"])
  def test_corpus(self):
   d=load("03_referentiel_scientifique/exemples.json")["toy_corpus_continuations"]; self.assertEqual(d.count("dort")/len(d),.75)
  def test_embeddings(self):

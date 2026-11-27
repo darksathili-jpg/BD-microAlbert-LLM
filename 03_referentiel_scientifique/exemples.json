@@ -156,5 +156,33 @@
       3
     ],
     "mean": 2
-  }
+  },
+  "question_vocab": {
+    "En": 12,
+    " NSI": 47,
+    ",": 8,
+    " quel": 21,
+    " langage": 36,
+    " de": 5,
+    " programmation": 73,
+    " utilise": 29,
+    "-t": 51,
+    "-on": 52,
+    " principalement": 84,
+    " ?": 9
+  },
+  "question_ids": [
+    12,
+    47,
+    8,
+    21,
+    36,
+    5,
+    73,
+    29,
+    51,
+    52,
+    84,
+    9
+  ]
 }

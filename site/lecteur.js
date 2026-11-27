@@ -92,13 +92,14 @@ function charger(data) {
     document.querySelector("#tokens").replaceChildren(...cartes);
     document.querySelector("#phrase").textContent = data.examples.question_tokens.join("");
   });
-  const vocabulaire = new Map(Object.entries(data.examples.toy_vocab).map(([token, id]) => [String(id), token]));
+  const vocabulaire = new Map(Object.entries(data.examples.question_vocab).map(([token, id]) => [String(id), token]));
+  document.querySelector("#ids").value = data.examples.question_ids.join(", ");
   document.querySelector("#decode").addEventListener("submit", event => {
     event.preventDefault();
     const ids = document.querySelector("#ids").value.split(",").map(id => id.trim());
     document.querySelector("#resultat").textContent = ids.every(id => vocabulaire.has(id))
       ? `Texte reconstruit : « ${ids.map(id => vocabulaire.get(id)).join("")} »`
-      : "Utilise uniquement les identifiants 1 à 4, séparés par des virgules.";
+      : "Utilise les identifiants du vocabulaire de la question, séparés par des virgules.";
   });
 }
 afficher();

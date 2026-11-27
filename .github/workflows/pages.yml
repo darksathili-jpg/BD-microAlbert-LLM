@@ -22,6 +22,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python 08_audit/test_contract.py
+      - run: python 08_audit/trace_scientifique.py
+      - run: python 08_audit/test_mutations.py
       - run: python site/preparer.py dist
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

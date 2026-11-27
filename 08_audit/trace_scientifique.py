@@ -42,6 +42,11 @@ def evaluate(root):
     issues = []
     if data["question"] != QUESTION or "".join(data["question_tokens"]) != QUESTION:
         issues.append("TOKEN_RECONSTRUCTION")
+    vocab = data.get("question_vocab", {})
+    ids = data.get("question_ids", [])
+    expected_ids = [12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9]
+    if ids != expected_ids or [vocab.get(t) for t in data["question_tokens"]] != ids or len(set(vocab.values())) != len(vocab):
+        issues.append("QUESTION_IDS")
     if data["causal_mask"] != [[int(j <= i) for j in range(4)] for i in range(4)]:
         issues.append("CAUSAL_MASK")
     steps, answer = replay(data["generation_fixture"])
@@ -51,6 +56,9 @@ def evaluate(root):
     panels = {panel["id"]: panel for page in storyboard for panel in page["panels"]}
     anchors = {
         "P01C1": QUESTION, "P01C3": ANSWER, "P10C1": f"Voici « {QUESTION} »",
+        "P11C2": "Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !",
+        "P12C1": "Encode la question de Lina avec les identifiants de la page précédente.",
+        "P12C3": "Je décode les douze numéros : je retrouve exactement ta question !",
         "P37C1": QUESTION, "P38C1": f"Le début de réponse déjà généré est « {steps[0]['prefix']} » !",
         "P40C1": f"La réponse affichée est « {ANSWER} »",
     }
@@ -75,6 +83,17 @@ def evaluate(root):
             diagram = svg.find(f".//{SVG}g[@id='diagramme-P10C3']")
             cards = [] if diagram is None else ["".join(t.itertext()) for t in diagram.iter(SVG + "text")]
             overlay_drift |= cards[1:] != [token.replace(" ", "␠") for token in data["question_tokens"]]
+        if page["page"] in (11, 12):
+            diagram = svg.find(f".//{SVG}g[@id='diagramme-P{page['page']:02}C3']")
+            cards = [] if diagram is None else ["".join(t.itertext()) for t in diagram.iter(SVG + "text")][1:]
+            expected = ([f'{t.replace(" ", "␠")} → {vocab.get(t)}' for t in data["question_tokens"]]
+                        if page["page"] == 11 else [", ".join(map(str, ids)), *QUESTION.split(" utilise", 1)])
+            if page["page"] == 12:
+                expected[2] = "utilise" + expected[2]
+            if cards != expected:
+                issues.append(f"QUESTION_CONTINUITY_P{page['page']}")
+            if re.search(r"\b(?:chat|chien)\b", " ".join(svg.getroot().itertext()), re.I):
+                issues.append(f"OFF_TOPIC_P{page['page']}")
         for panel in page["panels"]:
             bubble = svg.find(f".//{SVG}g[@id='dialogue-{panel['id']}']")
             words = [] if bubble is None else ["".join(t.itertext()) for t in bubble.iter(SVG + "text")]

@@ -470,7 +470,7 @@
       {
         "id": "P11C1",
         "speaker": "TOKEN",
-        "text": "Chaque token du vocabulaire reçoit un identifiant entier.",
+        "text": "Chaque carte de notre question reçoit un identifiant entier, tiré du vocabulaire.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Armoire de cases numérotées. TOKEN : présente la situation.",
         "overlay": "",
@@ -479,25 +479,25 @@
       {
         "id": "P11C2",
         "speaker": "Max",
-        "text": "Dans notre mini-vocabulaire, « chat » a l’identifiant 3 et « chien » l’identifiant 4.",
+        "text": "Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Armoire de cases numérotées. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Max montre les deux cartes En (12) et ␠NSI (47) ; inscrire les deux associations sur les cartes ou dans leur proximité immédiate.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P11C3",
         "speaker": "Lina",
-        "text": "Ces numéros servent juste à retrouver les cartes !",
+        "text": "On fait pareil pour les douze cartes, sans changer leur ordre.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Armoire de cases numérotées. Lina : met en évidence le résultat décrit.",
-        "overlay": "Mini-vocabulaire le=1, espace=2, chat=3, chien=4.",
+        "overlay": "Afficher les 12 couples token-identifiant de question_vocab, dans l’ordre de question_tokens ; ␠ représente un espace.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P11C4",
         "speaker": "MicroAlbert",
-        "text": "Exact. Un identifiant est une étiquette, pas une mesure du sens.",
+        "text": "Un identifiant est une étiquette, pas une mesure du sens.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Armoire de cases numérotées. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -516,7 +516,7 @@
       {
         "id": "P12C1",
         "speaker": "TOKEN",
-        "text": "À toi : encode « le chat » avec les identifiants de notre table.",
+        "text": "Encode la question de Lina avec les identifiants de la page précédente.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Console et cartes détachables. TOKEN : présente la situation.",
         "overlay": "",
@@ -525,25 +525,25 @@
       {
         "id": "P12C2",
         "speaker": "Lina",
-        "text": "1, 2, 3 !",
+        "text": "Voilà les douze identifiants, dans le bon ordre !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Console et cartes détachables. Lina : réagit ou montre le mécanisme décrit.",
+        "action": "Lina valide la séquence d’identifiants de la question, dans son ordre initial.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P12C3",
         "speaker": "Max",
-        "text": "Je décode 1, 2, 4 : « le chien ».",
+        "text": "Je décode les douze numéros : je retrouve exactement ta question !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Console et cartes détachables. Max : met en évidence le résultat décrit.",
-        "overlay": "[1,2,3] → le chat ; [1,2,4] → le chien.",
+        "action": "Max actionne la console : afficher la séquence d’entiers puis le texte original reconstruit.",
+        "overlay": "Afficher question_ids dans l’ordre, puis reconstruire exactement question en utilisant question_vocab.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P12C4",
         "speaker": "MicroAlbert",
-        "text": "Les identifiants sont prêts à entrer dans le modèle.",
+        "text": "Notre question est maintenant une suite d’entiers, prête à entrer dans le modèle.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console et cartes détachables. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
