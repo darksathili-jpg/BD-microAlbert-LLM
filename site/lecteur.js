@@ -83,22 +83,24 @@ function charger(data) {
     }
     texte.append(titre, dialogues);
   }
+  const tokens = data.examples.tokenisation_gpt2.tokens;
   document.querySelector("#cartes").addEventListener("click", () => {
-    const cartes = data.examples.question_tokens.map(token => {
+    const cartes = tokens.map(token => {
       const carte = document.createElement("li");
-      carte.textContent = token.replaceAll(" ", "␠");
+      carte.textContent = `${token.position} · ${token.texte.replaceAll(" ", "␠")} · ID ${token.id}`;
+      carte.title = `Octets : ${token.octets.join(", ")}`;
       return carte;
     });
     document.querySelector("#tokens").replaceChildren(...cartes);
-    document.querySelector("#phrase").textContent = data.examples.question_tokens.join("");
+    document.querySelector("#phrase").textContent = tokens.map(token => token.texte).join("");
   });
-  const vocabulaire = new Map(Object.entries(data.examples.question_vocab).map(([token, id]) => [String(id), token]));
-  document.querySelector("#ids").value = data.examples.question_ids.join(", ");
+  const vocabulaire = new Map(tokens.map(token => [String(token.id), token.octets]));
+  document.querySelector("#ids").value = tokens.map(token => token.id).join(", ");
   document.querySelector("#decode").addEventListener("submit", event => {
     event.preventDefault();
     const ids = document.querySelector("#ids").value.split(",").map(id => id.trim());
     document.querySelector("#resultat").textContent = ids.every(id => vocabulaire.has(id))
-      ? `Texte reconstruit : « ${ids.map(id => vocabulaire.get(id)).join("")} »`
+      ? `Texte reconstruit : « ${new TextDecoder().decode(Uint8Array.from(ids.flatMap(id => vocabulaire.get(id))))} »`
       : "Utilise les identifiants du vocabulaire de la question, séparés par des virgules.";
   });
 }

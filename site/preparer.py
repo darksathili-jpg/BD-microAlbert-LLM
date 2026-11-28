@@ -22,17 +22,25 @@ def main(sortie):
     for fichier in (*[f"P{n:02}.png" for n in range(9, 13)], "MicroAlbert-Chapitre-03.pdf"):
         shutil.copy2(PILOTE / fichier, images)
     exemples = lire("03_referentiel_scientifique/exemples.json")
-    assert "".join(exemples["question_tokens"]) == exemples["question"]
+    mesure = exemples["tokenisation_gpt2"]
+    assert mesure["texte_decode"] == mesure["texte_original"] == exemples["question"]
     pages = lire("05_storyboard/planches.json")[8:12]
-    vocab = exemples["question_vocab"]
+    tokens = mesure["tokens"]
+    affiche = [t["texte"].replace(" ", "␠") for t in tokens]
+    ids = [t["id"] for t in tokens]
+    dernier = mesure["trace_fusions"]["etapes"][-1]
     descriptions = {
-        "P10C3": "Exemple pédagogique fictif, dans l’ordre : " + " | ".join(
-            carte.replace(" ", "␠") for carte in exemples["question_tokens"]
-        ) + ". ␠ représente un espace.",
-        "P11C3": "Exemple pédagogique fictif. " + ", ".join(
-            f"{token.replace(' ', '␠')} → {vocab[token]}" for token in exemples["question_tokens"]
+        "P09C3": "Corpus fictif : la paire a + b apparaît deux fois, la paire a + c une fois. La presse réunit a et b en ab.",
+        "P10C3": f'{mesure["nombre_tokens"]} tokens mesurés avec GPT-2 : ' + " | ".join(affiche)
+                  + ". ␠ représente un espace.",
+        "P10C4": "Dernière fusion mesurée : "
+                  + f'{dernier["gauche"]} + {dernier["droite"]} → {dernier["fusion"]}'.replace(" ", "␠")
+                    .replace("␠+␠", " + ").replace("␠→␠", " → ")
+                  + ". Deux tokens restent : " + " | ".join(x.replace(" ", "␠") for x in dernier["etat"]) + ".",
+        "P11C3": "Couples GPT-2, dans l’ordre : " + ", ".join(
+            f"{texte} → {token['id']}" for texte, token in zip(affiche, tokens)
         ) + ".",
-        "P12C3": "Exemple pédagogique fictif. " + str(exemples["question_ids"]) + " → " + exemples["question"] + ".",
+        "P12C3": ", ".join(map(str, ids)) + " → " + mesure["texte_decode"],
     }
     for page in pages:
         for case in page["panels"]:
@@ -41,11 +49,12 @@ def main(sortie):
     (sortie / "donnees.js").write_text("const MICROALBERT = " + donnees + ";\n", encoding="utf-8")
     guide = (ROOT / "site/guide.html").read_text(encoding="utf-8")
     guide = guide.replace("@@QUESTION@@", html.escape(exemples["question"]))
-    guide = guide.replace("@@QUESTION_IDS@@", ", ".join(map(str, exemples["question_ids"])))
+    guide = guide.replace("@@QUESTION_IDS@@", ", ".join(map(str, ids)))
+    guide = guide.replace("@@VERSION@@", html.escape(mesure["version"]))
     (sortie / "guide.html").write_text(guide, encoding="utf-8")
     essais = sortie / "essais"
     essais.mkdir(exist_ok=True)
-    for fichier in ("A-P09.png", "C-P09.png", "COMPARATIF.md"):
+    for fichier in ("Comparatif-P09.jpg", "COMPARATIF.md"):
         shutil.copy2(ROOT / "docs/comparatif-P09" / fichier, essais)
     (sortie / ".nojekyll").touch()
 

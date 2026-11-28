@@ -1,21 +1,22 @@
 name                                 type              encoding         emb sub uni object ID
 ------------------------------------ ----------------- ---------------- --- --- --- ---------
-WZIXXI+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes      7  0
-OXDCEM+DejaVuSans                    TrueType          WinAnsi          yes yes yes      8  0
-ZNVNEQ+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     10  0
-ETOPBD+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes     57  0
-SXJIDR+DejaVuSans                    TrueType          WinAnsi          yes yes yes     59  0
-BYUSZW+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     60  0
-XBNCQL+NotoSansSymbols2-Regular      CID TrueType      Identity-H       yes yes yes     62  0
-ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     64  0
-FXXTSZ+CairoFont-3-1                 CID Type 0C       Identity-H       yes yes yes     66  0
-KQECTM+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes    128  0
-WNCNZU+DejaVuSans                    TrueType          WinAnsi          yes yes yes    130  0
-DNIJXT+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    131  0
-QSQLGL+CairoFont-2-1                 CID Type 0C       Identity-H       yes yes yes    133  0
-XBNCQL+NotoSansSymbols2-Regular      CID TrueType      Identity-H       yes yes yes    134  0
-ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes    136  0
-CKKEQG+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes    199  0
-ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes    200  0
-GPTMYJ+DejaVuSans                    TrueType          WinAnsi          yes yes yes    202  0
-WGIHTV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    203  0
+YCHADF+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes      7  0
+RRNBUS+DejaVuSans                    TrueType          WinAnsi          yes yes yes      8  0
+LVDXAO+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     10  0
+ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     13  0
+ICKUOC+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes     64  0
+UYWYYI+DejaVuSans                    TrueType          WinAnsi          yes yes yes     66  0
+LVDXAO+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     67  0
+XBNCQL+NotoSansSymbols2-Regular      CID TrueType      Identity-H       yes yes yes     69  0
+FXXTSZ+CairoFont-3-1                 CID Type 0C       Identity-H       yes yes yes     72  0
+CXUFUE+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes     73  0
+FGLEIY+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes    135  0
+SBTQXT+DejaVuSans                    TrueType          WinAnsi          yes yes yes    137  0
+WGIHTV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    138  0
+QSQLGL+CairoFont-2-1                 CID Type 0C       Identity-H       yes yes yes    140  0
+XBNCQL+NotoSansSymbols2-Regular      CID TrueType      Identity-H       yes yes yes    141  0
+ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes    143  0
+GHJUKT+DejaVuSans-Bold               TrueType          WinAnsi          yes yes yes    206  0
+ILKJZY+DejaVuSans-Bold               CID TrueType      Identity-H       yes yes yes    207  0
+ODIZBH+DejaVuSans                    TrueType          WinAnsi          yes yes yes    209  0
+WGIHTV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    210  0

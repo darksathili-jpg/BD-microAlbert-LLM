@@ -378,7 +378,7 @@
       {
         "id": "P09C1",
         "speaker": "TOKEN",
-        "text": "Bienvenue ! Je découpe le texte selon les règles de mon tokeniseur.",
+        "text": "Bienvenue ! Je découpe le texte avec des règles de fusion. Cette méthode s’appelle BPE.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Hall de découpage. TOKEN : présente la situation.",
         "overlay": "",
@@ -387,7 +387,7 @@
       {
         "id": "P09C2",
         "speaker": "Lina",
-        "text": "Un token est-il toujours un mot ?",
+        "text": "Comment choisit-on les morceaux à réunir ?",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Hall de découpage. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -396,16 +396,16 @@
       {
         "id": "P09C3",
         "speaker": "TOKEN",
-        "text": "Non. Il peut contenir un mot, un morceau de mot, un signe ou un espace.",
+        "text": "Pendant l’apprentissage, BPE fusionne une paire fréquente. Ici, a et b gagnent !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Hall de découpage. TOKEN : met en évidence le résultat décrit.",
-        "overlay": "",
+        "action": "TOKEN actionne une presse. Deux tuiles entrent par la gauche et en ressortent jointes.",
+        "overlay": "Montrer la presse, a et b en entrée et ab en sortie. Afficher les effectifs du corpus fictif.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P09C4",
         "speaker": "Max",
-        "text": "Alors deux tokeniseurs peuvent découper différemment !",
+        "text": "On répète l’opération pour apprendre des règles. En usage, GPT-2 les applique sans les réapprendre.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Hall de découpage. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -433,7 +433,7 @@
       {
         "id": "P10C2",
         "speaker": "TOKEN",
-        "text": "Dans notre découpage fictif, ␠ représente un espace.",
+        "text": "GPT-2 pré-découpe le texte, puis fusionne des octets dans chaque morceau. ␠ indique un espace.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Convoyeur de cartes. TOKEN : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -442,19 +442,19 @@
       {
         "id": "P10C3",
         "speaker": "Max",
-        "text": "Chaque carte doit conserver tous les caractères, y compris les espaces.",
+        "text": "Regarde : des mots se retrouvent en plusieurs morceaux sur le convoyeur !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Convoyeur de cartes. Max : met en évidence le résultat décrit.",
-        "overlay": "Afficher la segmentation canonique de question_tokens dans exemples.json ; rendre les espaces visibles.",
+        "overlay": "Afficher dans l’ordre tous les tokens mesurés avec tiktoken (GPT-2).",
         "art_status": "A_GENERER"
       },
       {
         "id": "P10C4",
         "speaker": "MicroAlbert",
-        "text": "En recollant nos cartes dans l’ordre, on retrouve le texte à l’identique.",
+        "text": "Ici, « ␠ut » et « il » fusionnent. « ise » reste un autre token.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Convoyeur de cartes. MicroAlbert : conclut ou amorce la scène suivante.",
-        "overlay": "",
+        "overlay": "Montrer la dernière fusion mesurée sur « ␠utilise » et les deux tokens obtenus.",
         "art_status": "A_GENERER"
       }
     ]
@@ -470,7 +470,7 @@
       {
         "id": "P11C1",
         "speaker": "TOKEN",
-        "text": "Chaque carte de notre question reçoit un identifiant entier, tiré du vocabulaire.",
+        "text": "GPT-2 retrouve chaque morceau dans son vocabulaire. Chaque token a son propre identifiant.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Armoire de cases numérotées. TOKEN : présente la situation.",
         "overlay": "",
@@ -479,25 +479,25 @@
       {
         "id": "P11C2",
         "speaker": "Max",
-        "text": "Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !",
+        "text": "« En » porte le numéro 4834. « ␠NS » porte le numéro 10896. Le I a sa propre carte !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Max montre les deux cartes En (12) et ␠NSI (47) ; inscrire les deux associations sur les cartes ou dans leur proximité immédiate.",
+        "action": "Max tient deux cartes blanches avec les tokens mesurés En et ␠NS et leurs identifiants GPT-2.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P11C3",
         "speaker": "Lina",
-        "text": "On fait pareil pour les douze cartes, sans changer leur ordre.",
+        "text": "Le tiret revient deux fois. Même identifiant, deux positions.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Armoire de cases numérotées. Lina : met en évidence le résultat décrit.",
-        "overlay": "Afficher les 12 couples token-identifiant de question_vocab, dans l’ordre de question_tokens ; ␠ représente un espace.",
+        "overlay": "Afficher les 21 couples ordonnés avec leurs valeurs GPT-2 réelles.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P11C4",
         "speaker": "MicroAlbert",
-        "text": "Un identifiant est une étiquette, pas une mesure du sens.",
+        "text": "Un identifiant désigne un token. Il ne donne ni sa place ni son sens.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Armoire de cases numérotées. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -516,7 +516,7 @@
       {
         "id": "P12C1",
         "speaker": "TOKEN",
-        "text": "Encode la question de Lina avec les identifiants de la page précédente.",
+        "text": "Entre les identifiants des cartes de Lina dans l’ordre.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Console et cartes détachables. TOKEN : présente la situation.",
         "overlay": "",
@@ -525,25 +525,25 @@
       {
         "id": "P12C2",
         "speaker": "Lina",
-        "text": "Voilà les douze identifiants, dans le bon ordre !",
+        "text": "De la position zéro à la dernière, je garde tous les identifiants dans l’ordre !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Lina valide la séquence d’identifiants de la question, dans son ordre initial.",
+        "action": "Lina vérifie les plages de positions 0–6, 7–13 et 14–20 sur les trois touches de la console.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P12C3",
         "speaker": "Max",
-        "text": "Je décode les douze numéros : je retrouve exactement ta question !",
+        "text": "Je décode toute la suite. La console a retrouvé la question, espaces compris !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Max actionne la console : afficher la séquence d’entiers puis le texte original reconstruit.",
-        "overlay": "Afficher question_ids dans l’ordre, puis reconstruire exactement question en utilisant question_vocab.",
+        "overlay": "Afficher les identifiants GPT-2 dans l’ordre, puis le texte exact décodé.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P12C4",
         "speaker": "MicroAlbert",
-        "text": "Notre question est maintenant une suite d’entiers, prête à entrer dans le modèle.",
+        "text": "Voilà les identifiants que le modèle peut transformer en vecteurs. En route !",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console et cartes détachables. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -562,7 +562,7 @@
       {
         "id": "P13C1",
         "speaker": "VECTOR",
-        "text": "Notre carte « En » porte l’identifiant 12. Je prends son vecteur dans la table du modèle.",
+        "text": "Notre carte « En » porte l’identifiant GPT-2 4834. Dans un modèle, cet identifiant permet de trouver son vecteur.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Salle des coordonnées lumineuses. VECTOR : présente la situation.",
         "overlay": "",
@@ -580,10 +580,10 @@
       {
         "id": "P13C3",
         "speaker": "VECTOR",
-        "text": "Oui. Dans cette démonstration, la carte « En » a pour vecteur (1 ; 2). En pratique, on utilise souvent bien plus de nombres.",
+        "text": "On dessine ici un vecteur fictif pour « En » : (1 ; 2). En pratique, les vecteurs ont souvent bien plus de composantes.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Salle des coordonnées lumineuses. VECTOR : met en évidence le résultat décrit.",
-        "overlay": "Table d’embeddings fictifs. Utiliser question_vocab pour l’identifiant du token En et question_embeddings_2d pour son vecteur. La table ne montre qu’un extrait.",
+        "overlay": "Extrait d’une table fictive. Identifiant du token tiré de tokenisation_gpt2.tokens et coordonnées de question_embeddings_2d. Préciser que les coordonnées ne sont pas des poids de GPT-2.",
         "art_status": "A_GENERER"
       },
       {
@@ -608,7 +608,7 @@
       {
         "id": "P14C1",
         "speaker": "VECTOR",
-        "text": "Plaçons trois cartes de ta question : « En » en (1 ; 2), « ␠NSI » en (2 ; 2) et « , » en (8 ; 1).",
+        "text": "Plaçons trois tokens de la question : « En » en (1 ; 2), « ␠NS » en (2 ; 2), « , » en (8 ; 1).",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Carte 2D au sol. VECTOR : présente la situation.",
         "overlay": "",
@@ -617,7 +617,7 @@
       {
         "id": "P14C2",
         "speaker": "Lina",
-        "text": "Sur cette grille, « En » est près de « ␠NSI ». C’est comme lire les coordonnées d’un point sur une carte.",
+        "text": "Sur cette grille, « En » est près de « ␠NS ». C’est comme lire les coordonnées d’un point sur une carte.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Carte 2D au sol. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -663,7 +663,7 @@
       {
         "id": "P15C2",
         "speaker": "VECTOR",
-        "text": "Si notre tokeniseur donne le même identifiant à la virgule, son embedding de départ est le même.",
+        "text": "Dans notre exemple, la virgule porte l’identifiant GPT-2 11 dans les deux débuts. Le vecteur de départ est le même.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux bandes de cartes, préfixes distincts et même token virgule. VECTOR : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -675,7 +675,7 @@
         "text": "À la position de la virgule, les couches peuvent utiliser les tokens précédents. Ils diffèrent dans les deux exemples.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux bandes de cartes, préfixes distincts et même token virgule. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Comparer les préfixes « En NSI, » et « En seconde, ». Montrer la même carte virgule et son identifiant canonique sur les deux rails. Mettre en évidence les tokens qui précèdent la virgule, sans en faire des sorties calculées.",
+        "overlay": "Comparer les préfixes « En NSI, » et « En seconde, ». Marquer le même identifiant GPT-2 pour la virgule (lu dans tokenisation_gpt2.tokens). Mettre en évidence les contextes antérieurs différents. Aucun vecteur contextualisé calculé.",
         "art_status": "A_GENERER"
       },
       {
@@ -700,7 +700,7 @@
       {
         "id": "P16C1",
         "speaker": "VECTOR",
-        "text": "Quel écart horizontal sépare « En » et « ␠NSI » sur notre carte ?",
+        "text": "Quel écart horizontal sépare « En » et « ␠NS » sur notre carte ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Grille, carnet. VECTOR : présente la situation.",
         "overlay": "",
@@ -721,7 +721,7 @@
         "text": "Et la virgule est plus loin de « En » sur notre carte.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Grille, carnet. Lina : met en évidence le résultat décrit.",
-        "overlay": "Réutiliser la carte question_embeddings_2d. Calculer l’écart horizontal entre En et ␠NSI en soustrayant les abscisses.",
+        "overlay": "Réutiliser la carte question_embeddings_2d. Calculer l’écart horizontal entre « En » et « ␠NS » en soustrayant les abscisses.",
         "art_status": "A_GENERER"
       },
       {
@@ -746,7 +746,7 @@
       {
         "id": "P17C1",
         "speaker": "Max",
-        "text": "Dans ma question, « ␠langage » passe avant « ␠programmation ».",
+        "text": "Dans ta question, « ␠lang » passe avant « ␠program ». Ce sont deux fragments de mots.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Deux trains de cartes, question canonique et permutation. Max : présente la situation.",
         "overlay": "",
@@ -755,10 +755,10 @@
       {
         "id": "P17C2",
         "speaker": "Lina",
-        "text": "Si on échange ces deux cartes, on lit « quel programmation de langage… ». L’ordre compte !",
+        "text": "Si on échange ces deux cartes, on lit « quel programage de langmation… ». L’ordre compte !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux trains de cartes, question canonique et permutation. Lina : réagit ou montre le mécanisme décrit.",
-        "overlay": "Afficher les cartes question_tokens dans l’ordre canonique, puis toutes dans le même ordre sauf échange des éléments d’index 4 et 6. ␠ rend les espaces visibles.",
+        "overlay": "Afficher tokenisation_gpt2.tokens dans l’ordre puis la permutation de question_permutation. Montrer les deux fragments qui changent de place. ␠ rend les espaces visibles. La permutation manipule les cartes déjà tokenisées.",
         "art_status": "A_GENERER"
       },
       {
@@ -787,23 +787,23 @@
     "chapter_title": "Le secret de l’ordre",
     "title": "Les places numérotées",
     "objective": "Représenter des positions",
-    "setting": "Train avec douze positions numérotées de 0 à 11",
+    "setting": "Train des 21 positions GPT-2 numérotées de 0 à 20",
     "panels": [
       {
         "id": "P18C1",
         "speaker": "VECTOR",
-        "text": "« En » occupe la place 0. « ␠NSI » occupe la place 1. Puis vient la virgule, place 2.",
+        "text": "« En » occupe la place 0. « ␠NS » la place 1, « I » la place 2 et « , » la place 3.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Train avec douze positions numérotées de 0 à 11. VECTOR : présente la situation.",
+        "action": "Train des 21 positions GPT-2 numérotées de 0 à 20. VECTOR : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P18C2",
         "speaker": "Max",
-        "text": "La place de « En » est 0, mais son identifiant est 12.",
+        "text": "La place de « En » est 0, mais son identifiant est 4834.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Train avec douze positions numérotées de 0 à 11. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Train des 21 positions GPT-2 numérotées de 0 à 20. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
@@ -812,16 +812,16 @@
         "speaker": "MicroAlbert",
         "text": "Les architectures utilisent divers mécanismes pour représenter les positions.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Train avec douze positions numérotées de 0 à 11. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Construire le train en numérotant question_tokens à partir de 0. Mettre les positions et question_ids sur deux lignes séparées. La dernière position est 11.",
+        "action": "Train des 21 positions GPT-2 numérotées de 0 à 20. MicroAlbert : met en évidence le résultat décrit.",
+        "overlay": "Dériver les deux lignes des champs position et id de tokenisation_gpt2.tokens. La dernière position est 20. Un identifiant peut se répéter à des positions distinctes.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P18C4",
         "speaker": "Lina",
-        "text": "Ce train montre les douze positions de notre exemple.",
+        "text": "Ce train montre les 21 positions de notre question.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Train avec douze positions numérotées de 0 à 11. Lina : conclut ou amorce la scène suivante.",
+        "action": "Train des 21 positions GPT-2 numérotées de 0 à 20. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -838,7 +838,7 @@
       {
         "id": "P19C1",
         "speaker": "Lina",
-        "text": "Dans notre jeu, « ␠langage » et « ␠programmation » gardent leurs identifiants quand on les échange.",
+        "text": "Dans notre jeu, « ␠lang » et « ␠program » gardent leurs identifiants quand on échange les cartes.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Rails bifurqués. Lina : présente la situation.",
         "overlay": "",
@@ -847,10 +847,10 @@
       {
         "id": "P19C2",
         "speaker": "Max",
-        "text": "Leurs positions 4 et 6 s’échangent. Remettons les cartes en ordre pour la suite.",
+        "text": "Leurs positions 6 et 9 s’échangent. Remettons les cartes en ordre pour la suite.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Rails bifurqués. Max : réagit ou montre le mécanisme décrit.",
-        "overlay": "Comparer les cartes d’index 4 et 6. Montrer leur permutation puis leur remise en place. Dériver les identifiants de question_vocab dans les deux états.",
+        "overlay": "Comparer les deux cases source de question_permutation. Montrer leurs identifiants GPT-2 aux positions initiales, après échange et après restauration. Ne pas retokeniser le texte permuté pour illustrer ce jeu.",
         "art_status": "A_GENERER"
       },
       {
@@ -939,7 +939,7 @@
       {
         "id": "P21C2",
         "speaker": "Lina",
-        "text": "Dans ma question, « ␠langage » vient après « ␠NSI ». Il peut donc consulter « ␠NSI ».",
+        "text": "Dans ma question, « ␠lang » vient après « ␠NS ». Cette position peut donc consulter celle de « ␠NS ».",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Ponts lumineux entre cartes. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -948,10 +948,10 @@
       {
         "id": "P21C3",
         "speaker": "Max",
-        "text": "« ␠NSI » arrive plus tôt : il ne peut pas consulter « ␠langage ».",
+        "text": "« ␠NS » arrive plus tôt. Sa position ne peut pas consulter celle de « ␠lang ».",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.",
-        "overlay": "Utiliser question_tokens et leurs indices. Flèches d’exemple de la requête 4 (␠langage) vers la clé 1 (␠NSI) et vers elle-même. La requête 1 vers la clé 4 est masquée. Le schéma illustre des liens autorisés, sans prétendre montrer tous les liens ni leurs poids.",
+        "overlay": "Utiliser tokenisation_gpt2.tokens et question_liens_causaux. Montrer les liens autorisés de la requête vers la clé précédente choisie et vers elle-même, ainsi que le lien inverse masqué. Le schéma ne montre pas des poids d’attention mesurés.",
         "art_status": "A_GENERER"
       },
       {
@@ -1086,10 +1086,10 @@
       {
         "id": "P24C3",
         "speaker": "Lina",
-        "text": "« ␠quel » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.",
+        "text": "« , » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Grille triangulaire de quatre positions. Lina : met en évidence le résultat décrit.",
-        "overlay": "Extrait des quatre premières cartes de question_tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.",
+        "overlay": "Extrait des quatre premières cartes de tokenisation_gpt2.tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.",
         "art_status": "A_GENERER"
       },
       {

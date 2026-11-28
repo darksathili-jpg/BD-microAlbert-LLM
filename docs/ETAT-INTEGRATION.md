@@ -12,4 +12,4 @@ Chrome du Cloud a affiché la planche 10 à 2 835 px de large et le lecteur a r�
 
 Le workflow GitHub a réussi les tests contractuels et la construction lors du push initial. L’étape `configure-pages` a échoué car Pages n’est pas activé. L’API de création du site a refusé le jeton d’intégration avec HTTP 403. L’URL publique a répondu 404. Le lecteur pilote reste consultable dans l’aperçu Cloud.
 
-La version corrigée du pilote affiche les douze cartes de la question canonique. Les trois cases de démonstration ont été régénérées individuellement. La trace et ses quatre mutations sont vérifiées dans le workflow.
+La version GPT-2 affiche la séquence mesurée de 21 tokens et sa reconstruction. P09C3 a été redessinée pour montrer une presse de fusion. La trace, les mutations et la comparaison directe avec tiktoken sont vérifiées dans le workflow.

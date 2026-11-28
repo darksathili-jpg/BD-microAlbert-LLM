@@ -1,12 +1,13 @@
-"""Vérifier que quatre dérives connues sont détectées sans toucher aux sources."""
+"""Vérifier que les dérives connues sont détectées sans toucher aux sources."""
 
 import json
 from pathlib import Path
 import shutil
 from tempfile import TemporaryDirectory
 import unittest
+from xml.etree import ElementTree as ET
 
-from trace_scientifique import evaluate
+from trace_scientifique import SVG, evaluate
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,24 +37,45 @@ class TraceMutations(unittest.TestCase):
         self.assertEqual(evaluate(self.root), [])
 
     def test_wrong_question_id_is_detected(self):
-        self.edit_examples(lambda d: d["question_ids"].__setitem__(0, 999))
+        self.edit_examples(lambda d: d["tokenisation_gpt2"]["tokens"][0].__setitem__("id", 999))
         self.assertIn("QUESTION_IDS", evaluate(self.root))
 
     def test_legacy_off_topic_diagram_is_detected(self):
         path = self.root / PILOT / "P11.svg"
-        svg = path.read_text(encoding="utf-8")
-        path.write_text(svg.replace("En → 12", "chat → 3"), encoding="utf-8")
+        svg = ET.parse(path)
+        diagram = svg.find(f".//{SVG}g[@id='diagramme-P11C3']")
+        card = next(element for element in diagram.iter(SVG + "text") if element.text == "En")
+        card.text = "chat"
+        svg.write(path, encoding="utf-8")
         self.assertIn("QUESTION_CONTINUITY_P11", evaluate(self.root))
         self.assertIn("OFF_TOPIC_P11", evaluate(self.root))
 
+    def test_repeated_hyphen_id_drift_in_art_is_detected(self):
+        path = self.root / PILOT / "P11.svg"
+        svg = ET.parse(path)
+        cards = svg.find(f".//{SVG}g[@id='inscriptions-P11C3']")
+        labels = list(cards.iter(SVG + "text"))
+        self.assertEqual([label.text for label in labels], ["-", "12", "-", "12"])
+        labels[-1].text = "16"
+        svg.write(path, encoding="utf-8")
+        self.assertIn("QUESTION_CONTINUITY_P11", evaluate(self.root))
+
     def test_missing_token_space_is_detected(self):
         def mutate(examples):
-            tokens = examples["question_tokens"]
-            index = next(i for i, token in enumerate(tokens) if token.startswith(" "))
-            tokens[index] = tokens[index].removeprefix(" ")
+            tokens = examples["tokenisation_gpt2"]["tokens"]
+            token = next(token for token in tokens if token["texte"].startswith(" "))
+            token["texte"] = token["texte"].removeprefix(" ")
 
         self.edit_examples(mutate)
         self.assertIn("TOKEN_RECONSTRUCTION", evaluate(self.root))
+
+    def test_wrong_bpe_rank_is_detected(self):
+        def change_rank(data):
+            last = data["tokenisation_gpt2"]["trace_fusions"]["etapes"][-1]
+            last["rang"] += 1
+
+        self.edit_examples(change_rank)
+        self.assertIn("BPE_TRACE", evaluate(self.root))
 
     def test_attention_to_future_position_is_detected(self):
         def mutate(examples):
@@ -74,9 +96,12 @@ class TraceMutations(unittest.TestCase):
 
     def test_dialogue_drift_in_svg_is_detected(self):
         path = self.root / PILOT / "P09.svg"
-        svg = path.read_text(encoding="utf-8")
-        self.assertEqual(svg.count("Je découpe le texte"), 1)
-        path.write_text(svg.replace("Je découpe le texte", "Je traduis le texte"), encoding="utf-8")
+        svg = ET.parse(path)
+        dialogue = svg.find(f".//{SVG}g[@id='dialogue-P09C1']")
+        line = next(dialogue.iter(SVG + "text"))
+        self.assertTrue(line.text)
+        line.text = "Je traduis ton texte."
+        svg.write(path, encoding="utf-8")
         self.assertIn("DIALOGUE", evaluate(self.root))
 
 

@@ -1,20 +1,5 @@
 {
   "question": "En NSI, quel langage de programmation utilise-t-on principalement ?",
-  "question_tokens": [
-    "En",
-    " NSI",
-    ",",
-    " quel",
-    " langage",
-    " de",
-    " programmation",
-    " utilise",
-    "-t",
-    "-on",
-    " principalement",
-    " ?"
-  ],
-  "tokenizer_note": "Segmentation fictive, réversible, non issue d’un modèle commercial ; espaces inclus.",
   "toy_vocab": {
     "le": 1,
     " ": 2,
@@ -157,40 +142,12 @@
     ],
     "mean": 2
   },
-  "question_vocab": {
-    "En": 12,
-    " NSI": 47,
-    ",": 8,
-    " quel": 21,
-    " langage": 36,
-    " de": 5,
-    " programmation": 73,
-    " utilise": 29,
-    "-t": 51,
-    "-on": 52,
-    " principalement": 84,
-    " ?": 9
-  },
-  "question_ids": [
-    12,
-    47,
-    8,
-    21,
-    36,
-    5,
-    73,
-    29,
-    51,
-    52,
-    84,
-    9
-  ],
   "question_embeddings_2d": {
     "En": [
       1,
       2
     ],
-    " NSI": [
+    " NS": [
       2,
       2
     ],
@@ -207,5 +164,388 @@
       " Java": 0.75
     },
     "provenance": "Distribution illustrative d’entraînement distincte de la simulation de génération."
+  },
+  "tokenisation_gpt2": {
+    "bibliotheque": "tiktoken",
+    "version": "0.12.0",
+    "tokeniseur": "gpt2",
+    "texte_original": "En NSI, quel langage de programmation utilise-t-on principalement ?",
+    "tokens": [
+      {
+        "position": 0,
+        "id": 4834,
+        "texte": "En",
+        "octets": [
+          69,
+          110
+        ]
+      },
+      {
+        "position": 1,
+        "id": 10896,
+        "texte": " NS",
+        "octets": [
+          32,
+          78,
+          83
+        ]
+      },
+      {
+        "position": 2,
+        "id": 40,
+        "texte": "I",
+        "octets": [
+          73
+        ]
+      },
+      {
+        "position": 3,
+        "id": 11,
+        "texte": ",",
+        "octets": [
+          44
+        ]
+      },
+      {
+        "position": 4,
+        "id": 627,
+        "texte": " qu",
+        "octets": [
+          32,
+          113,
+          117
+        ]
+      },
+      {
+        "position": 5,
+        "id": 417,
+        "texte": "el",
+        "octets": [
+          101,
+          108
+        ]
+      },
+      {
+        "position": 6,
+        "id": 42392,
+        "texte": " lang",
+        "octets": [
+          32,
+          108,
+          97,
+          110,
+          103
+        ]
+      },
+      {
+        "position": 7,
+        "id": 496,
+        "texte": "age",
+        "octets": [
+          97,
+          103,
+          101
+        ]
+      },
+      {
+        "position": 8,
+        "id": 390,
+        "texte": " de",
+        "octets": [
+          32,
+          100,
+          101
+        ]
+      },
+      {
+        "position": 9,
+        "id": 1430,
+        "texte": " program",
+        "octets": [
+          32,
+          112,
+          114,
+          111,
+          103,
+          114,
+          97,
+          109
+        ]
+      },
+      {
+        "position": 10,
+        "id": 76,
+        "texte": "m",
+        "octets": [
+          109
+        ]
+      },
+      {
+        "position": 11,
+        "id": 341,
+        "texte": "ation",
+        "octets": [
+          97,
+          116,
+          105,
+          111,
+          110
+        ]
+      },
+      {
+        "position": 12,
+        "id": 7736,
+        "texte": " util",
+        "octets": [
+          32,
+          117,
+          116,
+          105,
+          108
+        ]
+      },
+      {
+        "position": 13,
+        "id": 786,
+        "texte": "ise",
+        "octets": [
+          105,
+          115,
+          101
+        ]
+      },
+      {
+        "position": 14,
+        "id": 12,
+        "texte": "-",
+        "octets": [
+          45
+        ]
+      },
+      {
+        "position": 15,
+        "id": 83,
+        "texte": "t",
+        "octets": [
+          116
+        ]
+      },
+      {
+        "position": 16,
+        "id": 12,
+        "texte": "-",
+        "octets": [
+          45
+        ]
+      },
+      {
+        "position": 17,
+        "id": 261,
+        "texte": "on",
+        "octets": [
+          111,
+          110
+        ]
+      },
+      {
+        "position": 18,
+        "id": 10033,
+        "texte": " principal",
+        "octets": [
+          32,
+          112,
+          114,
+          105,
+          110,
+          99,
+          105,
+          112,
+          97,
+          108
+        ]
+      },
+      {
+        "position": 19,
+        "id": 972,
+        "texte": "ement",
+        "octets": [
+          101,
+          109,
+          101,
+          110,
+          116
+        ]
+      },
+      {
+        "position": 20,
+        "id": 5633,
+        "texte": " ?",
+        "octets": [
+          32,
+          63
+        ]
+      }
+    ],
+    "nombre_tokens": 21,
+    "texte_decode": "En NSI, quel langage de programmation utilise-t-on principalement ?",
+    "trace_fusions": {
+      "fragment": " utilise",
+      "etapes": [
+        {
+          "gauche": "i",
+          "droite": "s",
+          "fusion": "is",
+          "rang": 271,
+          "etat": [
+            " ",
+            "u",
+            "t",
+            "i",
+            "l",
+            "is",
+            "e"
+          ]
+        },
+        {
+          "gauche": "u",
+          "droite": "t",
+          "fusion": "ut",
+          "rang": 315,
+          "etat": [
+            " ",
+            "ut",
+            "i",
+            "l",
+            "is",
+            "e"
+          ]
+        },
+        {
+          "gauche": "i",
+          "droite": "l",
+          "fusion": "il",
+          "rang": 346,
+          "etat": [
+            " ",
+            "ut",
+            "il",
+            "is",
+            "e"
+          ]
+        },
+        {
+          "gauche": "is",
+          "droite": "e",
+          "fusion": "ise",
+          "rang": 786,
+          "etat": [
+            " ",
+            "ut",
+            "il",
+            "ise"
+          ]
+        },
+        {
+          "gauche": " ",
+          "droite": "ut",
+          "fusion": " ut",
+          "rang": 3384,
+          "etat": [
+            " ut",
+            "il",
+            "ise"
+          ]
+        },
+        {
+          "gauche": " ut",
+          "droite": "il",
+          "fusion": " util",
+          "rang": 7736,
+          "etat": [
+            " util",
+            "ise"
+          ]
+        }
+      ],
+      "ids": [
+        7736,
+        786
+      ]
+    }
+  },
+  "apprentissage_bpe_jouet": {
+    "provenance": "Corpus fictif ; illustration de l’apprentissage, sans lien avec le corpus de GPT-2.",
+    "corpus": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "c"
+      ]
+    ],
+    "paires": [
+      {
+        "unites": [
+          "a",
+          "b"
+        ],
+        "effectif": 2
+      },
+      {
+        "unites": [
+          "a",
+          "c"
+        ],
+        "effectif": 1
+      }
+    ],
+    "fusion": {
+      "unites": [
+        "a",
+        "b"
+      ],
+      "resultat": "ab"
+    }
+  },
+  "question_permutation": {
+    "positions_echangees": [
+      6,
+      9
+    ],
+    "ids_permutes": [
+      4834,
+      10896,
+      40,
+      11,
+      627,
+      417,
+      1430,
+      496,
+      390,
+      42392,
+      76,
+      341,
+      7736,
+      786,
+      12,
+      83,
+      12,
+      261,
+      10033,
+      972,
+      5633
+    ],
+    "texte_permute": "En NSI, quel programage de langmation utilise-t-on principalement ?"
+  },
+  "question_liens_causaux": {
+    "requete": 6,
+    "cle_precedente": 1,
+    "requete_inverse_masquee": true
   }
 }

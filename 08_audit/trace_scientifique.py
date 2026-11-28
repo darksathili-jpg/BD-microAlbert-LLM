@@ -9,6 +9,80 @@ ROOT = Path(__file__).resolve().parents[1]
 QUESTION = "En NSI, quel langage de programmation utilise-t-on principalement ?"
 ANSWER = "En NSI, on utilise principalement le langage Python."
 SVG = "{http://www.w3.org/2000/svg}"
+GPT2_IDS = [
+    4834, 10896, 40, 11, 627, 417, 42392, 496, 390, 1430, 76,
+    341, 7736, 786, 12, 83, 12, 261, 10033, 972, 5633,
+]
+
+
+def display_token(token):
+    return token.replace(" ", "␠")
+
+
+def layer_text(svg, element_id):
+    group = svg.find(f".//{SVG}g[@id='{element_id}']")
+    if group is None:
+        return []
+    return ["".join(element.itertext()) for element in group.iter(SVG + "text")]
+
+
+def gpt2_diagram_rows(page_number, fixture):
+    """Contenu éditable attendu dans les calques techniques du chapitre."""
+    tokens = fixture["tokens"]
+    if page_number == 10:
+        return [display_token(token["texte"]) for token in tokens]
+    if page_number == 11:
+        return [
+            part for token in tokens for part in (display_token(token["texte"]), str(token["id"]))
+        ]
+    if page_number == 12:
+        ids = [str(token["id"]) for token in tokens]
+        first, separator, rest = fixture["texte_decode"].partition(" utilise")
+        return [", ".join(ids[:11]), ", ".join(ids[11:]), first, separator.lstrip() + rest]
+    raise ValueError(f"Planche sans calque détaillé GPT-2 : {page_number}")
+
+
+
+def scientific_layers(page_number, data):
+    """Associer les calques scientifiques aux lignes attendues, dans l’ordre."""
+    fixture = data["tokenisation_gpt2"]
+    tokens = fixture["tokens"]
+    if page_number == 9:
+        toy = data["apprentissage_bpe_jouet"]
+        fusion = toy["fusion"]
+        return {
+            "inscriptions-P09C3": [*fusion["unites"], fusion["resultat"]],
+            "diagramme-P09C3": [
+                "Apprentissage BPE · corpus fictif",
+                *(f'{" + ".join(pair["unites"])} : {pair["effectif"]}' for pair in toy["paires"]),
+            ],
+        }
+
+    title = {
+        10: f'GPT-2 · {len(tokens)} tokens mesurés',
+        11: "GPT-2 · morceaux et identifiants",
+        12: "GPT-2 · identifiants et texte décodé",
+    }[page_number]
+    layers = {f"diagramme-P{page_number:02d}C3": [title, *gpt2_diagram_rows(page_number, fixture)]}
+    if page_number == 10:
+        step = fixture["trace_fusions"]["etapes"][-1]
+        result = " | ".join(display_token(part) for part in step["etat"])
+        layers["inscriptions-P10C4"] = [
+            display_token(step["gauche"]), display_token(step["droite"]), "→ " + result
+        ]
+    elif page_number == 11:
+        layers["inscriptions-P11C2"] = [
+            part for token in tokens[:2] for part in (display_token(token["texte"]), str(token["id"]))
+        ]
+        layers["inscriptions-P11C3"] = [
+            part for token in tokens if token["texte"] == "-"
+            for part in (token["texte"], str(token["id"]))
+        ]
+    elif page_number == 12:
+        layers["inscriptions-P12C2"] = [
+            f'{tokens[i]["position"]}–{tokens[i + 6]["position"]}' for i in range(0, 21, 7)
+        ]
+    return layers
 
 
 def load(root, relative):
@@ -40,13 +114,34 @@ def evaluate(root):
     data = load(root, "03_referentiel_scientifique/exemples.json")
     storyboard = load(root, "05_storyboard/planches.json")
     issues = []
-    if data["question"] != QUESTION or "".join(data["question_tokens"]) != QUESTION:
+    fixture = data["tokenisation_gpt2"]
+    tokens = fixture["tokens"]
+    token_text = "".join(token["texte"] for token in tokens)
+    token_bytes = b"".join(bytes(token["octets"]) for token in tokens)
+    if not (
+        data["question"] == fixture["texte_original"] == fixture["texte_decode"] == token_text == QUESTION
+        and token_bytes == QUESTION.encode("utf-8")
+        and all(bytes(token["octets"]) == token["texte"].encode("utf-8") for token in tokens)
+    ):
         issues.append("TOKEN_RECONSTRUCTION")
-    vocab = data.get("question_vocab", {})
-    ids = data.get("question_ids", [])
-    expected_ids = [12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9]
-    if ids != expected_ids or [vocab.get(t) for t in data["question_tokens"]] != ids or len(set(vocab.values())) != len(vocab):
+    if (
+        [token["id"] for token in tokens] != GPT2_IDS
+        or fixture["nombre_tokens"] != len(tokens)
+        or fixture["tokeniseur"] != "gpt2"
+        or fixture["bibliotheque"] != "tiktoken"
+        or fixture["version"] != "0.12.0"
+    ):
         issues.append("QUESTION_IDS")
+    if [token["position"] for token in tokens] != list(range(len(tokens))):
+        issues.append("QUESTION_POSITIONS")
+    trace = fixture["trace_fusions"]
+    if (
+        trace["fragment"] != " utilise"
+        or trace["ids"] != [7736, 786]
+        or [step["rang"] for step in trace["etapes"]] != [271, 315, 346, 786, 3384, 7736]
+        or trace["etapes"][-1]["etat"] != [" util", "ise"]
+    ):
+        issues.append("BPE_TRACE")
     if data["causal_mask"] != [[int(j <= i) for j in range(4)] for i in range(4)]:
         issues.append("CAUSAL_MASK")
     steps, answer = replay(data["generation_fixture"])
@@ -56,9 +151,6 @@ def evaluate(root):
     panels = {panel["id"]: panel for page in storyboard for panel in page["panels"]}
     anchors = {
         "P01C1": QUESTION, "P01C3": ANSWER, "P10C1": f"Voici « {QUESTION} »",
-        "P11C2": "Regarde : « En » porte le numéro 12 et « ␠NSI » le numéro 47 !",
-        "P12C1": "Encode la question de Lina avec les identifiants de la page précédente.",
-        "P12C3": "Je décode les douze numéros : je retrouve exactement ta question !",
         "P37C1": QUESTION, "P38C1": f"Le début de réponse déjà généré est « {steps[0]['prefix']} » !",
         "P40C1": f"La réponse affichée est « {ANSWER} »",
     }
@@ -79,24 +171,16 @@ def evaluate(root):
     drift = any(panels[k]["text"] != expected for k, expected in anchors.items())
     for page in storyboard[8:12]:
         svg = ET.parse(root / f"10_livraison/pilote/P{page['page']:02}.svg")
-        if page["page"] == 10:
-            diagram = svg.find(f".//{SVG}g[@id='diagramme-P10C3']")
-            cards = [] if diagram is None else ["".join(t.itertext()) for t in diagram.iter(SVG + "text")]
-            overlay_drift |= cards[1:] != [token.replace(" ", "␠") for token in data["question_tokens"]]
-        if page["page"] in (11, 12):
-            diagram = svg.find(f".//{SVG}g[@id='diagramme-P{page['page']:02}C3']")
-            cards = [] if diagram is None else ["".join(t.itertext()) for t in diagram.iter(SVG + "text")][1:]
-            expected = ([f'{t.replace(" ", "␠")} → {vocab.get(t)}' for t in data["question_tokens"]]
-                        if page["page"] == 11 else [", ".join(map(str, ids)), *QUESTION.split(" utilise", 1)])
-            if page["page"] == 12:
-                expected[2] = "utilise" + expected[2]
-            if cards != expected:
-                issues.append(f"QUESTION_CONTINUITY_P{page['page']}")
+        number = page["page"]
+        for group_id, expected_rows in scientific_layers(number, data).items():
+            if layer_text(svg, group_id) != expected_rows:
+                issue = "BPE_OVERLAY" if number == 9 or group_id == "inscriptions-P10C4" else "QUESTION_CONTINUITY"
+                issues.append(f"{issue}_P{number}")
+        if number in (10, 11, 12):
             if re.search(r"\b(?:chat|chien)\b", " ".join(svg.getroot().itertext()), re.I):
-                issues.append(f"OFF_TOPIC_P{page['page']}")
+                issues.append(f"OFF_TOPIC_P{number}")
         for panel in page["panels"]:
-            bubble = svg.find(f".//{SVG}g[@id='dialogue-{panel['id']}']")
-            words = [] if bubble is None else ["".join(t.itertext()) for t in bubble.iter(SVG + "text")]
+            words = layer_text(svg, f"dialogue-{panel['id']}")
             drift |= normalize(" ".join(words)) != normalize(panel["text"])
     if drift:
         issues.append("DIALOGUE")
@@ -108,7 +192,7 @@ def evaluate(root):
 if __name__ == "__main__":
     data = load(ROOT, "03_referentiel_scientifique/exemples.json")
     steps, answer = replay(data["generation_fixture"])
-    print(json.dumps({"question": data["question"], "cartes": data["question_tokens"],
+    print(json.dumps({"question": data["question"], "cartes": data["tokenisation_gpt2"]["tokens"],
                       "modele": data["generation_fixture"], "trace": steps, "resultat": answer},
                      ensure_ascii=False, indent=2))
     problems = evaluate(ROOT)

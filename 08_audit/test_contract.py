@@ -16,9 +16,14 @@ class Contract(unittest.TestCase):
    for k in x["panels"]: self.assertTrue(k["speaker"] and k["text"] and k["action"]); ids.append(k["id"])
   self.assertEqual(len(ids),192); self.assertEqual(len(set(ids)),192)
  def test_tokenization(self):
-  d=load("03_referentiel_scientifique/exemples.json"); self.assertEqual("".join(d["question_tokens"]),d["question"])
-  v=d["question_vocab"]; self.assertEqual([v[t] for t in d["question_tokens"]],d["question_ids"]); self.assertEqual(len(set(v.values())),len(v))
-  rev={i:t for t,i in v.items()}; self.assertEqual("".join(rev[i] for i in d["question_ids"]),d["question"])
+  d=load("03_referentiel_scientifique/exemples.json")["tokenisation_gpt2"]
+  tokens=d["tokens"]; original=d["texte_original"]
+  self.assertEqual(len(tokens),21); self.assertEqual(d["nombre_tokens"],len(tokens))
+  self.assertEqual("".join(x["texte"] for x in tokens),original)
+  self.assertEqual(b"".join(bytes(x["octets"]) for x in tokens),original.encode("utf-8"))
+  self.assertEqual(d["texte_decode"],original)
+  self.assertEqual(len({x["id"] for x in tokens}),20)
+  for x in tokens: self.assertEqual(bytes(x["octets"]).decode("utf-8"),x["texte"])
  def test_corpus(self):
   d=load("03_referentiel_scientifique/exemples.json")["toy_corpus_continuations"]; self.assertEqual(d.count("dort")/len(d),.75)
  def test_embeddings(self):

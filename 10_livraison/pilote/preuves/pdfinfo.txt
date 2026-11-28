@@ -9,6 +9,6 @@ Pages:           4
 Encrypted:       no
 Page size:       680.315 x 510.236 pts
 Page rot:        0
-File size:       43885203 bytes
+File size:       42839272 bytes
 Optimized:       no
 PDF version:     1.5

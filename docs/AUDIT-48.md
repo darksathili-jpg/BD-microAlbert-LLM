@@ -23,7 +23,7 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 07 | La cible d’entraînement est le token suivant observé. Représenter le passage par une segmentation de démonstration et éviter d’identifier automatiquement « lait » à un token réel. |
 | 08 | 3 occurrences sur 4 donnent 75 %. Calque dérivable du corpus canonique. Séparer cette fréquence des probabilités produites par le modèle. |
 | 09 | TOKEN personnifie le tokeniseur. Un token peut être un mot, un fragment, une ponctuation ou contenir de l’espace. |
-| 10 | Les douze segments du JSON reconstruisent exactement la chaîne. Marquer l’espace U+0020 et le caractère pédagogique fictif du découpage. |
+| 10 | Les 21 tokens GPT-2 mesurés reconstruisent exactement la chaîne. Le signe ␠ indique l’espace. Le corpus de P09 reste fictif. |
 | 11 | Les quatre identifiants fictifs sont uniques. Leur ordre numérique n’exprime pas le sens. |
 | 12 | L’encodeur et le décodeur du vocabulaire donnent exactement « le chat » et « le chien » pour les ID affichés. |
 | 13 | Expliquer le passage de l’identifiant au vecteur initial. Le mot « embedding » peut être introduit ici avec une définition brève pour préparer P15. |

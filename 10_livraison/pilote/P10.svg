@@ -28,10 +28,11 @@
 </g>
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="dialogue-P10C2" inkscape:groupmode="layer" inkscape:label="Dialogue P10C2">
-<rect x="40" y="17" width="696" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 147 147 L 165 231 L 183 147" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="78" y="69" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Dans notre découpage fictif, ␠</text>
-<text x="78" y="118" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">représente un espace.</text>
+<rect x="40" y="17" width="752" height="183" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 147 196 L 165 231 L 183 196" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="78" y="69" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">GPT-2 pré-découpe le texte, puis</text>
+<text x="78" y="118" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">fusionne des octets dans chaque</text>
+<text x="78" y="167" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">morceau. ␠ indique un espace.</text>
 </g>
 </g>
 <g id="P10C3" transform="translate(80,942)">
@@ -46,39 +47,57 @@
 </g>
 </g>
 <g id="dialogue-P10C3" inkscape:groupmode="layer" inkscape:label="Dialogue P10C3">
-<rect x="431" y="19" width="590" height="232" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<rect x="431" y="19" width="555" height="232" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
 <path d="M 434 201 L 398 216 L 434 231" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="469" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Chaque carte doit</text>
-<text x="469" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">conserver tous les</text>
-<text x="469" y="169" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">caractères, y compris les</text>
-<text x="469" y="218" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">espaces.</text>
+<text x="469" y="71" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Regarde : des mots se</text>
+<text x="469" y="120" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">retrouvent en plusieurs</text>
+<text x="469" y="169" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">morceaux sur le</text>
+<text x="469" y="218" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">convoyeur !</text>
 </g>
 <g id="diagramme-P10C3" inkscape:groupmode="layer" inkscape:label="Diagramme P10C3">
-<text x="40" y="590" fill="#fff7dc" font-family="DejaVu Sans" font-size="36" font-weight="bold" text-anchor="start">Exemple pédagogique fictif</text>
-<rect x="40" y="606" width="70" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="52" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">En</text>
-<rect x="118" y="606" width="106" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="130" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠NSI</text>
-<rect x="232" y="606" width="35" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="244" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">,</text>
-<rect x="275" y="606" width="123" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="287" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠quel</text>
-<rect x="406" y="606" width="190" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="418" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠langage</text>
-<rect x="604" y="606" width="91" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="616" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠de</text>
-<rect x="703" y="606" width="325" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="715" y="642" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠programmation</text>
-<rect x="40" y="672" width="153" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="52" y="708" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠utilise</text>
-<rect x="201" y="672" width="51" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="213" y="708" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">-t</text>
-<rect x="260" y="672" width="82" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="272" y="708" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">-on</text>
-<rect x="350" y="672" width="317" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="362" y="708" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠principalement</text>
-<rect x="675" y="672" width="65" height="49" rx="8" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
-<text x="687" y="708" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="start">␠?</text>
+<text x="40" y="586" fill="#fff7dc" font-family="DejaVu Sans" font-size="36" font-weight="bold" text-anchor="start">GPT-2 · 21 tokens mesurés</text>
+<rect x="40" y="598" width="77" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="78.5" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">En</text>
+<rect x="128" y="598" width="102" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="179.0" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠NS</text>
+<rect x="241" y="598" width="42" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="262.0" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">I</text>
+<rect x="294" y="598" width="42" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="315.0" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">,</text>
+<rect x="347" y="598" width="98" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="396.0" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠qu</text>
+<rect x="456" y="598" width="63" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="487.5" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">el</text>
+<rect x="530" y="598" width="130" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="595.0" y="632" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠lang</text>
+<rect x="40" y="649" width="98" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="89.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">age</text>
+<rect x="149" y="649" width="98" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="198.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠de</text>
+<rect x="258" y="649" width="206" height="44" rx="7" fill="#ffe3a0" stroke="#63dcff" stroke-width="2"/>
+<text x="361.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠program</text>
+<rect x="475" y="649" width="66" height="44" rx="7" fill="#ffe3a0" stroke="#63dcff" stroke-width="2"/>
+<text x="508.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">m</text>
+<rect x="552" y="649" width="122" height="44" rx="7" fill="#ffe3a0" stroke="#63dcff" stroke-width="2"/>
+<text x="613.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">ation</text>
+<rect x="685" y="649" width="110" height="44" rx="7" fill="#c9f1d8" stroke="#63dcff" stroke-width="2"/>
+<text x="740.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠util</text>
+<rect x="806" y="649" width="82" height="44" rx="7" fill="#c9f1d8" stroke="#63dcff" stroke-width="2"/>
+<text x="847.0" y="683" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">ise</text>
+<rect x="40" y="700" width="44" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="62.0" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">-</text>
+<rect x="95" y="700" width="45" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="117.5" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">t</text>
+<rect x="151" y="700" width="44" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="173.0" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">-</text>
+<rect x="206" y="700" width="76" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="244.0" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">on</text>
+<rect x="293" y="700" width="208" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="397.0" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠principal</text>
+<rect x="512" y="700" width="147" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="585.5" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">ement</text>
+<rect x="670" y="700" width="72" height="44" rx="7" fill="#d9f7ff" stroke="#63dcff" stroke-width="2"/>
+<text x="706.0" y="734" fill="#151d2b" font-family="DejaVu Sans" font-size="36" font-weight="normal" text-anchor="middle">␠?</text>
 </g>
 </g>
 <g id="P10C4" transform="translate(1214,942)">
@@ -89,18 +108,21 @@
 <rect x="0" y="0" width="1106" height="774" rx="8" fill="none" stroke="#151d2b" stroke-width="5"/>
 <g id="inscriptions-P10C4" inkscape:groupmode="layer" inkscape:label="Inscriptions P10C4">
 <g transform="translate(525,483) rotate(4)">
-<text x="0" y="13.940000000000001" fill="#123453" font-family="DejaVu Sans" font-size="41" font-weight="bold" text-anchor="middle">␠utilise</text>
+<text x="0" y="14.620000000000001" fill="#123453" font-family="DejaVu Sans" font-size="43" font-weight="bold" text-anchor="middle">␠ut</text>
 </g>
 <g transform="translate(796,483) rotate(4)">
-<text x="0" y="14.620000000000001" fill="#123453" font-family="DejaVu Sans" font-size="43" font-weight="bold" text-anchor="middle">-t</text>
+<text x="0" y="14.620000000000001" fill="#123453" font-family="DejaVu Sans" font-size="43" font-weight="bold" text-anchor="middle">il</text>
+</g>
+<g transform="translate(800,650) rotate(-21)">
+<rect x="-118.0" y="-27.0" width="236" height="55.800000000000004" rx="8" fill="#123453" stroke="#46b9e6" stroke-width="2"/>
+<text x="0" y="12.24" fill="#e3fbff" font-family="DejaVu Sans" font-size="36" font-weight="bold" text-anchor="middle">→ ␠util | ise</text>
 </g>
 </g>
 <g id="dialogue-P10C4" inkscape:groupmode="layer" inkscape:label="Dialogue P10C4">
-<rect x="355" y="22" width="680" height="183" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
-<path d="M 382 201 L 309 231 L 418 201" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
-<text x="393" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">En recollant nos cartes dans</text>
-<text x="393" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">l’ordre, on retrouve le texte à</text>
-<text x="393" y="172" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">l’identique.</text>
+<rect x="355" y="22" width="701" height="134" rx="28" fill="#fff7dc" stroke="#151d2b" stroke-width="5"/>
+<path d="M 382 152 L 309 231 L 418 152" fill="#fff7dc" stroke="#151d2b" stroke-width="5" stroke-linejoin="round"/>
+<text x="393" y="74" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">Ici, « ␠ut » et « il » fusionnent.</text>
+<text x="393" y="123" fill="#151d2b" font-family="DejaVu Sans" font-size="41" font-weight="normal" text-anchor="start">« ise » reste un autre token.</text>
 </g>
 </g>
 </svg>

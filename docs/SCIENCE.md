@@ -11,7 +11,7 @@ Code amont https://github.com/rasbt/LLMs-from-scratch (Apache-2.0 : vérifier li
 
 ## Fil rouge exécutable
 
-La planche P10 emploie un découpage de démonstration en douze cartes dans `03_referentiel_scientifique/exemples.json`. Leur concaténation reconstitue la question exacte. L’expérience générale de `science/experiences.py` découpe la même question suivant une autre règle, qui isole les espaces. Les deux découpages illustrent la dépendance au tokeniseur.
+P09 montre l’apprentissage sur un corpus inventé. P10–P12 montrent une mesure GPT-2 avec `tiktoken` 0.12.0. Chaque enregistrement de `tokenisation_gpt2` relie position, octets et identifiant ; la question est exactement reconstruite à partir de ses 21 tokens. Le dernier rapprochement entre « ␠ut » et « il » est issu des règles apprises déjà fournies par GPT-2. L’entrée est pré-découpée avant les fusions, et « ise » reste un token distinct. Les vecteurs et les exemples d’attention ou de probabilités sont illustratifs.
 
 Pour P38–P40, un préfixe déjà fourni est complété par deux sélections gloutonnes. Les effectifs des continuations sont des données pédagogiques inventées et déclarées avant leur normalisation. Le résultat n’est ni mesuré sur un GPT, ni présenté comme la vérité d’une réponse du modèle. L’arrêt au deuxième choix est fixé par le protocole, indépendamment de la ponctuation.
 

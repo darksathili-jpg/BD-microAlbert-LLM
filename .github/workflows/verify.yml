@@ -9,8 +9,17 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - run: python -m pip install -r science/requirements.txt
+      - run: python science/tokenisation_gpt2.py
+      - run: python science/synchroniser_suite.py
+      - run: python 08_audit/test_gpt2.py
       - run: python 08_audit/test_contract.py
       - run: python 08_audit/trace_scientifique.py
       - run: python 08_audit/test_mutations.py
       - run: python science/experiences.py
       - run: git diff --exit-code -- science/examples.json
+      - run: python site/preparer.py dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lecteur-microalbert-gpt2
+          path: dist

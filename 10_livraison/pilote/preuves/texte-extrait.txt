@@ -1,100 +1,119 @@
-                                                                                    CHAPITRE 3 · 09
-L'usine TOKEN                                                        TOKEN représente le tokeniseur.
+                                                                                  CHAPITRE 3 · 09
+L'usine TOKEN                                                         TOKEN représente le tokeniseur.
 
-                                                Un token est-il toujours un mot ?
- Bienvenue ! Je découpe le texte
- selon les règles de mon
- tokeniseur.
-
-
-
-
-                        Non. Il peut contenir   Alors deux tokeniseurs peuvent
-                        un mot, un morceau      découper diﬀéremment !
-                        de mot, un signe ou
-                        un espace.
-La phrase démontée                                                                CHAPITRE 3 · 10
-
-  Voici « En NSI, quel langage de                 Dans notre découpage ﬁctif, ␠
-  programmation utilise-t-on                      représente un espace.
-  principalement ? »
+                                                  Comment choisit-on les morceaux
+  Bienvenue ! Je découpe le texte                 à réunir ?
+  avec des règles de fusion. Cette
+  méthode s’appelle BPE.
 
 
 
 
-                    TEXTE
+                       Pendant l’apprentissage,   On répète l’opération pour apprendre
+                       BPE fusionne une paire     des règles. En usage, GPT-2 les
+                       fréquente. Ici, a et b     applique sans les réapprendre.
+                       gagnent !
 
 
 
 
-                      Chaque carte doit                         En recollant nos cartes dans
-                      conserver tous les                        l’ordre, on retrouve le texte à
-                      caractères, y compris les                 l’identique.
-                      espaces.
+                   a      b             ab
+
+
+
+Apprentissage BPE · corpus ﬁctif
+ a+b:2       a+c:1
+La phrase démontée                                                              CHAPITRE 3 · 10
+
+ Voici « En NSI, quel langage de              GPT-2 pré-découpe le texte, puis
+ programmation utilise-t-on                   fusionne des octets dans chaque
+ principalement ? »                           morceau. ␠ indique un espace.
 
 
 
 
-                            En                                    ␠utilise         -t
-
-Exemple pédagogique ﬁctif
-En ␠NSI , ␠quel ␠langage ␠de ␠programmation
- ␠utilise -t -on ␠principalement ␠?
-Le dictionnaire des numéros                                                         CHAPITRE 3 · 11
-
-  Chaque carte de notre question                     Regarde : « En » porte le numéro 12 et
-  reçoit un identiﬁant entier, tiré du               « ␠NSI » le numéro 47 !
-  vocabulaire.
+                  TEXTE
 
 
 
 
-                                                                           En          ␠NSI
-                                                                           12           47
+                    Regarde : des mots se                   Ici, « ␠ut » et « il » fusionnent.
+                    retrouvent en plusieurs                 « ise » reste un autre token.
+                    morceaux sur le
+                    convoyeur !
 
 
 
 
-                     On fait pareil pour les douze                       Un identiﬁant est une
-                     cartes, sans changer leur                           étiquette, pas une mesure
-                     ordre.                                              du sens.
+                          En
+                                                                 ␠ut              il
 
-                            En           ␠NSI
-                            12            47
+GPT-2 · 21 tokens mesurés
+ En ␠NS I , ␠qu el ␠lang                                                                  ise
+                                                                                    il|
+ age ␠de ␠program m ation ␠util     ise
+                                                                            →   ␠ut
+ - t - on ␠principal ement ␠?
+Le dictionnaire des numéros                                                                           CHAPITRE 3 · 11
 
-
-
-
-Exemple pédagogique ﬁctif
-En → 12 ␠NSI → 47 , → 8 ␠quel → 21 ␠langage → 36
- ␠de → 5 ␠programmation → 73 ␠utilise → 29 -t → 51
- -on → 52 ␠principalement → 84 ␠? → 9
-Le déﬁ de reconstruction                                                                          CHAPITRE 3 · 12
-
-  Encode la question de Lina avec les                          Voilà les douze identiﬁants, dans
-  identiﬁants de la page précédente.                           le bon ordre !
+ GPT-2 retrouve chaque morceau                                        « En » porte le numéro 4834. « ␠NS » porte le
+ dans son vocabulaire. Chaque token                                   numéro 10896. Le I a sa propre carte !
+ a son propre identiﬁant.
 
 
 
 
-                                                                                                   51 · 52 · 84 · 9
-                                                            12 · 47 · 8 · 21
-                                                                               36 · 5 · 73 · 29
+                                                                                            En          ␠NS
+                                                                                           4834        1089
+                                                                                                            6
 
 
 
-                        Je décode les douze
-                        numéros : je retrouve            Notre question est maintenant une
-                        exactement ta question !         suite d’entiers, prête à entrer dans
-                                                         le modèle.
+
+                                 Le tiret revient deux fois.                              Un identiﬁant désigne un
+                                 Même identiﬁant, deux                                    token. Il ne donne ni sa
+                                 positions.                                               place ni son sens.
+
+                                             -                    -
+                                            12                   12
 
 
 
-                                               DÉCODER
+
+GPT-2 · morceaux et identiﬁants
+ En     ␠NS   I   ,   ␠qu  el   ␠lang
+ 4834       10896       40     11   627     417     42392
+ age     ␠de          ␠program      m     ation     ␠util    ise
+ 496        390         1430        76      341     7736     786
+ -      t         -    on      ␠principal    ement          ␠?
+ 12     83    12       261       10033            972   5633
+Le déﬁ de reconstruction                                                                   CHAPITRE 3 · 12
+
+  Entre les identiﬁants des cartes de                            De la position zéro à la dernière,
+  Lina dans l’ordre.                                             je garde tous les identiﬁants
+                                                                 dans l’ordre !
 
 
-Exemple pédagogique ﬁctif
- 12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9
+
+
+                                                                   0–6                            14–20
+                                                                                 7–13
+
+
+
+                        Je décode toute la suite. La
+                        console a retrouvé la               Voilà les identiﬁants que le modèle
+                        question, espaces                   peut transformer en vecteurs. En
+                        compris !                           route !
+
+
+
+                                              DÉCODER
+
+
+GPT-2 · identiﬁants et texte décodé
+ 4834, 10896, 40, 11, 627, 417, 42392, 496, 390, 1430, 76
+ 341, 7736, 786, 12, 83, 12, 261, 10033, 972, 5633
  En NSI, quel langage de programmation
  utilise-t-on principalement ?
 

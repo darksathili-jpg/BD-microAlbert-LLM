@@ -67,79 +67,107 @@ def surface_text(x, y, angle, lines, size, *, color="#e3fbff", bezel=False):
     return [*out, '</g>']
 
 
+def visible(texte):
+    return texte.replace(" ", "␠")
+
+
 def inscriptions(panel, data):
-    vocab = data["question_vocab"]
-    ids = data["question_ids"]
+    mesure = data["tokenisation_gpt2"]
+    tokens = mesure["tokens"]
+    if panel == "P09C3":
+        fusion = data["apprentissage_bpe_jouet"]["fusion"]
+        gauche, droite = fusion["unites"]
+        return [
+            *surface_text(475, 451, -3, [gauche], 46, color="#123453"),
+            *surface_text(607, 451, -3, [droite], 46, color="#123453"),
+            *surface_text(928, 451, 2, [fusion["resultat"]], 46, color="#123453"),
+        ]
     if panel == "P10C1":
         return surface_text(470, 671, -5, ["TEXTE"], 19, color="#123453")
     if panel == "P10C3":
-        return surface_text(590, 460, -1, [data["question_tokens"][0]], 40)
+        return surface_text(590, 460, -1, [visible(tokens[0]["texte"])], 40)
     if panel == "P10C4":
-        split = data["question_tokens"].index(" utilise")
-        left, right = data["question_tokens"][split:split + 2]
+        fusion = mesure["trace_fusions"]["etapes"][-1]
+        left, right = visible(fusion["gauche"]), visible(fusion["droite"])
+        result = "→ " + " | ".join(visible(part) for part in fusion["etat"])
         return [
-            *surface_text(525, 483, 4, [left.replace(" ", "␠")], 41, color="#123453"),
+            *surface_text(525, 483, 4, [left], 43, color="#123453"),
             *surface_text(796, 483, 4, [right], 43, color="#123453"),
+            *surface_text(800, 650, -21, [result], 36, bezel=True),
         ]
-    if panel == "P11C2":
-        return [
-            *surface_text(574, 464, -12, ["En", str(vocab["En"])], 42, color="#122f54"),
-            *surface_text(848, 471, 12, ["␠NSI", str(vocab[" NSI"])], 42, color="#122f54"),
-        ]
-    if panel == "P11C3":
-        return [
-            *surface_text(614, 269, 0, ["En", str(vocab["En"])], 42),
-            *surface_text(895, 269, 0, ["␠NSI", str(vocab[" NSI"])], 42),
-        ]
+    if panel in ("P11C2", "P11C3"):
+        if panel == "P11C2":
+            coords = [(574, 464, -12), (848, 471, 12)]
+            color = "#122f54"
+            cards = tokens[:2]
+        else:
+            coords = [(614, 298, 0), (895, 298, 0)]
+            cards = [token for token in tokens if token["texte"] == "-"]
+            color = "#e3fbff"
+        parts = []
+        for token, (x, y, angle) in zip(cards, coords):
+            parts.extend(surface_text(x, y, angle, [visible(token["texte"]), str(token["id"])], 39, color=color))
+        return parts
     if panel == "P12C2":
-        labels = [" · ".join(map(str, ids[i:i + 4])) for i in (0, 4, 8)]
+        ranges = [f'{row[0]["position"]}–{row[-1]["position"]}' for row in token_rows(tokens)]
         return [
-            *surface_text(294, 682, -4, [labels[0]], 30, bezel=True),
-            *surface_text(587, 723, 0, [labels[1]], 29, bezel=True),
-            *surface_text(901, 670, -2, [labels[2]], 30, bezel=True),
+            *surface_text(294, 682, -4, [ranges[0]], 36, bezel=True),
+            *surface_text(587, 723, 0, [ranges[1]], 34, bezel=True),
+            *surface_text(901, 670, -2, [ranges[2]], 36, bezel=True),
         ]
     if panel == "P12C3":
         return surface_text(928, 390, -5, ["DÉCODER"], 34)
     return []
 
 
-def diagram(page, data):
-    if page == 10:
-        tokens = [s.replace(" ", "␠") for s in data["question_tokens"]]
-        split = tokens.index("␠programmation") + 1
-        rows = [tokens[:split], tokens[split:]]
-        title_y, first_row, gap = 590, 606, 66
-    elif page == 11:
-        cards = [f'{t.replace(" ", "␠")} → {data["question_vocab"][t]}' for t in data["question_tokens"]]
-        rows = [cards[:5], cards[5:9], cards[9:]]
-        title_y, first_row, gap = 554, 568, 57
-    elif page == 12:
-        ids = data["question_ids"]
-        reverse = {i: t for t, i in data["question_vocab"].items()}
-        decoded = "".join(reverse[i] for i in ids)
-        assert decoded == data["question"]
-        first, second = decoded.split(" utilise", 1)
-        rows = [[", ".join(map(str, ids))], [first], ["utilise" + second]]
-        title_y, first_row, gap = 542, 556, 60
-    else:
-        return []
+def token_rows(tokens):
+    return [tokens[i:i + 7] for i in range(0, len(tokens), 7)]
 
-    # La façade bleu nuit fait partie du dessin. Ne pas la recouvrir d'un cartouche.
-    parts = [label(40, title_y, 'Exemple pédagogique fictif', 36, color=CREAM, weight='bold')]
-    for i, row in enumerate(rows):
-        x = 40
-        y = first_row + i * gap
-        for card in row:
-            w = round(width(card, 36)) + 24
-            if page == 12:
-                parts.append(label(x + 13, y + 34, card, 36, color='#e3fbff'))
-                parts.append(rect(x, y + 47, 1024, 2, '#3877a8'))
-            else:
-                parts += [rect(x, y, w, 49, '#d9f7ff', 8, '#63dcff', 2),
-                          label(x + 12, y + 36, card, 36)]
-            x += w + 8
-        assert x <= 1086, (page, row, x)
-    return parts
+
+def diagram(page, data):
+    mesure = data["tokenisation_gpt2"]
+    tokens = mesure["tokens"]
+    if page == 9:
+        demo = data["apprentissage_bpe_jouet"]
+        parts = [label(45, 655, "Apprentissage BPE · corpus fictif", 37, color=CREAM, weight="bold")]
+        for i, pair in enumerate(demo["paires"]):
+            text = " + ".join(pair["unites"]) + f' : {pair["effectif"]}'
+            x = 45 + i * 265
+            parts += [rect(x, 677, 228, 60, "#d9f7ff", 10), label(x + 24, 720, text, 39)]
+        return parts
+    if page in (10, 11):
+        parts = [label(40, 586 if page == 10 else 553,
+                       f'GPT-2 · {len(tokens)} tokens mesurés' if page == 10 else 'GPT-2 · morceaux et identifiants', 36, color=CREAM, weight="bold")]
+        for i, row in enumerate(token_rows(tokens)):
+            x = 40
+            y = (598 + i * 51) if page == 10 else (561 + i * 67)
+            for token in row:
+                text = visible(token["texte"])
+                token_id = str(token["id"])
+                w = round(max(width(text, 36), width(token_id, 32) if page == 11 else 0)) + 31
+                fill = "#d9f7ff"
+                if page == 10 and token["texte"] in (" program", "m", "ation"):
+                    fill = "#ffe3a0"
+                elif page == 10 and token["texte"] in mesure["trace_fusions"]["etapes"][-1]["etat"]:
+                    fill = "#c9f1d8"
+                parts.append(rect(x, y, w, 44 if page == 10 else 61, fill, 7, "#63dcff", 2))
+                parts.append(label(x + w / 2, y + (34 if page == 10 else 27), text, 36, anchor="middle"))
+                if page == 11:
+                    parts.append(label(x + w / 2, y + 53, token_id, 32, color="#215588", anchor="middle"))
+                x += w + 11
+            assert x <= 1092, (page, i, x)
+        return parts
+    if page == 12:
+        ids = [str(t["id"]) for t in tokens]
+        first, second = mesure["texte_decode"].split(" utilise", 1)
+        rows = [", ".join(ids[:11]), ", ".join(ids[11:]), first, "utilise" + second]
+        parts = [label(40, 538, "GPT-2 · identifiants et texte décodé", 36, color=CREAM, weight="bold")]
+        for i, row in enumerate(rows):
+            y = 578 + i * 46
+            assert width(row, 33) <= 1024
+            parts += [label(53, y, row, 33, color="#e3fbff"), rect(40, y + 12, 1024, 2, "#3877a8")]
+        return parts
+    return []
 
 
 def compose(page, data, output, draft, placements):
@@ -210,7 +238,7 @@ def main():
     args = cli.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     data = load('03_referentiel_scientifique/exemples.json')
-    assert ''.join(data['question_tokens']) == data['question']
+    assert data['tokenisation_gpt2']['texte_decode'] == data['question']
     placements_file = args.output / 'placements.json'
     placements = json.loads(placements_file.read_text()) if placements_file.exists() else {}
     pages = load('05_storyboard/planches.json')[8:12]
@@ -222,14 +250,29 @@ def main():
         for panel in page['panels']:
             transcription.append(f"- **{panel['speaker']}** — {panel['text']}")
             n = page['page']
-            if panel['overlay'] and n == 10:
-                tokens = [token.replace(' ', '␠') for token in data['question_tokens']]
-                transcription.append('  - Exemple pédagogique fictif. Cartes dans l’ordre : ' +
-                                     ' | '.join(tokens) + '. ␠ représente un espace.')
-            elif panel['overlay'] and n == 11:
-                transcription.append('  - Exemple pédagogique fictif. ' + ' | '.join(f'{t.replace(" ", "␠")} → {data["question_vocab"][t]}' for t in data["question_tokens"]) + '.')
-            elif panel['overlay'] and n == 12:
-                transcription.append('  - Exemple pédagogique fictif. ' + str(data["question_ids"]) + ' → « ' + data["question"] + ' ».')
+            mesure = data["tokenisation_gpt2"]
+            records = mesure["tokens"]
+            case = panel["id"]
+            if case == "P09C3":
+                demo = data["apprentissage_bpe_jouet"]
+                counts = ", ".join(" + ".join(p["unites"]) + f' : {p["effectif"]}' for p in demo["paires"])
+                winner = demo["fusion"]
+                transcription.append('  - Corpus fictif d’apprentissage : ' + counts + '. '
+                                     + " + ".join(winner["unites"]) + " → " + winner["resultat"] + ".")
+            elif case == "P10C3":
+                transcription.append(f'  - {mesure["nombre_tokens"]} tokens GPT-2 mesurés : '
+                                     + ' | '.join(visible(t["texte"]) for t in records) + '. ␠ représente un espace.')
+            elif case == "P10C4":
+                step = mesure["trace_fusions"]["etapes"][-1]
+                transcription.append('  - Fusion mesurée : ' + visible(step["gauche"]) + " + "
+                                     + visible(step["droite"]) + " → " + visible(step["fusion"])
+                                     + ". Puis restent " + " | ".join(map(visible, step["etat"])) + ".")
+            elif case == "P11C3":
+                transcription.append('  - Couples GPT-2 : ' + ' | '.join(
+                    f'{visible(t["texte"])} → {t["id"]}' for t in records) + '.')
+            elif case == "P12C3":
+                transcription.append('  - ' + ', '.join(str(t["id"]) for t in records)
+                                     + ' → « ' + mesure["texte_decode"] + ' ».')
         transcription.append('')
     (args.output / 'TRANSCRIPTION.md').write_text('\n'.join(transcription), encoding='utf-8')
 

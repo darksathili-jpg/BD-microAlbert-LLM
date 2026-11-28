@@ -11,20 +11,23 @@ Défi : 4 cartes : dort, dort, dort, mange. Donner la fréquence de dort.
 
 Correction : 3/4 = 75 %, fréquence observée et non probabilité universelle.
 
-## Chapitre 3 — Tokens
-Défi : Encoder puis décoder les douze cartes de la question de Lina, avec la table fictive P11.
+## Chapitre 3 — Tokens et fusions BPE
 
-Correction : 12, 47, 8, 21, 36, 5, 73, 29, 51, 52, 84, 9 donne « En NSI, quel langage de programmation utilise-t-on principalement ? ». ␠ représente un espace.
+Défi : compter les paires du corpus fictif de P09, puis repérer où GPT-2 découpe « programmation » dans la question. Décoder les 21 identifiants en gardant les deux tirets.
+
+Correction : a + b apparaît deux fois et a + c une fois. La mesure GPT-2 fournit ␠program | m | ation et deux occurrences du tiret d’identifiant 12. ␠ signale l’espace initial. Les octets, identifiants et positions sont dans `tokenisation_gpt2`.
 
 ## Chapitre 4 — Vecteurs
-Défi : Sur la carte fictive, « En » (1,2), « ␠NSI » (2,2) et « , » (8,1). Quel point est le plus proche de « En » ?
 
-Correction : « ␠NSI ». Ces coordonnées sont fictives.
+Défi : sur la grille fictive, « En » (1 ; 2), « ␠NS » (2 ; 2) et « , » (8 ; 1). Quel point est le plus proche de « En » ?
+
+Correction : « ␠NS ». Les coordonnées illustratives ne sont pas des paramètres GPT-2.
 
 ## Chapitre 5 — Positions
-Défi : Échanger les cartes « ␠langage » et « ␠programmation » (positions 4 et 6). Que change-t-on ?
 
-Correction : Les positions changent ; la phrase change de sens.
+Défi : échanger « ␠lang » et « ␠program » dans la liste déjà segmentée. Que change-t-on ?
+
+Correction : les positions 6 et 9 s’échangent. Les identifiants des deux cartes restent les mêmes.
 
 ## Chapitre 6 — Attention
 Défi : Position 1 peut-elle consulter 3 ? Calculer 0,25×2+0,75×6.

@@ -11,5 +11,6 @@ Livrer des bandes dessinées originales, lisibles et scientifiquement exactes, p
 
 Dépôt officiel : darksathili-jpg/BD-microAlbert-LLM, branche main.
 
-## Correction de production obligatoire (pilote rejeté)
-P09–P12 : conserver la même question et le même vocabulaire `question_vocab` ; P11 montre ses 12 couples, P12 ses 12 identifiants et sa reconstruction. Les anciens `toy_vocab` et exemples animaliers ne sont plus autorisés dans le pilote, ni ses guides ou son lecteur. Le moteur et les sources ont été corrigés ; régénérer les SVG, PNG, PDF et transcription avant toute demande de validation. Exécuter `08_audit/trace_scientifique.py`, `08_audit/test_mutations.py` et `07_moteur_assemblage/verifier_pilote.py` ; inspecter les rendus réels et intégrer les données sur les cartes/consoles. Ne pas contourner les contrôles ni publier des exports périmés. L’audit des 44 pages restantes reste nécessaire.
+## Protocole GPT-2 du chapitre pilote
+
+Mesurer la question entière avec `science/tokenisation_gpt2.py`. Les octets, les positions et les identifiants viennent de `tokenisation_gpt2` dans `03_referentiel_scientifique/exemples.json`. Le corpus de P09 est fictif. Les fusions de P10 et la séquence P10–P12 sont mesurées. Dériver les exemples suivants avec `science/synchroniser_suite.py`. Exécuter la trace, les tests de mutation, la comparaison avec tiktoken et la vérification des exports. La production des autres planches attend l’accord sur le pilote.

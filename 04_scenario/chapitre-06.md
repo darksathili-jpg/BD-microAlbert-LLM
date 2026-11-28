@@ -6,12 +6,12 @@ Objectif : Comprendre la limite causale. Décor : Ponts lumineux entre cartes.
 - **P21C1 — ATTENTION :** Pour un modèle causal, chaque position peut consulter sa propre position et les précédentes.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Ponts lumineux entre cartes. ATTENTION : présente la situation.
 
-- **P21C2 — Lina :** Dans ma question, « ␠langage » vient après « ␠NSI ». Il peut donc consulter « ␠NSI ».
+- **P21C2 — Lina :** Dans ma question, « ␠lang » vient après « ␠NS ». Cette position peut donc consulter celle de « ␠NS ».
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Ponts lumineux entre cartes. Lina : réagit ou montre le mécanisme décrit.
 
-- **P21C3 — Max :** « ␠NSI » arrive plus tôt : il ne peut pas consulter « ␠langage ».
+- **P21C3 — Max :** « ␠NS » arrive plus tôt. Sa position ne peut pas consulter celle de « ␠lang ».
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Ponts lumineux entre cartes. Max : met en évidence le résultat décrit.
-  - Calque : Utiliser question_tokens et leurs indices. Flèches d’exemple de la requête 4 (␠langage) vers la clé 1 (␠NSI) et vers elle-même. La requête 1 vers la clé 4 est masquée. Le schéma illustre des liens autorisés, sans prétendre montrer tous les liens ni leurs poids.
+  - Calque : Utiliser tokenisation_gpt2.tokens et question_liens_causaux. Montrer les liens autorisés de la requête vers la clé précédente choisie et vers elle-même, ainsi que le lien inverse masqué. Le schéma ne montre pas des poids d’attention mesurés.
 
 - **P21C4 — MicroAlbert :** Exact ! Les futurs tokens sont masqués.
   - Plan moyen : conclusion et transition vers la suite. Ponts lumineux entre cartes. MicroAlbert : conclut ou amorce la scène suivante.
@@ -57,9 +57,9 @@ Objectif : Vérifier le masque. Décor : Grille triangulaire de quatre positions
 - **P24C2 — ATTENTION :** Refus : 3 est dans le futur de 1.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Grille triangulaire de quatre positions. ATTENTION : réagit ou montre le mécanisme décrit.
 
-- **P24C3 — Lina :** « ␠quel » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.
+- **P24C3 — Lina :** « , » est en position 3. Sa requête peut consulter 0, 1, 2 et 3.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Grille triangulaire de quatre positions. Lina : met en évidence le résultat décrit.
-  - Calque : Extrait des quatre premières cartes de question_tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.
+  - Calque : Extrait des quatre premières cartes de tokenisation_gpt2.tokens. Matrice causale 4×4 tirée de causal_mask : lignes = positions des requêtes, colonnes = positions des clés, 1 autorisé, 0 masqué.
 
 - **P24C4 — MicroAlbert :** Un poids d'attention n'est ni une preuve de vérité ni une explication complète du modèle.
   - Plan moyen : conclusion et transition vers la suite. Grille triangulaire de quatre positions. MicroAlbert : conclut ou amorce la scène suivante.
