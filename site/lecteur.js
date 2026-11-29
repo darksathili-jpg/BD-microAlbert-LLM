@@ -7,7 +7,7 @@ const next = document.querySelector("#next");
 const plein = document.querySelector("#plein");
 function afficher() {
   const choix = page.selectedOptions[0];
-  planche.src = `pilote/P${page.value}.png`;
+  planche.src = MICROALBERT.pages[page.selectedIndex].image || `pilote/P${page.value}.png`;
   document.querySelector("#png").href = planche.src;
   planche.alt = `Planche ${choix.textContent}. Transcription ci-dessous.`;
   prev.disabled = page.selectedIndex === 0;

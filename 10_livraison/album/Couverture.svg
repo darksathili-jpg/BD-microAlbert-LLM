@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<image width="2400" height="1800" preserveAspectRatio="xMidYMid slice" xlink:href="assets/Couverture.png"/>
+<text x="1200" y="285" fill="#fff7dc" font-family="DejaVu Sans" font-size="192" font-weight="bold" text-anchor="middle">MicroAlbert</text>
+<text x="1200" y="414" fill="#c5f3ff" font-family="DejaVu Sans" font-size="93" font-weight="bold" text-anchor="middle">Voyage au cœur d’un LLM</text>
+<rect x="202" y="495" width="400" height="64" rx="15" fill="#122445" stroke="#79dffd" stroke-width="3"/>
+<text x="402" y="541" fill="#e0f7ff" font-family="DejaVu Sans" font-size="40" font-weight="bold" text-anchor="middle">SNT · SECONDE</text>
+</svg>

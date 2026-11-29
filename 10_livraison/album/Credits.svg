@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="130" y="214" fill="#151d2b" font-family="DejaVu Sans" font-size="114" font-weight="bold" text-anchor="start">Crédits</text>
+<text x="130" y="345" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">MicroAlbert AI Comic Studio</text>
+<text x="130" y="413" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Voyage au cœur d’un LLM · SNT, seconde</text>
+<text x="130" y="481" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start"></text>
+<text x="130" y="549" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Travail éditorial et fabrication avec Codex.</text>
+<text x="130" y="617" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Illustrations originales générées avec ImageGen à partir</text>
+<text x="130" y="685" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">des quatre références graphiques du projet.</text>
+<text x="130" y="753" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start"></text>
+<text x="130" y="821" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Mesures de tokenisation GPT-2 effectuées avec tiktoken.</text>
+<text x="130" y="889" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Les scènes d’apprentissage, vecteurs et probabilités signalés</text>
+<text x="130" y="957" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">comme fictifs servent à expliquer les mécanismes.</text>
+<text x="130" y="1025" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start"></text>
+<text x="130" y="1093" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Référence scientifique : Sebastian Raschka, Manning, 2025,</text>
+<text x="130" y="1161" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Build a Large Language Model (From Scratch).</text>
+<text x="130" y="1229" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start"></text>
+<text x="130" y="1297" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Police DejaVu Sans et police de repli Noto Sans Symbols 2.</text>
+<text x="130" y="1365" fill="#151d2b" font-family="DejaVu Sans" font-size="45" font-weight="normal" text-anchor="start">Sources éditables et licences de polices dans le dépôt officiel.</text>
+</svg>

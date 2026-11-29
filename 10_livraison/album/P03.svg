@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="104" fill="#151d2b" font-family="DejaVu Sans" font-size="70" font-weight="bold" text-anchor="start">Deux horloges</text>
+<text x="2320" y="100" fill="#151d2b" font-family="DejaVu Sans" font-size="39" font-weight="bold" text-anchor="end">CHAPITRE 1 · 03</text>
+<g id="P03C1" transform="translate(80,143)">
+<clipPath id="clip-P03C1"><rect width="1106" height="774"/></clipPath>
+<g id="art-P03C1" inkscape:groupmode="layer" inkscape:label="Illustration P03C1" clip-path="url(#clip-P03C1)">
+<svg width="1106" height="774" viewBox="4 4 716 535" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+<image width="1448" height="1086" xlink:href="assets/P03.png"/>
+</svg></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P03C1" inkscape:groupmode="layer" inkscape:label="Dialogue P03C1">
+<rect x="34" y="18" width="767" height="125" rx="27" fill="#fff7dc" stroke="#151d2b" stroke-width="4"/>
+<path d="M 166 141 L 184 156 L 202 141" fill="#fff7dc" stroke="#151d2b" stroke-width="4" stroke-linejoin="round"/>
+<text x="63" y="63" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">Avant de répondre, le modèle a été</text>
+<text x="63" y="110" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">entraîné.</text>
+</g>
+</g>
+<g id="P03C2" transform="translate(1214,143)">
+<clipPath id="clip-P03C2"><rect width="1106" height="774"/></clipPath>
+<g id="art-P03C2" inkscape:groupmode="layer" inkscape:label="Illustration P03C2" clip-path="url(#clip-P03C2)">
+<svg width="1106" height="774" viewBox="728 4 716 535" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+<image width="1448" height="1086" xlink:href="assets/P03.png"/>
+</svg></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P03C2" inkscape:groupmode="layer" inkscape:label="Dialogue P03C2">
+<rect x="442" y="18" width="549" height="125" rx="27" fill="#fff7dc" stroke="#151d2b" stroke-width="4"/>
+<path d="M 457 141 L 345 181 L 493 141" fill="#fff7dc" stroke="#151d2b" stroke-width="4" stroke-linejoin="round"/>
+<text x="471" y="63" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">Il apprend donc pendant</text>
+<text x="471" y="110" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">chaque conversation ?</text>
+</g>
+</g>
+<g id="P03C3" transform="translate(80,942)">
+<clipPath id="clip-P03C3"><rect width="1106" height="774"/></clipPath>
+<g id="art-P03C3" inkscape:groupmode="layer" inkscape:label="Illustration P03C3" clip-path="url(#clip-P03C3)">
+<svg width="1106" height="774" viewBox="4 547 716 535" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+<image width="1448" height="1086" xlink:href="assets/P03.png"/>
+</svg></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P03C3" inkscape:groupmode="layer" inkscape:label="Dialogue P03C3">
+<rect x="490" y="22" width="563" height="172" rx="27" fill="#fff7dc" stroke="#151d2b" stroke-width="4"/>
+<path d="M 505 192 L 245 245 L 541 192" fill="#fff7dc" stroke="#151d2b" stroke-width="4" stroke-linejoin="round"/>
+<text x="519" y="67" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">Pendant une réponse</text>
+<text x="519" y="114" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">habituelle, non. Ses</text>
+<text x="519" y="161" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">paramètres restent fixes.</text>
+</g>
+</g>
+<g id="P03C4" transform="translate(1214,942)">
+<clipPath id="clip-P03C4"><rect width="1106" height="774"/></clipPath>
+<g id="art-P03C4" inkscape:groupmode="layer" inkscape:label="Illustration P03C4" clip-path="url(#clip-P03C4)">
+<svg width="1106" height="774" viewBox="728 547 716 535" preserveAspectRatio="xMidYMid slice" overflow="hidden">
+<image width="1448" height="1086" xlink:href="assets/P03.png"/>
+</svg></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#151d2b" stroke-width="5"/>
+<g id="dialogue-P03C4" inkscape:groupmode="layer" inkscape:label="Dialogue P03C4">
+<rect x="340" y="17" width="667" height="125" rx="27" fill="#fff7dc" stroke="#151d2b" stroke-width="4"/>
+<path d="M 465 140 L 483 229 L 501 140" fill="#fff7dc" stroke="#151d2b" stroke-width="4" stroke-linejoin="round"/>
+<text x="369" y="62" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">Visitons d&#x27;abord le passé de la</text>
+<text x="369" y="109" fill="#151d2b" font-family="DejaVu Sans" font-size="40" font-weight="normal" text-anchor="start">machine !</text>
+</g>
+</g>
+</svg>

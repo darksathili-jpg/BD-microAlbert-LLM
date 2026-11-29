@@ -1,0 +1,6 @@
+P01 : quatre vues d'illustration, dialogues et données vérifiés en SVG, PDF et transcription (résolution effective minimale 164 ppp).
+P02 : quatre vues d'illustration, dialogues et données vérifiés en SVG, PDF et transcription (résolution effective minimale 164 ppp).
+P03 : quatre vues d'illustration, dialogues et données vérifiés en SVG, PDF et transcription (résolution effective minimale 164 ppp).
+P04 : quatre vues d'illustration, dialogues et données vérifiés en SVG, PDF et transcription (résolution effective minimale 164 ppp).
+Les quatre PNG correspondent pixel à pixel à un nouveau rendu Inkscape à 300 ppp.
+Chapitre 01 : quatre pages et dimensions 240 × 180 mm vérifiées.

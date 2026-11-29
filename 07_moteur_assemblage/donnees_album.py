@@ -1,0 +1,269 @@
+"""Contenu éditable des calques scientifiques du tome SNT hors pilote."""
+
+PHOTO_FICTIVE = [
+    [(180, 201, 218), (167, 195, 215), (149, 180, 207)],
+    [(178, 190, 191), (222, 220, 208), (211, 213, 204)],
+    [(158, 153, 132), (195, 180, 158), (235, 219, 195)],
+]
+
+
+def nombre(value, precision=8):
+    """Écrire un nombre en notation décimale française sans zéros superflus."""
+    return format(value, f".{precision}g").replace(".", ",")
+
+
+def symbole(texte):
+    return texte.replace(" ", "␠")
+
+
+def groupes(valeurs, taille=7):
+    return ["  |  ".join(valeurs[i:i + taille]) for i in range(0, len(valeurs), taille)]
+
+
+def etiquettes_probabilites(distribution):
+    return [
+        f"{symbole(token)} : {nombre(probabilite * 100)} %"
+        for token, probabilite in distribution.items()
+    ]
+
+
+def lignes_calque(case_id, exemples):
+    """Retourner les lignes d’un calque, dans l’ordre de lecture."""
+    if case_id == "P02C2":
+        return [
+            "Client → requête par Internet → serveur",
+            "Le serveur prépare le contexte et lance le modèle",
+            "Paquets réseau ≠ tokens du texte",
+        ]
+
+    if case_id == "P06C2":
+        rgb = ", ".join(map(str, PHOTO_FICTIVE[1][1]))
+        return [
+            "Photo fictive · zone agrandie",
+            f"Pixel central : rouge, vert, bleu = ({rgb})",
+            "Une photo est une grille de pixels.",
+        ]
+
+    if case_id == "P08C3":
+        cartes = exemples["toy_corpus_continuations"]
+        effectif = cartes.count("dort")
+        total = len(cartes)
+        return [
+            "Petit corpus fictif",
+            "  |  ".join(cartes),
+            f"Fréquence de « dort » : {effectif}/{total} = {nombre(100 * effectif / total)} %",
+        ]
+
+    if case_id in {"P13C3", "P14C3", "P15C3", "P16C3", "P17C2", "P18C3", "P19C2", "P21C3", "P24C3"}:
+        return _cartes_gpt2(case_id, exemples)
+
+    if case_id == "P22C3":
+        return [
+            "Requête Q + clés K → scores de compatibilité",
+            "Masque causal des scores → softmax → poids",
+            "Poids × valeurs V → somme des valeurs pondérées",
+        ]
+
+    if case_id == "P23C3":
+        attention = exemples["attention"]
+        termes = " + ".join(
+            f"{nombre(poids)} × {nombre(valeur)}"
+            for poids, valeur in zip(attention["weights"], attention["values"], strict=True)
+        )
+        return ["Exemple fictif", f"{termes} = {nombre(attention['result'])}"]
+
+    if case_id == "P27C3":
+        return [
+            "Scores de sortie (logits) → softmax",
+            "Distribution de probabilités du prochain token",
+        ]
+
+    if case_id == "P29C3":
+        formation = exemples["training_question_example"]
+        return [
+            "Exemple fictif d’entraînement",
+            f"« {formation['prefix']} »",
+            "  |  ".join(etiquettes_probabilites(formation["distribution"])),
+            f"Cible observée : {symbole(formation['target'])}",
+        ]
+
+    if case_id == "P30C3":
+        return [
+            "Probabilité de la cible → perte",
+            *[
+                f"−ln({nombre(exemple['p'])}) ≈ {nombre(round(exemple['loss'], 2))}"
+                for exemple in exemples["loss_values"]
+            ],
+        ]
+
+    if case_id == "P31C3":
+        pertes = exemples["mean_loss_example"]
+        somme = " + ".join(nombre(p) for p in pertes["values"])
+        return [
+            "Moyenne de pertes fictives",
+            f"({somme}) / {len(pertes['values'])} = {nombre(pertes['mean'])}",
+        ]
+
+    if case_id == "P33C3":
+        cible = exemples["gradient"]["target"]
+        return [
+            "Perte fictive en fonction de w",
+            f"L(w) = (w − {nombre(cible)})²",
+            f"Minimum : w = {nombre(cible)} et L(w) = 0",
+        ]
+
+    if case_id == "P34C3":
+        cible = exemples["gradient"]["target"]
+        gauche, droite = cible + 1, cible + 2
+        return [
+            "Perte fictive",
+            f"L({nombre(droite)}) = {nombre((droite - cible)**2)}",
+            f"L({nombre(gauche)}) = {nombre((gauche - cible)**2)}",
+            f"Pente négative avant w = {nombre(cible)}, positive après.",
+        ]
+
+    if case_id == "P35C3":
+        gradient = exemples["gradient"]
+        return [
+            f"Exemple fictif · pas : {nombre(gradient['eta'])}",
+            "w  →  perte",
+            *[f"{nombre(etat['w'])}  →  {nombre(etat['loss'])}" for etat in gradient["states"]],
+        ]
+
+    if case_id in {"P38C3", "P39C3"}:
+        etape = exemples["generation"][int(case_id == "P39C3")]
+        return [
+            "Génération fictive · préfixe auquel on ajoute un token",
+            f"« {etape['prefix']} »",
+            "  |  ".join(etiquettes_probabilites(etape["distribution"])),
+            f"Choix glouton : {symbole(etape['selected'])}",
+            "␠ = espace" if case_id == "P38C3" else "Arrêt de la simulation après deux choix.",
+        ]
+
+    if case_id == "P45C3":
+        return [
+            "Publication fictive · certificat inventé",
+            "« Le langage Zorblang est obligatoire en NSI. »",
+            "Exemple inventé",
+        ]
+
+    if case_id == "P47C3":
+        return [
+            "Texte → tokens et identifiants → vecteurs et positions",
+            "Blocs → probabilités → sélection",
+            "Ajouter le token choisi au contexte → recommencer",
+        ]
+
+    return []
+
+
+def _cartes_gpt2(case_id, exemples):
+    tokens = exemples["tokenisation_gpt2"]["tokens"]
+    etiquettes = [symbole(token["texte"]) for token in tokens]
+
+    if case_id == "P13C3":
+        premier = tokens[0]
+        x, y = exemples["question_embeddings_2d"][premier["texte"]]
+        return [
+            "Identifiant GPT-2 → vecteur d’illustration",
+            f"« {etiquettes[0]} » → {premier['id']} → ({nombre(x)} ; {nombre(y)})",
+            "Coordonnées fictives",
+        ]
+
+    if case_id in {"P14C3", "P16C3"}:
+        points = exemples["question_embeddings_2d"]
+        legendes = [
+            f"« {symbole(token)} » : ({nombre(x)} ; {nombre(y)})"
+            for token, (x, y) in points.items()
+        ]
+        if case_id == "P14C3":
+            return ["Carte de vecteurs fictifs · ␠ = espace", "   ".join(legendes)]
+        x1 = points[tokens[0]["texte"]][0]
+        x2 = points[tokens[1]["texte"]][0]
+        return [
+            f"Écart horizontal « {etiquettes[0]} » → « {etiquettes[1]} »",
+            f"{nombre(x2)} − {nombre(x1)} = {nombre(x2 - x1)} unité",
+        ]
+
+    if case_id == "P15C3":
+        virgule = next(token for token in tokens if token["texte"] == ",")
+        return [
+            "Deux contextes précédant la même virgule",
+            f"« En NSI » + « , » → virgule : {virgule['id']}",
+            f"« En seconde » + « , » → virgule : {virgule['id']}",
+            "Même vecteur de départ.",
+        ]
+
+    if case_id in {"P17C2", "P19C2"}:
+        permutation = exemples["question_permutation"]
+        gauche, droite = permutation["positions_echangees"]
+        if case_id == "P17C2":
+            etiquettes_apres = etiquettes.copy()
+            etiquettes_apres[gauche], etiquettes_apres[droite] = etiquettes[droite], etiquettes[gauche]
+            return [
+                "Ordre GPT-2 · ␠ = espace",
+                *groupes(etiquettes),
+                f"Après échange des unités {gauche} et {droite}",
+                *groupes(etiquettes_apres),
+            ]
+        identifiants_apres = permutation["ids_permutes"]
+        return [
+            f"Positions comparées : {gauche} puis {droite}",
+            f"Avant et après remise en place : {tokens[gauche]['id']} | {tokens[droite]['id']}",
+            f"Après échange : {identifiants_apres[gauche]} | {identifiants_apres[droite]}",
+        ]
+
+    if case_id == "P18C3":
+        lignes = ["Positions du train et identifiants GPT-2"]
+        for debut in range(0, len(tokens), 7):
+            groupe = tokens[debut:debut + 7]
+            lignes.extend([
+                "Pos. : " + "  |  ".join(str(token["position"]).rjust(5) for token in groupe),
+                "ID    : " + "  |  ".join(str(token["id"]).rjust(5) for token in groupe),
+            ])
+        return lignes
+
+    if case_id == "P21C3":
+        relation = exemples["question_liens_causaux"]
+        requete = relation["requete"]
+        cle = relation["cle_precedente"]
+        a, b = f"{requete} « {etiquettes[requete]} »", f"{cle} « {etiquettes[cle]} »"
+        return [
+            "Exemples de liens permis ou masqués",
+            f"{a} → {b} : permis",
+            f"{requete} → {requete} : permis",
+            f"{b} → {a} : masqué",
+        ]
+
+    matrice = exemples["causal_mask"]
+    return [
+        "Lignes : requêtes · colonnes : clés",
+        "Colonnes : " + "  |  ".join(f"{i} « {etiquette} »" for i, etiquette in enumerate(etiquettes[:len(matrice)])),
+        *[f"{i} : " + "  |  ".join(map(str, rang)) for i, rang in enumerate(matrice)],
+        "1 = permis · 0 = masqué",
+    ]
+
+
+def geometrie_calque(case_id, exemples):
+    """Retourner les données à tracer en SVG, lorsque le schéma en a besoin."""
+    if case_id == "P06C2":
+        return {"type": "pixels_rvb", "pixels": PHOTO_FICTIVE, "pixel_central": (1, 1)}
+
+    if case_id in {"P14C3", "P16C3"}:
+        return {
+            "type": "carte_xy",
+            "points": [
+                (symbole(token), x, y)
+                for token, (x, y) in exemples["question_embeddings_2d"].items()
+            ],
+        }
+
+    if case_id == "P33C3":
+        cible = exemples["gradient"]["target"]
+        return {
+            "type": "parabole",
+            "points": [(cible + i / 4, (i / 4)**2) for i in range(-12, 13)],
+            "minimum": (cible, 0),
+        }
+
+    return None

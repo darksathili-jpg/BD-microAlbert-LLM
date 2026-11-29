@@ -1,7 +1,7 @@
 {
-  "phase": "pilot_corrected_exports_verified_awaiting_review",
-  "pilot_approved": false,
-  "pages_final_verified": 4,
+  "phase": "snt_album_production",
+  "pilot_approved": true,
+  "pages_final_verified": 8,
   "volumes": {
     "snt": {
       "target_pages": 48,
@@ -15,5 +15,10 @@
     }
   },
   "capabilities": "to_probe",
-  "publication": "not_configured"
+  "publication": "not_configured",
+  "pilot_approved_commit": "c39357a",
+  "chapters_verified": [
+    1,
+    3
+  ]
 }
