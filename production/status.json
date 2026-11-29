@@ -1,5 +1,5 @@
 {
-  "phase": "paused_editorial_correction_no_image_generation",
+  "phase": "paused_scientific_review_full_generation",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -26,5 +26,6 @@
   "invalidated_pages": [
     7,
     8
-  ]
+  ],
+  "scientific_review": "P37–P40 corrigées dans les sources ; CI et inspection graphique à effectuer. P07–P08 exports à réparer sans IA."
 }

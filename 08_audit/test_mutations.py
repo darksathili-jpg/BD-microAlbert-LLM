@@ -84,14 +84,15 @@ class TraceMutations(unittest.TestCase):
         self.edit_examples(mutate)
         self.assertIn("CAUSAL_MASK", evaluate(self.root))
 
-    def test_wrong_selected_suffix_is_detected(self):
+    def test_wrong_generation_corpus_is_detected(self):
         def mutate(examples):
-            last_step = examples["generation"][-1]
-            last_step["selected"] = next(
-                suffix for suffix in last_step["distribution"] if suffix != last_step["selected"]
-            )
-
+            fixture = examples["generation_fixture"]
+            fixture["corpus"] = [text.replace("Python", "Java") for text in fixture["corpus"]]
         self.edit_examples(mutate)
+        self.assertIn("GENERATION", evaluate(self.root))
+
+    def test_prefabricated_answer_prefix_is_detected(self):
+        self.edit_examples(lambda d: d["generation_fixture"].__setitem__("prefix", "En NSI"))
         self.assertIn("GENERATION", evaluate(self.root))
 
     def test_dialogue_drift_in_svg_is_detected(self):

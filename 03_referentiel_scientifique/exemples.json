@@ -98,42 +98,20 @@
       }
     ]
   },
-  "generation": [
-    {
-      "prefix": "En NSI, on utilise principalement le langage",
-      "distribution": {
-        " Python": 0.75,
-        " Java": 0.15,
-        " C": 0.1
-      },
-      "selected": " Python"
-    },
-    {
-      "prefix": "En NSI, on utilise principalement le langage Python",
-      "distribution": {
-        ".": 0.8,
-        " et": 0.2
-      },
-      "selected": "."
-    }
-  ],
-  "generation_note": "Probabilités et découpage fictifs ; contexte réel contient aussi la question et éventuellement les instructions. Les préfixes sont déjà générés. Arrêt décidé séparément.",
+  "generation_note": "Tokenisation GPT-2 réelle des cinq réponses fictives ; distributions empiriques par préfixe de réponse, pas des probabilités d’un Transformer. Le contexte de la question est fixé pour ce corpus.",
   "answer": "En NSI, on utilise principalement le langage Python.",
   "generation_fixture": {
-    "provenance": "Deux tables de fréquences inventées pour une simulation pédagogique. Les effectifs sont des entrées, le résultat est calculé. Aucun LLM entraîné et aucune mesure de GPT.",
-    "prefix": "En NSI, on utilise principalement le langage",
-    "continuation_counts": [
-      {
-        " Python": 15,
-        " Java": 3,
-        " C": 2
-      },
-      {
-        ".": 4,
-        " et": 1
-      }
+    "question": "En NSI, quel langage de programmation utilise-t-on principalement ?",
+    "prefix": "",
+    "provenance": "Corpus conditionnel fictif de cinq réponses écrites à l’avance pour cette question ; estimateur de fréquences par préfixe, aucun Transformer entraîné.",
+    "corpus": [
+      "En NSI, on utilise principalement le langage Python.",
+      "En NSI, on utilise principalement le langage Python.",
+      "En NSI, on utilise principalement le langage Python.",
+      "En NSI, on utilise principalement le langage Java.",
+      "Python est un langage de programmation."
     ],
-    "stopping_rule": "Arrêt de la démonstration après deux sélections gloutonnes, indépendamment de la ponctuation."
+    "stopping_rule": "Sélection gloutonne d’un token GPT-2 à chaque étape jusqu’au token de fin explicite ; limite de sécurité 128 étapes."
   },
   "mean_loss_example": {
     "values": [

@@ -50,9 +50,9 @@ Défi : Partir de w=8, perte=(w−3)², pas 0,1, pente 10. Nouveau w et perte ?
 Correction : w=7, perte=16.
 
 ## Chapitre 10 — Génération
-Défi : Pourquoi peut-on obtenir des textes différents avec le même contexte ?
+Défi : exécuter `python science/generation_complete.py`. Observer la réponse vide, les distributions, la sélection successive des tokens GPT-2 et l’arrêt par token de fin. Pourquoi un tirage pondéré pourrait-il donner un autre début ?
 
-Correction : Une stratégie de tirage pondéré peut sélectionner des tokens différents.
+Correction : une stratégie de tirage pondéré peut sélectionner des tokens différents. Le jeu utilise cinq réponses fictives déjà écrites et leurs fréquences conditionnelles ; il ne constitue pas un Transformer.
 
 ## Chapitre 11 — Assistant
 Défi : Une conversation modifie-t-elle nécessairement les paramètres ?

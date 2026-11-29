@@ -1,5 +1,11 @@
 """Contenu éditable des calques scientifiques du tome SNT hors pilote."""
 
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from science.generation_complete import replay, FIN
+
 PHOTO_FICTIVE = [
     [(180, 201, 218), (167, 195, 215), (149, 180, 207)],
     [(178, 190, 191), (222, 220, 208), (211, 213, 204)],
@@ -141,15 +147,24 @@ def lignes_calque(case_id, exemples):
             *[f"{nombre(etat['w'])}  →  {nombre(etat['loss'])}" for etat in gradient["states"]],
         ]
 
-    if case_id in {"P38C3", "P39C3"}:
-        etape = exemples["generation"][int(case_id == "P39C3")]
-        return [
-            "Génération fictive · préfixe auquel on ajoute un token",
-            f"« {etape['prefix']} »",
-            "  |  ".join(etiquettes_probabilites(etape["distribution"])),
-            f"Choix glouton : {symbole(etape['selected'])}",
-            "␠ = espace" if case_id == "P38C3" else "Arrêt de la simulation après deux choix.",
-        ]
+    if case_id in {"P38C3", "P39C3", "P40C3"}:
+        steps, answer = replay(exemples["generation_fixture"])
+        if case_id == "P38C3":
+            step = steps[0]
+            return ["Jeu de fréquences · réponse vide",
+                    " | ".join(etiquettes_probabilites(step["distribution"])),
+                    f"Choix : {symbole(step['selected'])} (ID {step['selected_id']})"]
+        if case_id == "P39C3":
+            step = next(x for x in steps if x["prefix"] == exemples["corpus_pedagogique"]["prefix"])
+            labels = [symbole(x["selected"]) for x in steps if x["selected"] != FIN]
+            return ["Tous les tokens choisis · dans l’ordre",
+                    *groupes(labels, 6),
+                    "Choix après le préfixe NSI :",
+                    " | ".join(etiquettes_probabilites(step["distribution"])),
+                    "␠ = espace"]
+        return ["Arrêt de la simulation après la sélection de [FIN]",
+                f"Token de fin GPT-2 : {steps[-1]['selected_id']}",
+                "Le token de fin n’est pas affiché dans la réponse."]
 
     if case_id == "P45C3":
         return [

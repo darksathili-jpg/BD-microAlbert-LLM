@@ -13,7 +13,7 @@ Code amont https://github.com/rasbt/LLMs-from-scratch (Apache-2.0 : vérifier li
 
 P09 montre l’apprentissage sur un corpus inventé. P10–P12 montrent une mesure GPT-2 avec `tiktoken` 0.12.0. Chaque enregistrement de `tokenisation_gpt2` relie position, octets et identifiant ; la question est exactement reconstruite à partir de ses 21 tokens. Le dernier rapprochement entre « ␠ut » et « il » est issu des règles apprises déjà fournies par GPT-2. L’entrée est pré-découpée avant les fusions, et « ise » reste un token distinct. Les vecteurs et les exemples d’attention ou de probabilités sont illustratifs.
 
-Pour P38–P40, un préfixe déjà fourni est complété par deux sélections gloutonnes. Les effectifs des continuations sont des données pédagogiques inventées et déclarées avant leur normalisation. Le résultat n’est ni mesuré sur un GPT, ni présenté comme la vérité d’une réponse du modèle. L’arrêt au deuxième choix est fixé par le protocole, indépendamment de la ponctuation.
+Pour P38–P40, `science/generation_complete.py` tokenise cinq réponses fictives avec GPT-2, calcule les fréquences des continuations compatibles avec le préfixe généré et choisit un token à la fois. La réponse part d’une chaîne vide, puis le token de fin déclenche l’arrêt sans être affiché. Les cinq textes ont été écrits à l’avance ; il s’agit d’une démonstration de sélection autorégressive sur corpus conditionnel, ni d’un apprentissage Transformer ni d’une mesure des probabilités de GPT-2. La question est fixe pour ce corpus. Les calculs et les étapes sont utilisés directement par les calques.
 
 ```sh
 python 08_audit/trace_scientifique.py

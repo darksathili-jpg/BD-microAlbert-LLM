@@ -27,7 +27,7 @@ class Contract(unittest.TestCase):
  def test_corpus(self):
   d=load("03_referentiel_scientifique/exemples.json")
   c=d["corpus_pedagogique"]; cards=d["toy_corpus_continuations"]
-  self.assertEqual(c["prefix"],d["generation_fixture"]["prefix"])
+  self.assertEqual(c["prefix"],d["training_question_example"]["prefix"])
   self.assertEqual((c["cible"],c["alternative"]),(" Python"," Java"))
   self.assertEqual(cards,[c["cible"]]*3+[c["alternative"]])
   self.assertEqual(cards.count(c["cible"])/len(cards),.75)
@@ -83,9 +83,28 @@ class Contract(unittest.TestCase):
    self.assertAlmostEqual(x["loss"],(x["w"]-3)**2); self.assertAlmostEqual(x["slope"],2*(x["w"]-3))
    if i: prev=d["states"][i-1]; self.assertAlmostEqual(x["w"],prev["w"]-d["eta"]*prev["slope"])
  def test_generation(self):
-  d=load("03_referentiel_scientifique/exemples.json")["generation"]
-  for i,x in enumerate(d):
-   self.assertTrue(all(0<=p<=1 for p in x["distribution"].values())); self.assertAlmostEqual(sum(x["distribution"].values()),1); self.assertIn(x["selected"],x["distribution"])
-   if i: self.assertEqual(x["prefix"],d[i-1]["prefix"]+d[i-1]["selected"])
-  self.assertEqual(d[-1]["prefix"]+d[-1]["selected"],"En NSI, on utilise principalement le langage Python.")
+  import sys
+  sys.path.insert(0,str(R))
+  from science.generation_complete import replay, FIN
+  d=load("03_referentiel_scientifique/exemples.json")
+  fixture=d["generation_fixture"]
+  self.assertEqual(fixture["question"],d["question"])
+  self.assertEqual(fixture["prefix"],"")
+  self.assertEqual(len(fixture["corpus"]),5)
+  steps,answer=replay(fixture)
+  self.assertEqual(steps[0]["prefix"],"")
+  self.assertEqual(steps[0]["selected"],"En")
+  self.assertAlmostEqual(steps[0]["distribution"]["En"],.8)
+  for i,x in enumerate(steps):
+   self.assertAlmostEqual(sum(x["distribution"].values()),1)
+   self.assertEqual(x["distribution"][x["selected"]],max(x["distribution"].values()))
+   if i: self.assertEqual(x["prefix"],steps[i-1]["prefix"]+steps[i-1]["selected"])
+  self.assertEqual(steps[-1]["selected"],FIN)
+  self.assertEqual(steps[-1]["prefix"],answer)
+  self.assertEqual(answer,d["answer"])
+  self.assertGreater(len(steps),3)
+  choice=next(x for x in steps if x["prefix"]==d["corpus_pedagogique"]["prefix"])
+  self.assertEqual(choice["distribution"],{" Python":.75," Java":.25})
+  import tiktoken
+  self.assertEqual([x["selected_id"] for x in steps[:-1]],tiktoken.get_encoding("gpt2").encode_ordinary(answer))
 if __name__=="__main__": unittest.main(verbosity=2)

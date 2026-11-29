@@ -1693,7 +1693,7 @@
       {
         "id": "P37C4",
         "speaker": "MicroAlbert",
-        "text": "Après les blocs, une couche de sortie calcule les scores du prochain token.",
+        "text": "Après les blocs, on lit les scores de la dernière position pour choisir le premier token de la réponse.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console de départ réactivée. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1712,7 +1712,7 @@
       {
         "id": "P38C1",
         "speaker": "Max",
-        "text": "Le début de réponse déjà généré est « En NSI, on utilise principalement le langage » !",
+        "text": "La réponse est encore vide ! Nous allons simuler ses choix à partir de cinq réponses fictives.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Table de probabilités. Max : présente la situation.",
         "overlay": "",
@@ -1721,7 +1721,7 @@
       {
         "id": "P38C2",
         "speaker": "MicroAlbert",
-        "text": "Notre exemple fictif propose « Python » à 75 %, « Java » à 15 % et « C » à 10 %.",
+        "text": "Dans ce jeu de fréquences, quatre réponses sur cinq commencent par le token « En ».",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Table de probabilités. MicroAlbert : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1730,16 +1730,16 @@
       {
         "id": "P38C3",
         "speaker": "Lina",
-        "text": "Le choix glouton prend « ␠Python », le token le plus probable dans cet exemple.",
+        "text": "Avec le choix glouton, on retient le token le plus probable : « En ».",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Table de probabilités. Lina : met en évidence le résultat décrit.",
-        "overlay": "Exemple pédagogique fictif. Préfixe déjà généré « En NSI, on utilise principalement le langage ». Tokens : ␠Python 75 %, ␠Java 15 %, ␠C 10 %. ␠ représente un espace.",
+        "overlay": "Calculer la première distribution de generation_complete.replay : réponse vide, effectifs, probabilités, sélection et identifiant GPT-2.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P38C4",
         "speaker": "Max",
-        "text": "Avec un tirage pondéré, un autre token pourrait sortir.",
+        "text": "Un tirage pondéré pourrait choisir un autre début. Ce jeu n’est pas un Transformer.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Table de probabilités. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1758,7 +1758,7 @@
       {
         "id": "P39C1",
         "speaker": "TOKEN",
-        "text": "On ajoute le token « ␠Python » au contexte. Le symbole ␠ représente son espace initial.",
+        "text": "On ajoute « En » au contexte. La réponse n’a encore qu’un token.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Anneau de cartes. TOKEN : présente la situation.",
         "overlay": "",
@@ -1767,7 +1767,7 @@
       {
         "id": "P39C2",
         "speaker": "MicroAlbert",
-        "text": "Le modèle calcule une nouvelle distribution pour le token suivant.",
+        "text": "À chaque tour, on recalcule une distribution puis on ajoute un seul token.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Anneau de cartes. MicroAlbert : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1776,16 +1776,16 @@
       {
         "id": "P39C3",
         "speaker": "Lina",
-        "text": "Notre exemple donne 80 % au point et 20 % à « ␠et ».",
+        "text": "Voici toutes les cartes produites, y compris le choix entre Python et Java.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Anneau de cartes. Lina : met en évidence le résultat décrit.",
-        "overlay": "Exemple pédagogique fictif. Tokens : . (80 %), ␠et (20 %). ␠ représente un espace. Le point ne signifie pas forcément arrêt.",
+        "overlay": "Dériver la séquence complète de tokens sélectionnés par generation_complete.replay. Afficher les candidats Python et Java et leurs fréquences à ce préfixe ; ne pas présenter les fréquences comme celles de GPT-2.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P39C4",
         "speaker": "Max",
-        "text": "On ajoute le point. Notre simulation s’arrête après deux choix.",
+        "text": "Même après le point, on effectue une nouvelle sélection. Notre jeu choisit alors le token de fin.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Anneau de cartes. Max : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1813,7 +1813,7 @@
       {
         "id": "P40C2",
         "speaker": "Max",
-        "text": "On a choisi deux tokens pour compléter le préfixe. La réponse prend forme au fil des choix.",
+        "text": "La réponse est partie de zéro token. Elle s’est construite un token après l’autre.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Retour à l'écran de chat. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1822,10 +1822,10 @@
       {
         "id": "P40C3",
         "speaker": "MicroAlbert",
-        "text": "Les systèmes réels peuvent aussi limiter la longueur, émettre un token de fin ou utiliser des outils.",
+        "text": "Le token de fin arrête notre simulation ; les systèmes réels peuvent aussi limiter la longueur.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Retour à l'écran de chat. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "",
+        "overlay": "Dériver la dernière étape de generation_complete.replay : préfixe complet, token de fin et absence d’ajout au texte affiché.",
         "art_status": "A_GENERER"
       },
       {
