@@ -1850,7 +1850,7 @@
       {
         "id": "P41C1",
         "speaker": "Max",
-        "text": "Un modèle qui complète du texte sait-il forcément suivre toutes les consignes ?",
+        "text": "Notre modèle de base apprend à continuer du texte. Suit-il forcément les consignes ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Deux robots, modèle et interface. Max : présente la situation.",
         "overlay": "",
@@ -1859,7 +1859,7 @@
       {
         "id": "P41C2",
         "speaker": "MicroAlbert",
-        "text": "Non. Il peut nécessiter une adaptation supplémentaire.",
+        "text": "Non. On peut ensuite adapter ses paramètres : c’est le post-entraînement.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux robots, modèle et interface. MicroAlbert : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1868,7 +1868,7 @@
       {
         "id": "P41C3",
         "speaker": "Lina",
-        "text": "On lui présente des exemples de consignes et de réponses ?",
+        "text": "Avec des exemples de questions et de réponses attendues ?",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux robots, modèle et interface. Lina : met en évidence le résultat décrit.",
         "overlay": "",
@@ -1877,10 +1877,10 @@
       {
         "id": "P41C4",
         "speaker": "MicroAlbert",
-        "text": "Oui, c'est un exemple de post-entraînement supervisé.",
+        "text": "Oui ! C’est l’ajustement supervisé, ou SFT.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Deux robots, modèle et interface. MicroAlbert : conclut ou amorce la scène suivante.",
-        "overlay": "",
+        "overlay": "Préentraînement : prédire des tokens dans des textes. SFT : apprendre sur des exemples consigne-réponse. Génération : paramètres fixes.",
         "art_status": "A_GENERER"
       }
     ]
@@ -1896,16 +1896,16 @@
       {
         "id": "P42C1",
         "speaker": "MicroAlbert",
-        "text": "Une fiche dit « Explique simplement la tokenisation », avec une réponse adaptée.",
+        "text": "Reprenons ta question sur la NSI, avec une réponse de référence.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Table de fiches. MicroAlbert : présente la situation.",
-        "overlay": "",
+        "overlay": "Afficher post_entrainement.instruction et post_entrainement.reponse exactement, en deux zones distinctes.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P42C2",
         "speaker": "Max",
-        "text": "L'entraînement ajuste des paramètres pour favoriser des réponses du type souhaité.",
+        "text": "Dans notre variante, on mesure la perte sur les tokens de la réponse, pas sur ceux de la consigne.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Table de fiches. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1914,16 +1914,16 @@
       {
         "id": "P42C3",
         "speaker": "Lina",
-        "text": "Il ne suffit donc pas de changer la couleur de l'interface !",
+        "text": "Le contexte reste visible ! On ajuste les paramètres pour mieux prédire les tokens attendus.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Table de fiches. Lina : met en évidence le résultat décrit.",
-        "overlay": "",
+        "overlay": "Calculer avec post_entrainement.experience : cibles décalées, masque de perte, premier token cible et exemple de variation de sa probabilité. Ne pas confondre masque de perte et masque causal.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P42C4",
         "speaker": "MicroAlbert",
-        "text": "Exact. D'autres méthodes peuvent également orienter le comportement.",
+        "text": "Notre calcul ne règle qu’un score pour illustrer le principe. Un vrai SFT ajuste de nombreux paramètres.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Table de fiches. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1942,16 +1942,16 @@
       {
         "id": "P43C1",
         "speaker": "Lina",
-        "text": "A donne une réponse claire, B invente un détail.",
+        "text": "Comparons deux réponses à la même question. La B prétend que seul Java est utilisé.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Deux réponses fictives A et B. Lina : présente la situation.",
-        "overlay": "",
+        "overlay": "Afficher intégralement la réponse de référence A et l’alternative fictive B, identifiées comme exemples écrits pour la BD.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P43C2",
         "speaker": "Max",
-        "text": "Nous préférons A sur cet exemple.",
+        "text": "Je préfère A : elle est plus exacte. La source du ministère confirme l’usage principal de Python.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux réponses fictives A et B. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1960,16 +1960,16 @@
       {
         "id": "P43C3",
         "speaker": "MicroAlbert",
-        "text": "Des méthodes de post-entraînement peuvent exploiter des préférences humaines ou d'autres signaux.",
+        "text": "Des méthodes peuvent apprendre à favoriser les réponses préférées, à partir de nombreuses comparaisons.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux réponses fictives A et B. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "",
+        "overlay": "Paire de préférence fictive : A préférée à B. Aucun calcul de RLHF ou DPO n’est réalisé dans cet exemple.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P43C4",
         "speaker": "Lina",
-        "text": "Cela n'assure toujours pas que chaque réponse soit vraie.",
+        "text": "Une préférence ne garantit pas que toutes les futures réponses seront vraies.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Deux réponses fictives A et B. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1988,7 +1988,7 @@
       {
         "id": "P44C1",
         "speaker": "Max",
-        "text": "Pourquoi l'assistant se souvient-il de ce que je viens de dire ?",
+        "text": "Si je demande ensuite « Et en seconde ? », comment l’assistant comprend-il de quoi je parle ?",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Chat, carnet et loupe. Max : présente la situation.",
         "overlay": "",
@@ -1997,7 +1997,7 @@
       {
         "id": "P44C2",
         "speaker": "MicroAlbert",
-        "text": "L'application peut transmettre des messages précédents dans le contexte.",
+        "text": "L’application peut lui transmettre la question NSI et la réponse précédentes, avec ton nouveau message.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Chat, carnet et loupe. MicroAlbert : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -2006,16 +2006,16 @@
       {
         "id": "P44C3",
         "speaker": "Lina",
-        "text": "Un outil de recherche peut aussi lui fournir des informations ?",
+        "text": "Et elle peut lui fournir les résultats d’une recherche sur le Web, si un outil est disponible.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Chat, carnet et loupe. Lina : met en évidence le résultat décrit.",
-        "overlay": "",
+        "overlay": "Montrer historique + nouvelle question + éventuel résultat d’outil → contexte → modèle → réponse. Les résultats d’outil sont des données à vérifier.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P44C4",
         "speaker": "MicroAlbert",
-        "text": "Oui, si le système en dispose. Cela ne signifie pas qu'il modifie ses paramètres à chaque message.",
+        "text": "Ce contexte change ; les paramètres du modèle n’ont pas besoin de changer à chaque échange.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Chat, carnet et loupe. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -2034,7 +2034,7 @@
       {
         "id": "P45C1",
         "speaker": "Max",
-        "text": "Le modèle affirme : « Le langage Zorblang est obligatoire en NSI ».",
+        "text": "Imagine une autre réponse : « Le langage Zorblang est obligatoire en NSI ». C’est notre exemple inventé.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Écran avec publication sociale fictive et capture du faux certificat. Max : présente la situation.",
         "overlay": "",
@@ -2080,16 +2080,16 @@
       {
         "id": "P46C1",
         "speaker": "Lina",
-        "text": "Je remonte à la page du ministère sur le Web et je vérifie l’auteur, la date et le contenu.",
+        "text": "Je retrouve la présentation de la spécialité NSI sur le site du ministère.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Bibliothèque officielle, loupe. Lina : présente la situation.",
-        "overlay": "",
+        "overlay": "Afficher le domaine education.gouv.fr et le titre « La spécialité Numérique et sciences informatiques au bac ». Référence dans post_entrainement.source_verification ; ne pas reproduire le site.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P46C2",
         "speaker": "Max",
-        "text": "Je compare avec le programme et les ressources du professeur.",
+        "text": "Elle indique que Python est généralement utilisé. Notre faux certificat ne constitue pas une preuve.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Bibliothèque officielle, loupe. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -2098,7 +2098,7 @@
       {
         "id": "P46C3",
         "speaker": "MicroAlbert",
-        "text": "Une référence donnée par un modèle doit être vérifiée indépendamment.",
+        "text": "Il faut vérifier les références, pas seulement la confiance apparente du modèle.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Bibliothèque officielle, loupe. MicroAlbert : met en évidence le résultat décrit.",
         "overlay": "",
@@ -2126,7 +2126,7 @@
       {
         "id": "P47C1",
         "speaker": "MicroAlbert",
-        "text": "Remettez les cartes en ordre : texte, tokens/identifiants, vecteurs/positions, blocs, probabilités, sélection.",
+        "text": "Remettez en ordre : contexte, tokens et identifiants, vecteurs et positions, blocs, scores et probabilités, sélection.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Six cartes mélangées. MicroAlbert : présente la situation.",
         "overlay": "",
@@ -2135,7 +2135,7 @@
       {
         "id": "P47C2",
         "speaker": "Max",
-        "text": "Puis on ajoute le token et on recommence !",
+        "text": "On ajoute le token au contexte et on recommence, jusqu’à une condition d’arrêt.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Six cartes mélangées. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -2144,10 +2144,10 @@
       {
         "id": "P47C3",
         "speaker": "Lina",
-        "text": "L'entraînement est une autre phase : il ajuste les paramètres à partir des erreurs.",
+        "text": "L’entraînement est une autre phase : il ajuste les paramètres à partir des pertes.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Six cartes mélangées. Lina : met en évidence le résultat décrit.",
-        "overlay": "Six cartes de restitution ; la flèche boucle après ajout du token.",
+        "overlay": "Six cartes, boucle de génération et branche entraînement distincte ; scores puis softmax. Montrer la condition d’arrêt et le décodage.",
         "art_status": "A_GENERER"
       },
       {

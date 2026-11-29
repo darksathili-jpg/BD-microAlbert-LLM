@@ -1,5 +1,5 @@
 {
-  "phase": "paused_scientific_review_linked_training",
+  "phase": "paused_global_review",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -27,5 +27,5 @@
     7,
     8
   ],
-  "scientific_review": "P29–P36 : entraînement d’un poids de sortie intégré ; CI à contrôler. P22–P27 et P37–P40 : CI précédentes réussies. P07–P08 : exports à réparer."
+  "scientific_review": "P41–P48 : exemples SFT, préférences et vérification NSI intégrés ; CI à contrôler. P22–P40 : CI précédentes réussies. Recette globale et réparation des exports P07–P08 à effectuer."
 }

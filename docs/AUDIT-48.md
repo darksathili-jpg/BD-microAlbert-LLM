@@ -55,12 +55,12 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 39 | Séquence complète, un token à la fois, et distribution au choix Python/Java. Point distinct du token de fin. |
 | 40 | Décodage du texte généré, arrêt explicite par token de fin. Les hypothèses P04 sont refermées. |
 | 41 | Distinguer modèle de base et adaptation supervisée. L’adaptation n’implique pas une consigne toujours suivie. |
-| 42 | Exemples de consignes/réponses et mise à jour de paramètres. Garder la même fiche d’un plan à l’autre pour lier la cause et l’effet. |
-| 43 | Les préférences fournissent un signal. Montrer que la plausibilité ou la préférence sur un exemple ne garantit pas la vérité. |
+| 42 | Consigne/réponse NSI, cibles décalées, masque de perte distinct du masque causal ; mini-calcul à deux candidats. |
+| 43 | Paire fictive A/B liée à NSI ; préférences, pas entraînement RLHF/DPO exécuté. |
 | 44 | Prévoir une distinction visuelle entre historique transmis par l’application, recherche outillée et paramètres du modèle. |
 | 45 | « Zorblang » et sa citation sont fictifs. Éviter toute imitation de marque institutionnelle et expliciter la mise en situation avant lecture isolée. |
-| 46 | Vérifier le site, l’auteur, la date et la source. L’enquête gagne à montrer la confrontation concrète de la citation fictive avec une source primaire. |
-| 47 | La boucle ajoute un token et réutilise le nouveau contexte. Les cartes compressent projection et softmax dans le passage blocs → probabilités. |
+| 46 | Référence ministérielle vérifiée ; lien canonique dans post_entrainement.source_verification. |
+| 47 | Scores puis softmax, sélection, boucle, condition d’arrêt et décodage. |
 | 48 | Revenir au lieu et aux personnages P01. Les trois acquis sont cohérents avec le voyage et ouvrent le tome suivant. |
 
 Contrôle exécuté depuis le dépôt avec `python 08_audit/test_contract.py`. Dix tests réussissent. Répéter ce contrôle après toute correction du référentiel et vérifier manuellement les données visibles dans les rendus.

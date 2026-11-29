@@ -55,14 +55,14 @@ Défi : exécuter `python science/generation_complete.py`. Observer la réponse 
 Correction : une stratégie de tirage pondéré peut sélectionner des tokens différents. Le jeu utilise cinq réponses fictives déjà écrites et leurs fréquences conditionnelles ; il ne constitue pas un Transformer.
 
 ## Chapitre 11 — Assistant
-Défi : Une conversation modifie-t-elle nécessairement les paramètres ?
+Défi : exécuter `python -m science.post_entrainement`. Distinguer instruction, réponse de référence et masque de perte. Pourquoi le masque de perte ne cache-t-il pas la consigne au modèle ? Une conversation modifie-t-elle nécessairement ses paramètres ?
 
-Correction : Non ; les messages peuvent être transmis comme contexte.
+Correction : la consigne reste dans le contexte ; sa contribution directe à la perte est ignorée dans cette variante. Une conversation peut changer le contexte sans modifier les paramètres. La paire de préférences A/B est fictive, pas une exécution RLHF ou DPO.
 
 ## Chapitre 12 — Esprit critique
 Défi : Une référence officielle plausible est-elle une preuve ?
 
-Correction : Non ; vérifier existence, origine, date et contenu auprès de la source.
+Correction : Non ; vérifier existence, origine, date et contenu auprès de la source. Pour la question NSI, consulter https://www.education.gouv.fr/reussir-au-lycee/la-specialite-numerique-et-sciences-informatiques-au-bac-325448.
 
 ## Évaluation de sortie (10 points)
 2 pts : distinguer entraînement et génération ; 2 pts : expliquer token et identifiant ; 2 pts : décrire attention causale et position ; 2 pts : expliquer répétition de la génération ; 2 pts : expliquer pourquoi vérifier une réponse. Attribuer 1 pt par élément correct pour chaque paire de notions ; ne pas exiger vocabulaire mathématique avancé.

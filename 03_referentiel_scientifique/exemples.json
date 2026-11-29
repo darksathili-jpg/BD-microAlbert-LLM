@@ -591,5 +591,17 @@
     "eta": 0.1,
     "iterations": 5,
     "cible_position": 2
+  },
+  "post_entrainement": {
+    "instruction": "En NSI, quel langage de programmation utilise-t-on principalement ?",
+    "reponse": "En NSI, on utilise principalement le langage Python.",
+    "alternative": "En NSI, on utilise exclusivement le langage Java.",
+    "source_verification": "https://www.education.gouv.fr/reussir-au-lycee/la-specialite-numerique-et-sciences-informatiques-au-bac-325448",
+    "format": "Segments pédagogiques encodés séparément : instruction, séparateur, réponse, fin.",
+    "separateur": "\nRéponse :\n",
+    "provenance": "Paire de préférence fictive, exemples écrits à la main. Aucun assistant réel évalué ou entraîné. Masquage de la perte sur les cibles de l’instruction et du séparateur, variante possible du SFT.",
+    "w_initial": -1,
+    "eta": 0.5,
+    "iterations": 3
   }
 }

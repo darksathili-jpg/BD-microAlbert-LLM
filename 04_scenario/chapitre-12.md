@@ -3,7 +3,7 @@
 ## Page 45 — Le faux certificat
 Objectif : Repérer une hallucination. Décor : Écran avec publication sociale fictive et capture du faux certificat.
 
-- **P45C1 — Max :** Le modèle affirme : « Le langage Zorblang est obligatoire en NSI ».
+- **P45C1 — Max :** Imagine une autre réponse : « Le langage Zorblang est obligatoire en NSI ». C’est notre exemple inventé.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Écran avec publication sociale fictive et capture du faux certificat. Max : présente la situation.
 
 - **P45C2 — Lina :** La capture circule sur un réseau social. Même si elle ressemble à un document officiel, je vérifie avant de la partager.
@@ -19,13 +19,14 @@ Objectif : Repérer une hallucination. Décor : Écran avec publication sociale 
 ## Page 46 — L'enquête
 Objectif : Contrôler une information. Décor : Bibliothèque officielle, loupe.
 
-- **P46C1 — Lina :** Je remonte à la page du ministère sur le Web et je vérifie l’auteur, la date et le contenu.
+- **P46C1 — Lina :** Je retrouve la présentation de la spécialité NSI sur le site du ministère.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Bibliothèque officielle, loupe. Lina : présente la situation.
+  - Calque : Afficher le domaine education.gouv.fr et le titre « La spécialité Numérique et sciences informatiques au bac ». Référence dans post_entrainement.source_verification ; ne pas reproduire le site.
 
-- **P46C2 — Max :** Je compare avec le programme et les ressources du professeur.
+- **P46C2 — Max :** Elle indique que Python est généralement utilisé. Notre faux certificat ne constitue pas une preuve.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Bibliothèque officielle, loupe. Max : réagit ou montre le mécanisme décrit.
 
-- **P46C3 — MicroAlbert :** Une référence donnée par un modèle doit être vérifiée indépendamment.
+- **P46C3 — MicroAlbert :** Il faut vérifier les références, pas seulement la confiance apparente du modèle.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Bibliothèque officielle, loupe. MicroAlbert : met en évidence le résultat décrit.
 
 - **P46C4 — Lina :** Et je ne lui envoie pas d'informations personnelles inutiles.
@@ -34,15 +35,15 @@ Objectif : Contrôler une information. Décor : Bibliothèque officielle, loupe.
 ## Page 47 — Le défi final
 Objectif : Restituer sans aide. Décor : Six cartes mélangées.
 
-- **P47C1 — MicroAlbert :** Remettez les cartes en ordre : texte, tokens/identifiants, vecteurs/positions, blocs, probabilités, sélection.
+- **P47C1 — MicroAlbert :** Remettez en ordre : contexte, tokens et identifiants, vecteurs et positions, blocs, scores et probabilités, sélection.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Six cartes mélangées. MicroAlbert : présente la situation.
 
-- **P47C2 — Max :** Puis on ajoute le token et on recommence !
+- **P47C2 — Max :** On ajoute le token au contexte et on recommence, jusqu’à une condition d’arrêt.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Six cartes mélangées. Max : réagit ou montre le mécanisme décrit.
 
-- **P47C3 — Lina :** L'entraînement est une autre phase : il ajuste les paramètres à partir des erreurs.
+- **P47C3 — Lina :** L’entraînement est une autre phase : il ajuste les paramètres à partir des pertes.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Six cartes mélangées. Lina : met en évidence le résultat décrit.
-  - Calque : Six cartes de restitution ; la flèche boucle après ajout du token.
+  - Calque : Six cartes, boucle de génération et branche entraînement distincte ; scores puis softmax. Montrer la condition d’arrêt et le décodage.
 
 - **P47C4 — MicroAlbert :** Vous avez distingué les deux mécanismes essentiels.
   - Plan moyen : conclusion et transition vers la suite. Six cartes mélangées. MicroAlbert : conclut ou amorce la scène suivante.

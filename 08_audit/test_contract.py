@@ -148,6 +148,35 @@ class Contract(unittest.TestCase):
   from donnees_album import lignes_calque
   for case in ("P29C3","P30C3","P33C3","P34C3","P35C3"):
    self.assertTrue(lignes_calque(case,d),case)
+ def test_instruction_data_and_preferences(self):
+  import sys
+  sys.path.insert(0,str(R))
+  import tiktoken
+  from science.post_entrainement import experience
+  d=load("03_referentiel_scientifique/exemples.json")
+  cfg=d["post_entrainement"]
+  t=experience(d)
+  enc=tiktoken.get_encoding("gpt2")
+  self.assertEqual(cfg["instruction"],d["question"])
+  self.assertEqual(cfg["reponse"],d["answer"])
+  self.assertEqual(enc.decode(t["answer_ids"]),d["answer"])
+  self.assertEqual(t["inputs"],t["ids"][:-1])
+  self.assertEqual(t["targets"],t["ids"][1:])
+  self.assertEqual(t["mask"],[0]*(len(t["prompt_ids"])-1)+[1]*(len(t["answer_ids"])+1))
+  self.assertEqual([v for v,m in zip(t["targets"],t["mask"]) if m],t["answer_ids"]+[enc.eot_token])
+  self.assertEqual(t["first_target_id"],t["answer_ids"][0])
+  self.assertEqual(t["first_target"],"En")
+  self.assertNotEqual(t["first_target_id"],t["alternative_id"])
+  for prev,cur in zip(t["states"],t["states"][1:]):
+   self.assertAlmostEqual(cur["w"],prev["w"]-cfg["eta"]*prev["gradient"])
+   self.assertLess(cur["loss"],prev["loss"])
+  self.assertEqual(t["preference"]["chosen"],d["answer"])
+  self.assertNotEqual(t["preference"]["chosen"],t["preference"]["rejected"])
+  self.assertIn("education.gouv.fr/",cfg["source_verification"])
+  sys.path.insert(0,str(R/"07_moteur_assemblage"))
+  from donnees_album import lignes_calque
+  for case in ("P41C4","P42C1","P42C3","P43C1","P43C3","P44C3","P46C1","P47C3"):
+   self.assertTrue(lignes_calque(case,d),case)
  def test_generation(self):
   import sys
   sys.path.insert(0,str(R))

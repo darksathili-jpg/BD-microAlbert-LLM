@@ -7,6 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from science.generation_complete import replay, FIN
 from science.attention_liee import trace as trace_attention
 from science.entrainement_lie import apprentissage
+from science.post_entrainement import experience as experience_sft
 
 PHOTO_FICTIVE = [
     [(180, 201, 218), (167, 195, 215), (149, 180, 207)],
@@ -156,6 +157,35 @@ def lignes_calque(case_id, exemples):
                 f"Token de fin GPT-2 : {steps[-1]['selected_id']}",
                 "Le token de fin n’est pas affiché dans la réponse."]
 
+    if case_id == "P41C4":
+        return ["Préentraînement : prédire les tokens suivants",
+                "SFT : exemples consigne-réponse",
+                "Génération : paramètres fixes"]
+
+    if case_id in {"P42C1", "P42C3", "P43C1", "P43C3", "P44C3", "P46C1"}:
+        cfg = exemples["post_entrainement"]
+        if case_id == "P42C1":
+            return ["Consigne : " + cfg["instruction"], "Réponse de référence : " + cfg["reponse"]]
+        if case_id == "P42C3":
+            t = experience_sft(exemples)
+            return ["Masque de perte : consigne 0 · réponse 1",
+                    "La consigne reste dans le contexte",
+                    f"Premier token cible : {t['first_target']} (ID {t['first_target_id']})",
+                    f"Mini-calcul à deux candidats : {nombre(round(100*t['states'][0]['p'],2))} → {nombre(round(100*t['states'][-1]['p'],2))} %",
+                    "Un seul score ajusté, pas un LLM entraîné"]
+        if case_id == "P43C1":
+            return ["A : " + cfg["reponse"], "B (exemple erroné) : " + cfg["alternative"]]
+        if case_id == "P43C3":
+            return ["Même question · deux réponses", "A préférée à B",
+                    "Signal d’apprentissage, pas garantie de vérité"]
+        if case_id == "P44C3":
+            return ["Historique + nouvelle question + outil éventuel",
+                    "→ contexte → modèle → réponse",
+                    "Les paramètres restent fixes pendant la génération"]
+        return ["Source : education.gouv.fr",
+                "La spécialité Numérique et sciences informatiques au bac",
+                "Python est généralement utilisé en NSI"]
+
     if case_id == "P45C3":
         return [
             "Publication fictive · certificat inventé",
@@ -166,8 +196,9 @@ def lignes_calque(case_id, exemples):
     if case_id == "P47C3":
         return [
             "Texte → tokens et identifiants → vecteurs et positions",
-            "Blocs → probabilités → sélection",
+            "Blocs → scores → softmax → sélection",
             "Ajouter le token choisi au contexte → recommencer",
+            "Condition d’arrêt → décodage du texte",
         ]
 
     return []

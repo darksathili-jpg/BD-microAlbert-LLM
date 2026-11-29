@@ -23,3 +23,5 @@ Le chapitre 10 doit désormais utiliser `science/generation_complete.py` : répo
 Pour P22–P27, les calques sont dérivés de `science/attention_liee.py`. Ne pas inventer de valeurs ni assimiler cette mini-chaîne non entraînée à GPT-2. Les données P38–P40 sont une autre simulation. Les deux doivent être clairement distinguées. La production demeure suspendue.
 
 P29–P36 : utiliser les calques de `science/entrainement_lie.py`, exécutables avec `python -m science.entrainement_lie`. Le poids initial alternatif n’est pas celui de la démonstration P27. Ne pas assimiler la descente de gradient du jouet à l’apprentissage de la simulation par fréquences P38. Aucun appel à ImageGen n’est autorisé pendant la suspension.
+
+P41–P48 : utiliser `science/post_entrainement.py` pour les exemples SFT et la paire de préférences ; distinguer masque de perte, masque causal, contexte et mise à jour des paramètres. Aucun entraînement de modèle propriétaire revendiqué. La source ministérielle vérifiée figure dans le JSON. La production reste suspendue jusqu'à accord explicite après recette globale.
