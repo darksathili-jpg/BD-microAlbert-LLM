@@ -25,9 +25,50 @@ class Contract(unittest.TestCase):
   self.assertEqual(len({x["id"] for x in tokens}),20)
   for x in tokens: self.assertEqual(bytes(x["octets"]).decode("utf-8"),x["texte"])
  def test_corpus(self):
-  d=load("03_referentiel_scientifique/exemples.json")["toy_corpus_continuations"]; self.assertEqual(d.count("dort")/len(d),.75)
+  d=load("03_referentiel_scientifique/exemples.json")
+  c=d["corpus_pedagogique"]; cards=d["toy_corpus_continuations"]
+  self.assertEqual(c["prefix"],d["generation_fixture"]["prefix"])
+  self.assertEqual((c["cible"],c["alternative"]),(" Python"," Java"))
+  self.assertEqual(cards,[c["cible"]]*3+[c["alternative"]])
+  self.assertEqual(cards.count(c["cible"])/len(cards),.75)
+  self.assertEqual(cards.count(c["alternative"])/len(cards),.25)
+ def test_narrative_and_chapter2_sources(self):
+  import re, sys
+  sys.path.insert(0,str(R/"07_moteur_assemblage"))
+  from donnees_album import lignes_calque
+  data=load("03_referentiel_scientifique/exemples.json")
+  pages=load("05_storyboard/planches.json")
+  forbidden=re.compile(r"\b(?:chien|dort|mange|lait|voiture)\b|\ble chat\b",re.I)
+  # P02 emploie « le chat » au sens d’interface.
+  for page in pages:
+   if page["page"]==2: continue
+   for panel in page["panels"]:
+    self.assertIsNone(forbidden.search(panel["text"]+" "+panel["overlay"]+" "+panel["action"]),panel["id"])
+  chapter=(R/"04_scenario/chapitre-02.md").read_text(encoding="utf-8")
+  for page in pages[6:8]:
+   brief=(R/f"06_prompts_imagegen/briefs/P{page['page']:02}.md").read_text(encoding="utf-8")
+   for panel in page["panels"]:
+    for field in ("text","action","overlay"):
+     value=panel[field]
+     if value:
+      self.assertIn(value,chapter,panel["id"])
+      self.assertIn(value,brief,panel["id"])
+   self.assertIsNone(forbidden.search(brief))
+  self.assertIsNone(forbidden.search(chapter))
+  for case in ("P07C1","P07C4","P08C3"):
+   rows=" ".join(lignes_calque(case,data))
+   self.assertIn(data["corpus_pedagogique"]["prefix"],rows)
+   self.assertIsNone(forbidden.search(rows))
+  rows=" ".join(lignes_calque("P08C3",data))
+  for expected in ("␠Python : 3/4 = 75 %","␠Java : 1/4 = 25 %"):
+   self.assertIn(expected,rows)
+  for n in (7,8):
+   for ext in ("svg","md"):
+    path=R/f"10_livraison/album/P{n:02}.{ext}"
+    if path.is_file():
+     self.assertIsNone(forbidden.search(path.read_text(encoding="utf-8")),str(path))
  def test_embeddings(self):
-  d=load("03_referentiel_scientifique/exemples.json")["embeddings_2d"]; self.assertEqual(abs(d["chat"][0]-d["chien"][0]),1); self.assertLess(math.dist(d["chat"],d["chien"]),math.dist(d["chat"],d["voiture"]))
+  d=load("03_referentiel_scientifique/exemples.json")["question_embeddings_2d"]; self.assertEqual(abs(d["En"][0]-d[" NS"][0]),1); self.assertLess(math.dist(d["En"],d[" NS"]),math.dist(d["En"],d[","]))
  def test_mask(self):
   d=load("03_referentiel_scientifique/exemples.json")["causal_mask"]; self.assertEqual(d,[[int(j<=i) for j in range(4)] for i in range(4)])
  def test_attention(self):

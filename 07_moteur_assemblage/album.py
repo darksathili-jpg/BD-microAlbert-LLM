@@ -161,6 +161,9 @@ def main():
     cli.add_argument("destination", type=Path)
     cli.add_argument("pages", type=int, nargs="+")
     args = cli.parse_args()
+    status = load("production/status.json")
+    if status.get("production_paused") and any(n not in (7, 8) for n in args.pages):
+        cli.error("Production suspendue par le propriétaire. Seules les réparations locales P07/P08 sans IA sont autorisées.")
     storyboard = load("05_storyboard/planches.json")
     examples = load("03_referentiel_scientifique/exemples.json")
     placements = args.destination / "placements.json"

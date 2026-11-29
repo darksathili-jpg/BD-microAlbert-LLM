@@ -7,7 +7,7 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 - Faire défiler une même question depuis le lycée jusqu’au retour de la réponse. La chaîne canonique commence en P01, sert d’exemple de tokenisation en P10, revient en P37 et reçoit sa réponse de démonstration en P40. P20 se déroule pendant l’exploration du mécanisme, après l’affichage initial P01 et avant la reconstitution P37.
 - Matérialiser la miniaturisation sur la P02 et le changement de temporalité P03. La visite P28 de l’atelier GRADIENT explique un ajustement passé et P36 fixe le retour à l’inférence. Assurer cette lecture avant la P37 par un repère graphique ou un court dialogue.
 - Relier au référentiel les données locales P07 (phrase et cible), P17–P19 (phrase et positions), P21 (séquence et exemples de liens), P31 (deux pertes illustratives), et P34 (valeurs dérivées). Le programme de vérification couvre actuellement les exemples centraux et la structure. La composition, les simulations et les corrigés doivent lire les valeurs communes ou leurs dérivations.
-- Les scènes P08, P29–P30 et P38–P39 montrent trois objets différents. P08 compte des exemples d’un corpus fictif. P29 montre une distribution fictive pour un exemple d’entraînement dont la cible est « dort ». En P30, comparer cette perte avec un scénario où la probabilité **de la cible** serait 0,75. P38 et P39 sont deux itérations fictives de génération à partir de préfixes distincts.
+- Les scènes P08, P29–P30 et P38–P39 montrent trois objets différents. P08 compte quatre continuations fictives du préfixe NSI : trois Python et une Java. P29 montre une distribution fictive pour un exemple d’entraînement dont la cible est « ␠Python ». En P30, comparer cette perte avec un scénario où la probabilité **de la cible** serait 0,75. P38 et P39 sont deux itérations fictives de génération à partir de préfixes distincts.
 - L’album présente des mécanismes de LLM comme enrichissement SNT. Le chapitre sur les tokens s’ancre dans les données structurées. La séquence P44–46 se prête au Web, à la recherche d’information et aux réseaux sociaux si l’on rend explicites ces situations. Cartographie, photographie numérique, informatique embarquée et contexte client-serveur demandent encore des situations ou activités explicites, à distinguer des métaphores de l’album. [Programme et ressources SNT](https://eduscol.education.gouv.fr/5841/programmes-et-ressources-en-sciences-numeriques-et-technologie-voie-gt)
 
 ## Vérification par page
@@ -20,16 +20,16 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 04 | Les deux hypothèses animent l’enquête. Rappeler ce qu’elles deviennent lors de la réponse P40. |
 | 05 | Corpus bien présenté comme ensemble de données sélectionnées. Les sources varient selon les modèles. |
 | 06 | Risques, droits et vie privée. L’adresse représentée doit être fictive et sans donnée personnelle lisible. |
-| 07 | La cible d’entraînement est le token suivant observé. Représenter le passage par une segmentation de démonstration et éviter d’identifier automatiquement « lait » à un token réel. |
+| 07 | La cible d’entraînement est le token suivant observé. Représenter le passage par une segmentation de démonstration et éviter d’identifier automatiquement « ␠Python » à un token réel. |
 | 08 | 3 occurrences sur 4 donnent 75 %. Calque dérivable du corpus canonique. Séparer cette fréquence des probabilités produites par le modèle. |
 | 09 | TOKEN personnifie le tokeniseur. Un token peut être un mot, un fragment, une ponctuation ou contenir de l’espace. |
 | 10 | Les 21 tokens GPT-2 mesurés reconstruisent exactement la chaîne. Le signe ␠ indique l’espace. Le corpus de P09 reste fictif. |
-| 11 | Les quatre identifiants fictifs sont uniques. Leur ordre numérique n’exprime pas le sens. |
-| 12 | L’encodeur et le décodeur du vocabulaire donnent exactement « le chat » et « le chien » pour les ID affichés. |
+| 11 | Les identifiants GPT-2 mesurés sont stables ; le tiret apparaît deux fois. Leur ordre numérique n’exprime pas le sens. |
+| 12 | Les 21 identifiants GPT-2 décodent la question initiale à l’identique. |
 | 13 | Expliquer le passage de l’identifiant au vecteur initial. Le mot « embedding » peut être introduit ici avec une définition brève pour préparer P15. |
 | 14 | Points conformes au JSON. Axes à échelle commune, espace de représentation fictif. Le parallèle avec une carte géographique requiert une activité explicite pour valoir ancrage SNT. |
 | 15 | Même identifiant dans l’exemple, même embedding lexical initial. Les représentations contextualisées changent. Préciser que le « contexte disponible » en causal s’arrête à la position courante. Les deux fragments commençant par « banque » ne diffèrent à cette position que si leur contexte antérieur diffère. Donner des préfixes distincts, par exemple « Dans la banque de données » et « Près de la banque qui prête ». |
-| 16 | Écart horizontal chat/chien égal à 1. L’écart euclidien chat/voiture est supérieur à 1. Conserver une échelle commune sur la grille. |
+| 16 | Écart horizontal En / ␠NS égal à 1 ; la virgule est plus éloignée sur la grille fictive. Conserver une échelle commune sur la grille. |
 | 17 | Les phrases permutent deux mots. Le train représente un découpage pédagogique, déjà distingué de tout tokeniseur précis. |
 | 18 | Les places du train sont numérotées de 0 à 4, distinctement des identifiants. Garder les cinq places et le même référentiel visuel jusqu’à P19. |
 | 19 | Dans le train, seules les places changent. Limiter la stabilité des identifiants au jeu et tenir compte des espaces liés aux tokens si le calque affiche le texte. |
@@ -42,7 +42,7 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 26 | Blocs successifs, normalisation et connexions résiduelles. La séparation des paramètres décrit cette architecture usuelle, avec possibilité de partage dans d’autres architectures. |
 | 27 | Scores négatifs possibles. La softmax appliquée à des scores finis donne des probabilités strictement positives en arithmétique exacte. Un zéro peut venir du masque ou des limites numériques. |
 | 28 | Transition vers l’atelier d’entraînement. Ancrer le changement de temporalité et distinguer ses portes de celles du décodeur. |
-| 29 | La cible « dort » provient du corpus. Le modèle fictif lui attribue une probabilité 0,25. La probabilité 0,75 se rapporte à « mange » dans cette expérience. |
+| 29 | La cible « ␠Python » provient du corpus. Le modèle fictif lui attribue une probabilité 0,25. La probabilité 0,75 se rapporte à « ␠Java » dans cette expérience. |
 | 30 | −ln(0,25) ≈ 1,39 et −ln(0,75) ≈ 0,29. Le second nombre suppose un autre scénario où la cible reçoit 0,75. Le calcul logarithmique reste facultatif en SNT. |
 | 31 | (1 + 3) / 2 = 2. Ces valeurs sont un exemple indépendant et demandent une entrée canonique ou une dérivation documentée. |
 | 32 | Évaluation indépendante des mises à jour. Rendre explicite que l’évaluation séparée mesure la généralisation, tandis qu’une mesure d’entraînement renseigne sur l’ajustement. |

@@ -1,27 +1,27 @@
 {
   "question": "En NSI, quel langage de programmation utilise-t-on principalement ?",
   "toy_vocab": {
-    "le": 1,
-    " ": 2,
-    "chat": 3,
-    "chien": 4
+    "En": 1,
+    " NSI": 2,
+    " Python": 3,
+    " Java": 4
   },
   "toy_corpus_continuations": [
-    "dort",
-    "dort",
-    "dort",
-    "mange"
+    " Python",
+    " Python",
+    " Python",
+    " Java"
   ],
   "embeddings_2d": {
-    "chat": [
+    "En": [
       1,
       2
     ],
-    "chien": [
+    " NS": [
       2,
       2
     ],
-    "voiture": [
+    ",": [
       8,
       1
     ]
@@ -64,8 +64,8 @@
     "result": 5
   },
   "training_distribution": {
-    "dort": 0.25,
-    "mange": 0.75
+    " Python": 0.25,
+    " Java": 0.75
   },
   "loss_values": [
     {
@@ -547,5 +547,11 @@
     "requete": 6,
     "cle_precedente": 1,
     "requete_inverse_masquee": true
+  },
+  "corpus_pedagogique": {
+    "prefix": "En NSI, on utilise principalement le langage",
+    "cible": " Python",
+    "alternative": " Java",
+    "provenance": "Quatre extraits fictifs ; ni corpus GPT-2 réel, ni probabilités de sortie d’un LLM."
   }
 }

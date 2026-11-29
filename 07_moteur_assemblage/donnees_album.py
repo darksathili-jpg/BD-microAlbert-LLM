@@ -44,14 +44,25 @@ def lignes_calque(case_id, exemples):
             "Une photo est une grille de pixels.",
         ]
 
-    if case_id == "P08C3":
+    if case_id in {"P07C1", "P07C4", "P08C3"}:
+        corpus = exemples["corpus_pedagogique"]
+        prefix = corpus["prefix"]
+        cible = corpus["cible"]
+        if case_id == "P07C1":
+            return ["Extrait fictif du corpus", prefix + " [ ? ]"]
+        if case_id == "P07C4":
+            return ["Cible observée dans cet extrait fictif",
+                    prefix + " → " + symbole(cible), "␠ représente un espace."]
         cartes = exemples["toy_corpus_continuations"]
-        effectif = cartes.count("dort")
         total = len(cartes)
         return [
             "Petit corpus fictif",
-            "  |  ".join(cartes),
-            f"Fréquence de « dort » : {effectif}/{total} = {nombre(100 * effectif / total)} %",
+            prefix + " …",
+            "  |  ".join(symbole(carte) for carte in cartes),
+            "  |  ".join(
+                f"{symbole(token)} : {cartes.count(token)}/{total} = {nombre(100 * cartes.count(token) / total)} %"
+                for token in (cible, corpus["alternative"])
+            ),
         ]
 
     if case_id in {"P13C3", "P14C3", "P15C3", "P16C3", "P17C2", "P18C3", "P19C2", "P21C3", "P24C3"}:

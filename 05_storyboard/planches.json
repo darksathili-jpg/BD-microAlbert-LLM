@@ -286,37 +286,37 @@
       {
         "id": "P07C1",
         "speaker": "MicroAlbert",
-        "text": "Cachez la fin de « Le chat boit du lait ».",
+        "text": "Voici un extrait de notre corpus fictif. Cachons sa dernière unité.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Cartes papier dans une bibliothèque. MicroAlbert : présente la situation.",
-        "overlay": "",
+        "overlay": "Afficher le préfixe de corpus_pedagogique suivi d’une carte masquée.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P07C2",
         "speaker": "Max",
-        "text": "Avec « Le chat boit du », je propose « lait ».",
+        "text": "Je propose « Python » !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Cartes papier dans une bibliothèque. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Cartes papier dans une bibliothèque. Max montre une carte Python, en laissant la cible cachée.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P07C3",
         "speaker": "Lina",
-        "text": "Mais « jus » serait aussi possible.",
+        "text": "Et pourquoi pas « Java » ?",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Cartes papier dans une bibliothèque. Lina : met en évidence le résultat décrit.",
+        "action": "Cartes papier dans une bibliothèque. Lina propose une carte alternative Java.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P07C4",
         "speaker": "MicroAlbert",
-        "text": "Ici, « lait » est le morceau attendu. Pour un modèle causal, la cible est le token suivant réellement observé.",
+        "text": "Le texte observé finit ici par « Python ». La cible est le prochain token réellement présent.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Cartes papier dans une bibliothèque. MicroAlbert : conclut ou amorce la scène suivante.",
-        "overlay": "",
+        "overlay": "Afficher le préfixe de corpus_pedagogique puis sa cible ␠Python ; préciser que ␠ représente l’espace.",
         "art_status": "A_GENERER"
       }
     ]
@@ -332,16 +332,16 @@
       {
         "id": "P08C1",
         "speaker": "Max",
-        "text": "Après « le chat », trois cartes disent « dort », une dit « mange ».",
+        "text": "Après le même début, trois extraits donnent « Python », un donne « Java ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Deux piles de cartes, défi. Max : présente la situation.",
+        "action": "Deux piles de cartes, défi. Max montre trois cartes Python et une carte Java, avec lettrage éditable.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P08C2",
         "speaker": "Lina",
-        "text": "Dans notre petit corpus, 3 sur 4 donnent « dort ».",
+        "text": "Python apparaît trois fois sur quatre !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux piles de cartes, défi. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -350,16 +350,16 @@
       {
         "id": "P08C3",
         "speaker": "MicroAlbert",
-        "text": "C'est une fréquence observée, pas la probabilité d'un vrai LLM.",
+        "text": "C’est une fréquence observée, pas une probabilité mesurée sur un vrai LLM.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux piles de cartes, défi. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Quatre cartes : dort, dort, dort, mange. Fréquence 3/4 = 75 %.",
+        "overlay": "Corpus fictif : préfixe commun ; trois continuations ␠Python et une ␠Java. Fréquences 75 % et 25 %.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P08C4",
         "speaker": "Max",
-        "text": "Avec un autre corpus, les habitudes pourraient changer !",
+        "text": "Avec un autre corpus, les fréquences pourraient changer !",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Deux piles de cartes, défi. Max : conclut ou amorce la scène suivante.",
         "overlay": "",

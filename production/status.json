@@ -1,5 +1,5 @@
 {
-  "phase": "snt_album_production",
+  "phase": "paused_editorial_correction_no_image_generation",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -20,5 +20,11 @@
   "chapters_verified": [
     1,
     3
+  ],
+  "production_paused": true,
+  "pause_reason": "Arrêt demandé par le propriétaire après répétition d’exemples hors sujet P07–P08. Reprise des générations uniquement sur accord explicite du propriétaire.",
+  "invalidated_pages": [
+    7,
+    8
   ]
 }

@@ -44,6 +44,16 @@ class GPT2Tokenisation(unittest.TestCase):
         self.assertEqual(self.fixture["texte_decode"], QUESTION)
 
 
+    def test_corpus_continuations_are_single_gpt2_tokens(self):
+        examples = json.loads(EXAMPLES.read_text(encoding="utf-8"))
+        prefix = examples["corpus_pedagogique"]["prefix"]
+        for token in set(examples["toy_corpus_continuations"]):
+            ids = self.encoding.encode_ordinary(token)
+            self.assertEqual(len(ids), 1, token)
+            self.assertEqual(self.encoding.encode_ordinary(prefix + token),
+                             self.encoding.encode_ordinary(prefix) + ids)
+            self.assertEqual(self.encoding.decode(ids), token)
+
     def test_gpt2_merge_trace(self):
         trace = self.fixture["trace_fusions"]
         self.assertEqual(trace["fragment"], " utilise")

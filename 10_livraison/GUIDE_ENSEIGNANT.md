@@ -7,9 +7,9 @@ Défi : Expliquer la différence entre interface et modèle.
 Correction : L’interface recueille et affiche ; le modèle calcule des prédictions.
 
 ## Chapitre 2 — Corpus
-Défi : 4 cartes : dort, dort, dort, mange. Donner la fréquence de dort.
+Défi : après « En NSI, on utilise principalement le langage », quatre extraits fictifs continuent par Python, Python, Python et Java. Donner les fréquences des deux continuations.
 
-Correction : 3/4 = 75 %, fréquence observée et non probabilité universelle.
+Correction : Python : 3/4 = 75 % ; Java : 1/4 = 25 %. Fréquences observées dans un corpus fictif, pas probabilités mesurées sur un LLM.
 
 ## Chapitre 3 — Tokens et fusions BPE
 
