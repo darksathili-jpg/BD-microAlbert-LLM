@@ -66,3 +66,7 @@ Correction : Non ; vérifier existence, origine, date et contenu auprès de la s
 
 ## Évaluation de sortie (10 points)
 2 pts : distinguer entraînement et génération ; 2 pts : expliquer token et identifiant ; 2 pts : décrire attention causale et position ; 2 pts : expliquer répétition de la génération ; 2 pts : expliquer pourquoi vérifier une réponse. Attribuer 1 pt par élément correct pour chaque paire de notions ; ne pas exiger vocabulaire mathématique avancé.
+
+## Niveau SNT et ancrage dans les thèmes
+
+Référentiel officiel : https://sti.eduscol.education.fr/textes/programme-denseignement-en-snt . Liens dans la BD : Internet (P02, client/serveur), Web (P44/P46, recherche et vérification), réseaux sociaux (P45), données structurées (P11, table de correspondance), localisation et cartographie (P14/P16, analogie de coordonnées, sans prétendre traiter de géolocalisation), informatique embarquée et objets connectés (P23, analogie de lissage des mesures), photographie numérique (P06, pixels et données personnelles). L’album est un enrichissement transversal, pas un cours exhaustif des sept thèmes. Les matrices, logarithmes, softmax et dérivées sont facultatifs en seconde : l’élève doit savoir lire les résultats et expliquer le mécanisme, pas démontrer les formules. Prolongements de programmation et de calcul pour la NSI à construire séparément.

@@ -177,6 +177,14 @@ class Contract(unittest.TestCase):
   from donnees_album import lignes_calque
   for case in ("P41C4","P42C1","P42C3","P43C1","P43C3","P44C3","P46C1","P47C3"):
    self.assertTrue(lignes_calque(case,d),case)
+ def test_production_preflight(self):
+  import sys
+  sys.path.insert(0,str(R/"08_audit"))
+  from recette_globale import inspect
+  report=inspect(R)
+  self.assertEqual(report["pages"],48)
+  self.assertEqual(report["cases"],192)
+  self.assertEqual(report["errors"],[])
  def test_generation(self):
   import sys
   sys.path.insert(0,str(R))

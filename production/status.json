@@ -1,5 +1,5 @@
 {
-  "phase": "paused_global_review",
+  "phase": "paused_preflight_global",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -27,5 +27,7 @@
     7,
     8
   ],
-  "scientific_review": "P41–P48 : exemples SFT, préférences et vérification NSI intégrés ; CI à contrôler. P22–P40 : CI précédentes réussies. Recette globale et réparation des exports P07–P08 à effectuer."
+  "scientific_review": "CI 49d6c07 réussie. Recette globale des sources et correction du graphique P35 en attente de CI. Huit pages présentes ; quarante pages non livrées dans le dépôt officiel. Inspection graphique et reprise conditionnelle restent nécessaires.",
+  "pages_exported": 8,
+  "pages_missing_from_repo": 40
 }

@@ -25,3 +25,5 @@ Pour P22–P27, les calques sont dérivés de `science/attention_liee.py`. Ne pa
 P29–P36 : utiliser les calques de `science/entrainement_lie.py`, exécutables avec `python -m science.entrainement_lie`. Le poids initial alternatif n’est pas celui de la démonstration P27. Ne pas assimiler la descente de gradient du jouet à l’apprentissage de la simulation par fréquences P38. Aucun appel à ImageGen n’est autorisé pendant la suspension.
 
 P41–P48 : utiliser `science/post_entrainement.py` pour les exemples SFT et la paire de préférences ; distinguer masque de perte, masque causal, contexte et mise à jour des paramètres. Aucun entraînement de modèle propriétaire revendiqué. La source ministérielle vérifiée figure dans le JSON. La production reste suspendue jusqu'à accord explicite après recette globale.
+
+Recette globale : `python 08_audit/recette_globale.py` vérifie la cohérence des sources et inventorie les exports ; `production/REPRISE.md` définit les conditions de reprise sobre. Aucun passage de la CI ne lève automatiquement `production_paused`.

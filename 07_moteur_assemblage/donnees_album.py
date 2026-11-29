@@ -305,12 +305,11 @@ def geometrie_calque(case_id, exemples):
             ],
         }
 
-    if case_id == "P33C3":
-        cible = exemples["gradient"]["target"]
+    if case_id == "P35C3":
+        states = apprentissage(exemples)["states"]
         return {
-            "type": "parabole",
-            "points": [(cible + i / 4, (i / 4)**2) for i in range(-12, 13)],
-            "minimum": (cible, 0),
+            "type": "loss_iterations",
+            "points": [(state["iteration"], state["loss"]) for state in states],
         }
 
     return None

@@ -83,16 +83,25 @@ def plot(data, x, y, w, h):
             pieces.append(f'<circle cx="{left+px*scale}" cy="{bottom-py*scale}" r="6" fill="{color}"/>')
         return pieces
 
-    minimum, _ = data["minimum"]
-    def point(px, py):
-        return (left + (px-minimum+3)*(w-30)/6, bottom-py*(h-26)/9)
-    points = " ".join(f"{a:.1f},{b:.1f}" for a,b in (point(px,py) for px,py in data["points"]))
-    center_x, center_y = point(minimum, 0)
-    return [
-        f'<path d="M {left} {y+10} V {bottom} H {x+w-3}" fill="none" stroke="#8fbdde" stroke-width="2"/>',
-        f'<polyline points="{points}" fill="none" stroke="#83e8fa" stroke-width="4"/>',
-        f'<circle cx="{center_x}" cy="{center_y}" r="5" fill="#ffdf7c"/>',
-    ]
+    if data["type"] == "loss_iterations":
+        values = data["points"]
+        last = max(i for i, _ in values)
+        maximum = max(loss for _, loss in values)
+        top = y + 35
+        right = x + w - 5
+        baseline = bottom - 23
+        def point(i, loss):
+            return left + i / max(last, 1) * (right-left), baseline-loss/max(maximum, 1e-12)*(baseline-top)
+        points = [point(i, loss) for i, loss in values]
+        return [
+            label(left, y+23, "Perte", 24, color="#e8f9ff"),
+            f'<path d="M {left} {top} V {baseline} H {right}" fill="none" stroke="#8fbdde" stroke-width="2"/>',
+            '<polyline points="' + " ".join(f"{px:.1f},{py:.1f}" for px,py in points) + '" fill="none" stroke="#83e8fa" stroke-width="4"/>',
+            *[f'<circle cx="{px}" cy="{py}" r="4" fill="#ffdf7c"/>' for px,py in points],
+            label(left, bottom+2, "0", 21, color="#e8f9ff"),
+            label(right, bottom+2, str(last), 21, color="#e8f9ff", anchor="end"),
+        ]
+    raise ValueError(f"Type de graphique inconnu : {data['type']}")
 
 
 def science_layer(case, items, position, geometry):
