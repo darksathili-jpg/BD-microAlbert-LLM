@@ -19,31 +19,32 @@ Objectif : Comprendre la limite causale. Décor : Ponts lumineux entre cartes.
 ## Page 22 — Q, K et V
 Objectif : Comprendre intuitivement trois transformations. Décor : Trois pupitres Q K V.
 
-- **P22C1 — ATTENTION :** Q est une requête numérique, K une clé numérique, V une valeur numérique.
+- **P22C1 — ATTENTION :** Reprenons les cartes « En » et « ␠NS ». On ajoute les vecteurs de position à leurs embeddings.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Trois pupitres Q K V. ATTENTION : présente la situation.
+  - Calque : Mini-chaîne fictive : afficher embeddings, positions et sommes x calculés par attention_liee.trace.
 
-- **P22C2 — Max :** Q et K servent à calculer des scores de compatibilité ?
+- **P22C2 — Max :** Les mêmes vecteurs entrent dans trois transformations : Q, K et V ?
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Trois pupitres Q K V. Max : réagit ou montre le mécanisme décrit.
 
-- **P22C3 — ATTENTION :** Oui. Les poids issus de ces scores servent à combiner les valeurs V autorisées.
+- **P22C3 — ATTENTION :** Oui ! Q et K donnent les scores ; V apporte les valeurs à combiner.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Trois pupitres Q K V. ATTENTION : met en évidence le résultat décrit.
-  - Calque : Vecteurs Q et K → scores → masque causal → softmax → poids. Combiner les valeurs V autorisées avec ces poids.
+  - Calque : Mini-chaîne fictive : afficher Q, K et V calculés par attention_liee.trace ; scores masqués pour la position 1.
 
-- **P22C4 — Lina :** Ces nombres viennent de transformations apprises, pas de questions formulées en français.
+- **P22C4 — Lina :** Nos paramètres sont inventés pour le calcul. Dans un vrai modèle, ils sont appris.
   - Plan moyen : conclusion et transition vers la suite. Trois pupitres Q K V. Lina : conclut ou amorce la scène suivante.
 
 ## Page 23 — Le mélange des valeurs
 Objectif : Calculer une somme pondérée. Décor : Balance numérique.
 
-- **P23C1 — ATTENTION :** Deux valeurs simplifiées : 2 et 6. Leurs poids sont 0,25 et 0,75.
+- **P23C1 — ATTENTION :** Pour « ␠NS », la softmax des deux scores donne les poids d’attention.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Balance numérique. ATTENTION : présente la situation.
 
-- **P23C2 — Lina :** 0,25 × 2 + 0,75 × 6 = 5.
+- **P23C2 — Lina :** Je multiplie chaque vecteur V par son poids, puis j’additionne les résultats.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Balance numérique. Lina : réagit ou montre le mécanisme décrit.
 
-- **P23C3 — Max :** La valeur de poids 0,75 contribue davantage.
+- **P23C3 — Max :** Voilà un nouveau vecteur, calculé à partir des deux cartes !
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Balance numérique. Max : met en évidence le résultat décrit.
-  - Calque : 0,25 × 2 + 0,75 × 6 = 5.
+  - Calque : Afficher les deux poids et la somme pondérée des deux valeurs de attention_liee.trace, arrondis pour lecture ; le calcul conserve sa précision.
 
 - **P23C4 — MicroAlbert :** On retrouve des moyennes pondérées en informatique embarquée, par exemple pour lisser des mesures de capteur. Ici, le modèle combine des vecteurs.
   - Plan moyen : conclusion et transition vers la suite. Balance numérique. MicroAlbert : conclut ou amorce la scène suivante.

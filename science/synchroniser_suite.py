@@ -117,7 +117,7 @@ def derive(examples, pages):
 
 
 def views(pages):
-    for chapter in (4, 5, 6):
+    for chapter in (4, 5, 6, 7):
         subset = [page for page in pages if page["chapter"] == chapter]
         lines = [f"# Chapitre {chapter:02d} — {subset[0]['chapter_title']}", ""]
         for page in subset:

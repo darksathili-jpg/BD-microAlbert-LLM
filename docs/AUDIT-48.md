@@ -35,12 +35,12 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 19 | Dans le train, seules les places changent. Limiter la stabilité des identifiants au jeu et tenir compte des espaces liés aux tokens si le calque affiche le texte. |
 | 20 | Le récapitulatif s’arrête à la préparation des représentations et prépare l’arrivée d’ATTENTION. La phrase « jus­que-là » doit désigner le parcours à l’intérieur du modèle. |
 | 21 | Causalité correcte dans le dialogue. Montrer les flèches comme exemples, et les orienter en requête → source consultée. Une position peut aussi se consulter. L’exemple de liens provient des 21 positions ; P24 est un extrait de quatre positions. |
-| 22 | Q/K calculent des scores, V fournit les valeurs combinées. Si le schéma détaille la transformation, placer le masque avant la normalisation. |
-| 23 | 0,25 + 0,75 = 1. La somme 0,25 × 2 + 0,75 × 6 donne 5. Calque et corrigé dérivables des mêmes données. |
+| 22 | Deux tokens GPT-2, embeddings fictifs, positions, Q/K/V et scores calculés par attention_liee.py. |
+| 23 | Poids calculés par softmax, combinaison vectorielle des V du même exemple. |
 | 24 | Masque inférieur triangulaire 4×4, inclusion de la diagonale. Lignes requêtes et colonnes clés. Distinguer 1 autorisé et 0 masqué de poids d’attention effectifs. |
 | 25 | Le décodeur causal étudié comprend attention et réseau de neurones par position. Le cadrage doit conserver les étapes et leurs sens. |
-| 26 | Blocs successifs, normalisation et connexions résiduelles. La séparation des paramètres décrit cette architecture usuelle, avec possibilité de partage dans d’autres architectures. |
-| 27 | Scores négatifs possibles. La softmax appliquée à des scores finis donne des probabilités strictement positives en arithmétique exacte. Un zéro peut venir du masque ou des limites numériques. |
+| 26 | Bloc réel expliqué ; la mini-chaîne illustre uniquement attention et résidu. |
+| 27 | Projection du même résidu sur deux candidats et softmax ; sortie jouet pour En NS, pas une réponse GPT-2. |
 | 28 | Transition vers l’atelier d’entraînement. Ancrer le changement de temporalité et distinguer ses portes de celles du décodeur. |
 | 29 | La cible « ␠Python » provient du corpus. Le modèle fictif lui attribue une probabilité 0,25. La probabilité 0,75 se rapporte à « ␠Java » dans cette expérience. |
 | 30 | −ln(0,25) ≈ 1,39 et −ln(0,75) ≈ 0,29. Le second nombre suppose un autre scénario où la cible reçoit 0,75. Le calcul logarithmique reste facultatif en SNT. |

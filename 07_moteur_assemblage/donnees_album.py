@@ -5,6 +5,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from science.generation_complete import replay, FIN
+from science.attention_liee import trace as trace_attention
 
 PHOTO_FICTIVE = [
     [(180, 201, 218), (167, 195, 215), (149, 180, 207)],
@@ -74,26 +75,32 @@ def lignes_calque(case_id, exemples):
     if case_id in {"P13C3", "P14C3", "P15C3", "P16C3", "P17C2", "P18C3", "P19C2", "P21C3", "P24C3"}:
         return _cartes_gpt2(case_id, exemples)
 
-    if case_id == "P22C3":
-        return [
-            "Requête Q + clés K → scores de compatibilité",
-            "Masque causal des scores → softmax → poids",
-            "Poids × valeurs V → somme des valeurs pondérées",
-        ]
-
-    if case_id == "P23C3":
-        attention = exemples["attention"]
-        termes = " + ".join(
-            f"{nombre(poids)} × {nombre(valeur)}"
-            for poids, valeur in zip(attention["weights"], attention["values"], strict=True)
-        )
-        return ["Exemple fictif", f"{termes} = {nombre(attention['result'])}"]
-
-    if case_id == "P27C3":
-        return [
-            "Scores de sortie (logits) → softmax",
-            "Distribution de probabilités du prochain token",
-        ]
+    if case_id in {"P22C1", "P22C3", "P23C3", "P26C4", "P27C3"}:
+        t = trace_attention(exemples)
+        def vect(row):
+            return "(" + " ; ".join(nombre(round(value, 4)) for value in row) + ")"
+        if case_id == "P22C1":
+            return ["Mini-chaîne fictive · positions 0 et 1",
+                    *[f"{symbole(token['texte'])} : {vect(t['embeddings'][i])} + {vect(t['positions'][i])} = {vect(t['x'][i])}"
+                      for i, token in enumerate(t["tokens"])]]
+        if case_id == "P22C3":
+            return ["Paramètres fictifs · Q, K, V",
+                    *[f"{symbole(token['texte'])} : Q {vect(t['q'][i])} K {vect(t['k'][i])} V {vect(t['v'][i])}"
+                      for i, token in enumerate(t["tokens"])],
+                    "Scores de ␠NS : " + vect(t["scores"][1])]
+        if case_id == "P23C3":
+            return ["Poids de ␠NS (arrondis) : " + vect(t["poids"][1]),
+                    "Somme des V pondérés",
+                    " + ".join(f"{nombre(round(w,4))} × {vect(v)}" for w,v in zip(t["poids"][1],t["v"])),
+                    "≈ " + vect(t["contexte"][1])]
+        if case_id == "P26C4":
+            return ["Mini-chaîne : ajout résiduel",
+                    vect(t["x"][1]) + " + " + vect(t["contexte"][1]) + " ≈ " + vect(t["residu"][1]),
+                    "Norm. et réseau de neurones non simulés"]
+        return ["Suite de « En␠NS » · vocabulaire jouet",
+                *[f"{symbole(c['texte'])} : score {nombre(round(l,4))} ; {nombre(round(100*pr,2))} %"
+                  for c,l,pr in zip(t["candidats"],t["logits"],t["probabilites"])],
+                "Pas une prédiction de GPT-2"]
 
     if case_id == "P29C3":
         formation = exemples["training_question_example"]

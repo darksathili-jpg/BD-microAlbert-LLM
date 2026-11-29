@@ -73,6 +73,42 @@ class Contract(unittest.TestCase):
   d=load("03_referentiel_scientifique/exemples.json")["causal_mask"]; self.assertEqual(d,[[int(j<=i) for j in range(4)] for i in range(4)])
  def test_attention(self):
   d=load("03_referentiel_scientifique/exemples.json")["attention"]; self.assertAlmostEqual(sum(d["weights"]),1); self.assertAlmostEqual(sum(a*b for a,b in zip(d["weights"],d["values"])),d["result"])
+ def test_linked_attention(self):
+  import sys, copy
+  sys.path.insert(0,str(R))
+  from science.attention_liee import trace
+  data=load("03_referentiel_scientifique/exemples.json")
+  t=trace(data)
+  self.assertEqual([x["id"] for x in t["tokens"]],[4834,10896])
+  self.assertEqual(t["embeddings"],[[1,2],[2,2]])
+  self.assertEqual(t["x"],[[1,2],[2,3]])
+  self.assertEqual(t["q"],[[1],[2]])
+  self.assertEqual(t["k"],[[.5],[1]])
+  self.assertEqual(t["v"],t["x"])
+  self.assertEqual(t["scores"],[[.5,None],[1,2]])
+  self.assertEqual(t["poids"][0],[1,0])
+  w=1/(1+math.exp(1))
+  self.assertAlmostEqual(t["poids"][1][0],w)
+  self.assertAlmostEqual(t["poids"][1][1],1-w)
+  self.assertAlmostEqual(t["contexte"][1][0],2-w)
+  self.assertAlmostEqual(t["contexte"][1][1],3-w)
+  self.assertAlmostEqual(t["residu"][1][0],4-w)
+  self.assertAlmostEqual(t["residu"][1][1],6-w)
+  self.assertEqual([c["texte"] for c in t["candidats"]],["I",","])
+  self.assertAlmostEqual(t["logits"][0],(4-w)/4)
+  self.assertAlmostEqual(t["logits"][1],-(6-w)/4)
+  self.assertAlmostEqual(sum(t["probabilites"]),1)
+  self.assertAlmostEqual(t["probabilites"][0],1/(1+math.exp(t["logits"][1]-t["logits"][0])))
+  changed=copy.deepcopy(data)
+  changed["question_embeddings_2d"][" NS"]=[99,88]
+  altered=trace(changed)
+  self.assertEqual(altered["contexte"][0],t["contexte"][0])
+  self.assertEqual(altered["residu"][0],t["residu"][0])
+  self.assertNotEqual(altered["contexte"][1],t["contexte"][1])
+  sys.path.insert(0,str(R/"07_moteur_assemblage"))
+  from donnees_album import lignes_calque
+  for case in ("P22C1","P22C3","P23C3","P26C4","P27C3"):
+   self.assertTrue(lignes_calque(case,data),case)
  def test_loss(self):
   d=load("03_referentiel_scientifique/exemples.json"); self.assertAlmostEqual(sum(d["training_distribution"].values()),1)
   for x in d["loss_values"]: self.assertAlmostEqual(x["loss"],-math.log(x["p"]))

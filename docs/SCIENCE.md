@@ -21,3 +21,7 @@ python 08_audit/test_mutations.py
 ```
 
 Vérifications privées dans l’édition Manning 2025, ch. 2 §2.2–2.5 pour le découpage et l’aller-retour token/ID et ch. 3 pour le masque causal. Aucun texte ni fichier du livre ne figure dans la trace.
+
+## Mini-chaîne numérique P22–P27
+
+`science/attention_liee.py` reprend les deux premiers tokens mesurés de la question et la table d’embeddings fictifs de P13–P16. Elle ajoute deux vecteurs de position, calcule Q/K/V par projections linéaires, masque le futur, applique la softmax et combine les valeurs. Elle ajoute ensuite une connexion résiduelle et projette sur un vocabulaire de sortie jouet de deux tokens (`I`, `,`). Les paramètres sont inventés, non entraînés ; la normalisation, le réseau de neurones et les autres blocs ne sont pas simulés. La sortie concerne seulement le préfixe `En NS`, pas la question complète. Le calcul de P38–P40 est un autre modèle pédagogique, par fréquences, et ne réutilise pas ces logits. Le code et les tests dérivent les calques ; les nombres affichés sont arrondis pour la lecture.

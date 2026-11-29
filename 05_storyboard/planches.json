@@ -976,16 +976,16 @@
       {
         "id": "P22C1",
         "speaker": "ATTENTION",
-        "text": "Q est une requête numérique, K une clé numérique, V une valeur numérique.",
+        "text": "Reprenons les cartes « En » et « ␠NS ». On ajoute les vecteurs de position à leurs embeddings.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Trois pupitres Q K V. ATTENTION : présente la situation.",
-        "overlay": "",
+        "overlay": "Mini-chaîne fictive : afficher embeddings, positions et sommes x calculés par attention_liee.trace.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P22C2",
         "speaker": "Max",
-        "text": "Q et K servent à calculer des scores de compatibilité ?",
+        "text": "Les mêmes vecteurs entrent dans trois transformations : Q, K et V ?",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Trois pupitres Q K V. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -994,16 +994,16 @@
       {
         "id": "P22C3",
         "speaker": "ATTENTION",
-        "text": "Oui. Les poids issus de ces scores servent à combiner les valeurs V autorisées.",
+        "text": "Oui ! Q et K donnent les scores ; V apporte les valeurs à combiner.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Trois pupitres Q K V. ATTENTION : met en évidence le résultat décrit.",
-        "overlay": "Vecteurs Q et K → scores → masque causal → softmax → poids. Combiner les valeurs V autorisées avec ces poids.",
+        "overlay": "Mini-chaîne fictive : afficher Q, K et V calculés par attention_liee.trace ; scores masqués pour la position 1.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P22C4",
         "speaker": "Lina",
-        "text": "Ces nombres viennent de transformations apprises, pas de questions formulées en français.",
+        "text": "Nos paramètres sont inventés pour le calcul. Dans un vrai modèle, ils sont appris.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Trois pupitres Q K V. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1022,7 +1022,7 @@
       {
         "id": "P23C1",
         "speaker": "ATTENTION",
-        "text": "Deux valeurs simplifiées : 2 et 6. Leurs poids sont 0,25 et 0,75.",
+        "text": "Pour « ␠NS », la softmax des deux scores donne les poids d’attention.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Balance numérique. ATTENTION : présente la situation.",
         "overlay": "",
@@ -1031,7 +1031,7 @@
       {
         "id": "P23C2",
         "speaker": "Lina",
-        "text": "0,25 × 2 + 0,75 × 6 = 5.",
+        "text": "Je multiplie chaque vecteur V par son poids, puis j’additionne les résultats.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Balance numérique. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1040,10 +1040,10 @@
       {
         "id": "P23C3",
         "speaker": "Max",
-        "text": "La valeur de poids 0,75 contribue davantage.",
+        "text": "Voilà un nouveau vecteur, calculé à partir des deux cartes !",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Balance numérique. Max : met en évidence le résultat décrit.",
-        "overlay": "0,25 × 2 + 0,75 × 6 = 5.",
+        "overlay": "Afficher les deux poids et la somme pondérée des deux valeurs de attention_liee.trace, arrondis pour lecture ; le calcul conserve sa précision.",
         "art_status": "A_GENERER"
       },
       {
@@ -1187,10 +1187,10 @@
       {
         "id": "P26C4",
         "speaker": "Max",
-        "text": "Ce n'est donc pas un unique tableau de liens.",
+        "text": "Notre mini-chaîne illustre seulement l’attention et un ajout résiduel, pas un bloc complet.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Deux ateliers de traitement. Max : conclut ou amorce la scène suivante.",
-        "overlay": "",
+        "overlay": "Afficher la représentation de ␠NS avant et après l’ajout résiduel de attention_liee.trace. Normalisation et réseau de neurones omis dans le jouet.",
         "art_status": "A_GENERER"
       }
     ]
@@ -1224,16 +1224,16 @@
       {
         "id": "P27C3",
         "speaker": "MicroAlbert",
-        "text": "Oui. Une transformation appelée softmax permet d'obtenir des probabilités.",
+        "text": "Dans notre mini-chaîne, deux scores suffisent pour illustrer la softmax.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Console du vocabulaire. MicroAlbert : met en évidence le résultat décrit.",
-        "overlay": "Scores → softmax → distribution ; pas de probabilités inventées non étiquetées.",
+        "overlay": "Afficher les deux scores et probabilités calculés par attention_liee.trace. Vocabulaire de sortie limité à I et virgule, continuation de En␠NS uniquement ; pas la réponse à la question complète.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P27C4",
         "speaker": "Max",
-        "text": "Pour des scores finis, elles sont toutes positives et leur somme vaut 1.",
+        "text": "Le vrai modèle calcule des scores sur tout son vocabulaire. La somme des probabilités vaut 1.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console du vocabulaire. Max : conclut ou amorce la scène suivante.",
         "overlay": "",

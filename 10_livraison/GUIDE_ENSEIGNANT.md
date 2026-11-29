@@ -30,9 +30,9 @@ Défi : échanger « ␠lang » et « ␠program » dans la liste déjà segment
 Correction : les positions 6 et 9 s’échangent. Les identifiants des deux cartes restent les mêmes.
 
 ## Chapitre 6 — Attention
-Défi : Position 1 peut-elle consulter 3 ? Calculer 0,25×2+0,75×6.
+Défi : Position 1 peut-elle consulter 3 ? Exécuter `python science/attention_liee.py` et observer les deux poids calculés et le vecteur résultant de la somme pondérée.
 
-Correction : Non (futur) ; 5.
+Correction : non (futur). Pour la position 1, les scores sont 1 et 2, les poids environ 0,2689 et 0,7311 ; le vecteur résultat est environ (1,7311 ; 2,7311). Les paramètres sont fictifs.
 
 ## Chapitre 7 — Transformer
 Défi : Ordonner représentation, blocs, scores, probabilités.

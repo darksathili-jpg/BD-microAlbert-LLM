@@ -27,8 +27,9 @@ Objectif : Comprendre les couches. Décor : Deux ateliers de traitement.
 - **P26C3 — MicroAlbert :** Des connexions résiduelles et des normalisations contribuent aussi au fonctionnement.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux ateliers de traitement. MicroAlbert : met en évidence le résultat décrit.
 
-- **P26C4 — Max :** Ce n'est donc pas un unique tableau de liens.
+- **P26C4 — Max :** Notre mini-chaîne illustre seulement l’attention et un ajout résiduel, pas un bloc complet.
   - Plan moyen : conclusion et transition vers la suite. Deux ateliers de traitement. Max : conclut ou amorce la scène suivante.
+  - Calque : Afficher la représentation de ␠NS avant et après l’ajout résiduel de attention_liee.trace. Normalisation et réseau de neurones omis dans le jouet.
 
 ## Page 27 — Les scores de sortie
 Objectif : Distinguer scores et probabilités. Décor : Console du vocabulaire.
@@ -39,11 +40,11 @@ Objectif : Distinguer scores et probabilités. Décor : Console du vocabulaire.
 - **P27C2 — Lina :** Ces scores peuvent être négatifs ?
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Console du vocabulaire. Lina : réagit ou montre le mécanisme décrit.
 
-- **P27C3 — MicroAlbert :** Oui. Une transformation appelée softmax permet d'obtenir des probabilités.
+- **P27C3 — MicroAlbert :** Dans notre mini-chaîne, deux scores suffisent pour illustrer la softmax.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Console du vocabulaire. MicroAlbert : met en évidence le résultat décrit.
-  - Calque : Scores → softmax → distribution ; pas de probabilités inventées non étiquetées.
+  - Calque : Afficher les deux scores et probabilités calculés par attention_liee.trace. Vocabulaire de sortie limité à I et virgule, continuation de En␠NS uniquement ; pas la réponse à la question complète.
 
-- **P27C4 — Max :** Pour des scores finis, elles sont toutes positives et leur somme vaut 1.
+- **P27C4 — Max :** Le vrai modèle calcule des scores sur tout son vocabulaire. La somme des probabilités vaut 1.
   - Plan moyen : conclusion et transition vers la suite. Console du vocabulaire. Max : conclut ou amorce la scène suivante.
 
 ## Page 28 — Retour en arrière
