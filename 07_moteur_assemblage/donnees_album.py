@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from science.generation_complete import replay, FIN
 from science.attention_liee import trace as trace_attention
+from science.entrainement_lie import apprentissage
 
 PHOTO_FICTIVE = [
     [(180, 201, 218), (167, 195, 215), (149, 180, 207)],
@@ -102,57 +103,39 @@ def lignes_calque(case_id, exemples):
                   for c,l,pr in zip(t["candidats"],t["logits"],t["probabilites"])],
                 "Pas une prédiction de GPT-2"]
 
-    if case_id == "P29C3":
-        formation = exemples["training_question_example"]
-        return [
-            "Exemple fictif d’entraînement",
-            f"« {formation['prefix']} »",
-            "  |  ".join(etiquettes_probabilites(formation["distribution"])),
-            f"Cible observée : {symbole(formation['target'])}",
-        ]
-
-    if case_id == "P30C3":
-        return [
-            "Probabilité de la cible → perte",
-            *[
-                f"−ln({nombre(exemple['p'])}) ≈ {nombre(round(exemple['loss'], 2))}"
-                for exemple in exemples["loss_values"]
-            ],
-        ]
+    if case_id in {"P29C3", "P30C3", "P33C3", "P34C3", "P35C3"}:
+        t = apprentissage(exemples)
+        states = t["states"]
+        first = states[0]
+        def fmt(x):
+            return nombre(round(x, 4))
+        if case_id == "P29C3":
+            return ["Mini-chaîne · départ alternatif w = " + fmt(first["w"]),
+                    "Préfixe : " + symbole(t["prefix"]) + " · cible : I",
+                    " | ".join(etiquettes_probabilites({
+                        c["texte"]: round(pr, 4) for c, pr in zip(t["candidats"], first["probabilites"])}))]
+        if case_id == "P30C3":
+            return ["Perte = −ln(probabilité de I)",
+                    *[f"−ln({fmt(s['probabilites'][0])}) ≈ {fmt(s['loss'])}"
+                      for s in states[:2]]]
+        if case_id == "P33C3":
+            return ["Un seul poids entraînable",
+                    f"Score de I = {fmt(t['representation'][0])} × w (arrondi)",
+                    "Score de la virgule fixe : " + fmt(first["logits"][1])]
+        if case_id == "P34C3":
+            return ["Gradient initial de la perte",
+                    f"≈ {fmt(first['gradient'])} ; négatif",
+                    "Augmenter légèrement w pour réduire la perte"]
+        return ["Pas : " + fmt(t["eta"]) + " · valeurs arrondies",
+                "Tour | w | p(I) | perte",
+                *[f"{s['iteration']} | {fmt(s['w'])} | {fmt(100*s['probabilites'][0])} % | {fmt(s['loss'])}"
+                  for s in (states[0], states[1], states[2], states[-1])]]
 
     if case_id == "P31C3":
         pertes = exemples["mean_loss_example"]
         somme = " + ".join(nombre(p) for p in pertes["values"])
-        return [
-            "Moyenne de pertes fictives",
-            f"({somme}) / {len(pertes['values'])} = {nombre(pertes['mean'])}",
-        ]
-
-    if case_id == "P33C3":
-        cible = exemples["gradient"]["target"]
-        return [
-            "Perte fictive en fonction de w",
-            f"L(w) = (w − {nombre(cible)})²",
-            f"Minimum : w = {nombre(cible)} et L(w) = 0",
-        ]
-
-    if case_id == "P34C3":
-        cible = exemples["gradient"]["target"]
-        gauche, droite = cible + 1, cible + 2
-        return [
-            "Perte fictive",
-            f"L({nombre(droite)}) = {nombre((droite - cible)**2)}",
-            f"L({nombre(gauche)}) = {nombre((gauche - cible)**2)}",
-            f"Pente négative avant w = {nombre(cible)}, positive après.",
-        ]
-
-    if case_id == "P35C3":
-        gradient = exemples["gradient"]
-        return [
-            f"Exemple fictif · pas : {nombre(gradient['eta'])}",
-            "w  →  perte",
-            *[f"{nombre(etat['w'])}  →  {nombre(etat['loss'])}" for etat in gradient["states"]],
-        ]
+        return ["Moyenne de pertes fictives",
+                f"({somme}) / {len(pertes['values'])} = {nombre(pertes['mean'])}"]
 
     if case_id in {"P38C3", "P39C3", "P40C3"}:
         steps, answer = replay(exemples["generation_fixture"])

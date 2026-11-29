@@ -21,3 +21,5 @@ Le propriétaire a arrêté la génération pour préserver ses crédits. Tant q
 Le chapitre 10 doit désormais utiliser `science/generation_complete.py` : réponse initiale vide, sélection un token à la fois, token de fin distinct du point. Les données sont calculées sur un corpus fictif de réponses ; aucun résultat ne doit être présenté comme une mesure de GPT-2. La suspension de production reste en vigueur.
 
 Pour P22–P27, les calques sont dérivés de `science/attention_liee.py`. Ne pas inventer de valeurs ni assimiler cette mini-chaîne non entraînée à GPT-2. Les données P38–P40 sont une autre simulation. Les deux doivent être clairement distinguées. La production demeure suspendue.
+
+P29–P36 : utiliser les calques de `science/entrainement_lie.py`, exécutables avec `python -m science.entrainement_lie`. Le poids initial alternatif n’est pas celui de la démonstration P27. Ne pas assimiler la descente de gradient du jouet à l’apprentissage de la simulation par fréquences P38. Aucun appel à ImageGen n’est autorisé pendant la suspension.

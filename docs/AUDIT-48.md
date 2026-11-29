@@ -42,14 +42,14 @@ Revue du storyboard canonique `05_storyboard/planches.json`, de ses vues de lect
 | 26 | Bloc réel expliqué ; la mini-chaîne illustre uniquement attention et résidu. |
 | 27 | Projection du même résidu sur deux candidats et softmax ; sortie jouet pour En NS, pas une réponse GPT-2. |
 | 28 | Transition vers l’atelier d’entraînement. Ancrer le changement de temporalité et distinguer ses portes de celles du décodeur. |
-| 29 | La cible « ␠Python » provient du corpus. Le modèle fictif lui attribue une probabilité 0,25. La probabilité 0,75 se rapporte à « ␠Java » dans cette expérience. |
-| 30 | −ln(0,25) ≈ 1,39 et −ln(0,75) ≈ 0,29. Le second nombre suppose un autre scénario où la cible reçoit 0,75. Le calcul logarithmique reste facultatif en SNT. |
+| 29 | Cible réelle I après les deux premiers tokens ; poids de sortie initial alternatif −0,5. |
+| 30 | Perte −ln(p(I)) calculée avant et après la première mise à jour. |
 | 31 | (1 + 3) / 2 = 2. Ces valeurs sont un exemple indépendant et demandent une entrée canonique ou une dérivation documentée. |
 | 32 | Évaluation indépendante des mises à jour. Rendre explicite que l’évaluation séparée mesure la généralisation, tandis qu’une mesure d’entraînement renseigne sur l’ajustement. |
-| 33 | Minimum (3, 0), L(8) = 25. Utiliser la formule et la cible canoniques. Séparer la parabole miniature des pertes de P30. |
-| 34 | L(5) = 4 et L(4) = 1. Dériver les pertes et le signe de pente de la même fonction. |
-| 35 | Deux itérations valides, 8 → 7 → 6,2 pour un pas de 0,1. Afficher les nombres dans des colonnes distinctes pour éviter l’ambiguïté avec la virgule décimale. |
-| 36 | Rétropropagation, optimiseur et possibilité de mémorisation bien séparés. Les paramètres restent fixes pendant la génération montrée. |
+| 33 | Un poids de sortie variable ; toutes les autres transformations sont figées. |
+| 34 | Gradient analytique calculé, contrôlé par différences finies. |
+| 35 | Cinq mises à jour par descente de gradient (pas 0,1), pertes et probabilités dérivées du code. |
+| 36 | Un poids entraîné dans le jouet ; rétropropagation et optimiseur dans un Transformer réel. La génération P38 est une autre simulation. |
 | 37 | Question identique à P01/P10. Représenter le contexte transmis et le retour à l’inférence. La projection finale prépare la P38. |
 | 38 | Réponse vide. Premier choix à partir du corpus conditionnel fictif ; fréquences calculées par code. |
 | 39 | Séquence complète, un token à la fois, et distribution au choix Python/Java. Point distinct du token de fin. |

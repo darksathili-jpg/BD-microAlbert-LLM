@@ -118,6 +118,36 @@ class Contract(unittest.TestCase):
   for i,x in enumerate(d["states"]):
    self.assertAlmostEqual(x["loss"],(x["w"]-3)**2); self.assertAlmostEqual(x["slope"],2*(x["w"]-3))
    if i: prev=d["states"][i-1]; self.assertAlmostEqual(x["w"],prev["w"]-d["eta"]*prev["slope"])
+ def test_linked_training(self):
+  import sys, copy
+  sys.path.insert(0,str(R))
+  from science.entrainement_lie import apprentissage, etat
+  from science.attention_liee import trace
+  d=load("03_referentiel_scientifique/exemples.json")
+  original=copy.deepcopy(d)
+  t=apprentissage(d); states=t["states"]
+  self.assertEqual(t["prefix"],"En NS")
+  self.assertEqual(t["cible"]["id"],40)
+  self.assertEqual(t["representation"],trace(d)["residu"][-1])
+  self.assertEqual(len(states),6)
+  self.assertLess(states[0]["probabilites"][0],.5)
+  self.assertGreater(states[-1]["probabilites"][0],.86)
+  self.assertEqual(d,original)
+  h=1e-5
+  for i,s in enumerate(states):
+   self.assertAlmostEqual(s["loss"],-math.log(s["probabilites"][0]))
+   numeric=(etat(d,s["w"]+h)["loss"]-etat(d,s["w"]-h)["loss"])/(2*h)
+   self.assertAlmostEqual(s["gradient"],numeric,places=7)
+   self.assertAlmostEqual(s["logits"][1],states[0]["logits"][1])
+   if i:
+    prev=states[i-1]
+    self.assertAlmostEqual(s["w"],prev["w"]-t["eta"]*prev["gradient"])
+    self.assertLess(s["loss"],prev["loss"])
+    self.assertGreater(s["probabilites"][0],prev["probabilites"][0])
+  sys.path.insert(0,str(R/"07_moteur_assemblage"))
+  from donnees_album import lignes_calque
+  for case in ("P29C3","P30C3","P33C3","P34C3","P35C3"):
+   self.assertTrue(lignes_calque(case,d),case)
  def test_generation(self):
   import sys
   sys.path.insert(0,str(R))

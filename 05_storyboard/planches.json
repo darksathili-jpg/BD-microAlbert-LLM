@@ -1298,7 +1298,7 @@
       {
         "id": "P29C1",
         "speaker": "GRADIENT",
-        "text": "Reprenons un exemple fictif d’entraînement. Après « En NSI, on utilise principalement le langage », le token observé est « ␠Python ».",
+        "text": "Retour à l’entraînement ! Reprenons « En␠NS ». Dans notre texte, la cible suivante est « I ».",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : présente la situation.",
         "overlay": "",
@@ -1307,7 +1307,7 @@
       {
         "id": "P29C2",
         "speaker": "Max",
-        "text": "Dans cette distribution fictive d’entraînement, « ␠Python » reçoit 25 % et « ␠Java » 75 %.",
+        "text": "Essayons un poids de départ différent : −0,5. La virgule devient plus probable que I.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Banc d’entraînement, deux cartes de continuation et carte cible. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1316,16 +1316,16 @@
       {
         "id": "P29C3",
         "speaker": "Lina",
-        "text": "La cible observée reste « ␠Python », même si le modèle donne plus de chances à « ␠Java ».",
+        "text": "La cible reste I, même quand notre machine préfère la virgule.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Banc d’entraînement, deux cartes de continuation et carte cible. Lina : met en évidence le résultat décrit.",
-        "overlay": "Exemple fictif d’entraînement, distinct de la génération P38. Afficher training_question_example : préfixe, deux probabilités, cible observée et espace initial ␠.",
+        "overlay": "Calculer avec entrainement_lie.apprentissage : préfixe, cible GPT-2, deux probabilités initiales. Départ alternatif explicite, autres poids figés.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P29C4",
         "speaker": "GRADIENT",
-        "text": "Il faut une mesure de l'erreur, appelée perte.",
+        "text": "Il faut mesurer l’erreur pour pouvoir régler ce poids.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1344,7 +1344,7 @@
       {
         "id": "P30C1",
         "speaker": "GRADIENT",
-        "text": "Quand la probabilité du token cible augmente, la perte usuelle diminue.",
+        "text": "La perte diminue quand la probabilité de la cible augmente.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Deux jauges. GRADIENT : présente la situation.",
         "overlay": "",
@@ -1353,7 +1353,7 @@
       {
         "id": "P30C2",
         "speaker": "Lina",
-        "text": "Si la cible reçoit 0,25, la perte vaut environ 1,39. Si elle reçoit 0,75, la perte vaut environ 0,29.",
+        "text": "Au départ, la probabilité de I vaut environ 39 %. La perte vaut environ 0,93.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Deux jauges. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1362,16 +1362,16 @@
       {
         "id": "P30C3",
         "speaker": "Max",
-        "text": "On ne pénalise pas simplement la longueur de la réponse !",
+        "text": "Si nous améliorons la probabilité de I, la perte baissera.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Deux jauges. Max : met en évidence le résultat décrit.",
-        "overlay": "Pertes −ln(0,25) ≈ 1,39 ; −ln(0,75) ≈ 0,29.",
+        "overlay": "Calculer la perte initiale −ln(p de I) avec entrainement_lie.apprentissage ; comparer les états 0 et 1.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P30C4",
         "speaker": "MicroAlbert",
-        "text": "Ce sont des valeurs de l'opposé du logarithme naturel de la probabilité cible. Le calcul est facultatif en SNT.",
+        "text": "Le logarithme est facultatif en SNT. Retenons : une cible plus probable donne une perte plus faible.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Deux jauges. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1390,7 +1390,7 @@
       {
         "id": "P31C1",
         "speaker": "GRADIENT",
-        "text": "Nous mesurons la perte sur plusieurs positions et exemples.",
+        "text": "Dans un vrai entraînement, on calcule la perte sur de nombreuses positions.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Convoyeur de cibles. GRADIENT : présente la situation.",
         "overlay": "",
@@ -1477,41 +1477,41 @@
     "chapter_title": "La quête du paramètre idéal",
     "title": "Le paramètre mystérieux",
     "objective": "Introduire l'optimisation",
-    "setting": "Vallée parabolique",
+    "setting": "Console du poids de sortie",
     "panels": [
       {
         "id": "P33C1",
         "speaker": "GRADIENT",
-        "text": "Voici un mini-problème indépendant du vrai LLM : perte = (w − 3)².",
+        "text": "Gardons les vecteurs et tous les autres poids fixes. Nous allons régler un seul poids w de la sortie.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Vallée parabolique. GRADIENT : présente la situation.",
+        "action": "Console du poids de sortie. GRADIENT : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P33C2",
         "speaker": "Max",
-        "text": "Si w vaut 8, la perte vaut 25.",
+        "text": "Ce poids multiplie la première composante du vecteur de notre mini-chaîne.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Vallée parabolique. Max : réagit ou montre le mécanisme décrit.",
+        "action": "Console du poids de sortie. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P33C3",
         "speaker": "Lina",
-        "text": "Si w vaut 3, elle vaut 0.",
+        "text": "Si je change w, je change le score de I, sa probabilité et donc la perte.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Vallée parabolique. Lina : met en évidence le résultat décrit.",
-        "overlay": "L(w) = (w − 3)² ; graphique avec minimum (3,0).",
+        "action": "Console du poids de sortie. Lina : met en évidence le résultat décrit.",
+        "overlay": "Afficher la représentation résiduelle et la formule du score de I : h0 × w, issus de entrainement_lie.apprentissage. L’autre score reste fixe.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P33C4",
         "speaker": "GRADIENT",
-        "text": "Notre but est de réduire la perte en modifiant le paramètre w.",
+        "text": "Cherchons dans quel sens modifier w pour réduire la perte.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Vallée parabolique. GRADIENT : conclut ou amorce la scène suivante.",
+        "action": "Console du poids de sortie. GRADIENT : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -1523,41 +1523,41 @@
     "chapter_title": "La quête du paramètre idéal",
     "title": "Chaud ou froid",
     "objective": "Comprendre le signe de pente",
-    "setting": "Robot sur la pente",
+    "setting": "Courbe de perte et robot",
     "panels": [
       {
         "id": "P34C1",
         "speaker": "Max",
-        "text": "À w = 5, la perte vaut 4.",
+        "text": "Au départ, w vaut −0,5. La pente de la perte est négative.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
-        "action": "Robot sur la pente. Max : présente la situation.",
+        "action": "Courbe de perte et robot. Max : présente la situation.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P34C2",
         "speaker": "Lina",
-        "text": "Aller vers 4 réduit la perte à 1.",
+        "text": "Alors, augmenter légèrement w doit faire diminuer la perte !",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
-        "action": "Robot sur la pente. Lina : réagit ou montre le mécanisme décrit.",
+        "action": "Courbe de perte et robot. Lina : réagit ou montre le mécanisme décrit.",
         "overlay": "",
         "art_status": "A_GENERER"
       },
       {
         "id": "P34C3",
         "speaker": "GRADIENT",
-        "text": "La pente locale est positive à droite du minimum et négative à gauche.",
+        "text": "Le gradient nous indique le sens et l’intensité de la variation locale.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
-        "action": "Robot sur la pente. GRADIENT : met en évidence le résultat décrit.",
-        "overlay": "L(5)=4, L(4)=1 ; signe de pente.",
+        "action": "Courbe de perte et robot. GRADIENT : met en évidence le résultat décrit.",
+        "overlay": "Calculer le gradient initial h0 × (p de I − 1) et montrer le déplacement vers une perte plus faible ; entrainement_lie.apprentissage.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P34C4",
         "speaker": "MicroAlbert",
-        "text": "Le gradient généralise cette information à de nombreux paramètres.",
+        "text": "Dans un vrai modèle, il y a un gradient pour chaque paramètre entraînable.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
-        "action": "Robot sur la pente. MicroAlbert : conclut ou amorce la scène suivante.",
+        "action": "Courbe de perte et robot. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
         "art_status": "A_GENERER"
       }
@@ -1574,7 +1574,7 @@
       {
         "id": "P35C1",
         "speaker": "GRADIENT",
-        "text": "Dans notre exemple, w = 8 et la pente vaut 10. Avec un pas de 0,1, on retranche 1.",
+        "text": "Avec un pas de 0,1, on soustrait 0,1 fois le gradient. Comme il est négatif, w augmente.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Console de réglage. GRADIENT : présente la situation.",
         "overlay": "",
@@ -1583,7 +1583,7 @@
       {
         "id": "P35C2",
         "speaker": "Max",
-        "text": "Le nouveau w vaut 7 et la perte vaut 16.",
+        "text": "Après le premier réglage, I dépasse 60 % et la perte baisse.",
         "shot": "Plan rapproché : réaction ou manipulation concrète du locuteur.",
         "action": "Console de réglage. Max : réagit ou montre le mécanisme décrit.",
         "overlay": "",
@@ -1592,16 +1592,16 @@
       {
         "id": "P35C3",
         "speaker": "Lina",
-        "text": "On recommence : la pente vaut 8, donc w devient 6,2.",
+        "text": "Recommençons : à chaque tour, nous recalculons prédiction, perte et gradient.",
         "shot": "Insert sur la démonstration, avec locuteur visible si nécessaire.",
         "action": "Console de réglage. Lina : met en évidence le résultat décrit.",
-        "overlay": "Colonnes w et perte, lignes (8 → 25), (7 → 16), (6,2 → 10,24). Pas : 0,1.",
+        "overlay": "Table de entrainement_lie.apprentissage : itération, w, probabilité I et perte ; afficher états 0, 1, 2, 5 et pas 0,1. Arrondir uniquement l’affichage.",
         "art_status": "A_GENERER"
       },
       {
         "id": "P35C4",
         "speaker": "MicroAlbert",
-        "text": "La perte vaut alors 10,24. Un pas trop grand peut faire augmenter la perte.",
+        "text": "Après cinq réglages, I dépasse 86 %. Un pas trop grand peut être dangereux dans d’autres problèmes.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Console de réglage. MicroAlbert : conclut ou amorce la scène suivante.",
         "overlay": "",
@@ -1620,7 +1620,7 @@
       {
         "id": "P36C1",
         "speaker": "GRADIENT",
-        "text": "Dans un vrai modèle, la rétropropagation calcule des gradients et un optimiseur ajuste les paramètres.",
+        "text": "Ici, nous avons entraîné un seul poids. Un vrai Transformer utilise la rétropropagation pour calculer de nombreux gradients.",
         "shot": "Plan large ou demi-ensemble : situer l’action et le locuteur.",
         "action": "Grande salle de paramètres. GRADIENT : présente la situation.",
         "overlay": "",
@@ -1647,7 +1647,7 @@
       {
         "id": "P36C4",
         "speaker": "Lina",
-        "text": "Pour générer notre réponse maintenant, nous gardons ces paramètres fixes.",
+        "text": "Pour la suite, nous allons illustrer la génération par un autre jeu, sans modifier ses paramètres.",
         "shot": "Plan moyen : conclusion et transition vers la suite.",
         "action": "Grande salle de paramètres. Lina : conclut ou amorce la scène suivante.",
         "overlay": "",

@@ -3,39 +3,39 @@
 ## Page 29 — La prédiction ratée
 Objectif : Distinguer cible et prédiction. Décor : Banc d’entraînement, deux cartes de continuation et carte cible.
 
-- **P29C1 — GRADIENT :** Reprenons un exemple fictif d’entraînement. Après « En NSI, on utilise principalement le langage », le token observé est « ␠Python ».
+- **P29C1 — GRADIENT :** Retour à l’entraînement ! Reprenons « En␠NS ». Dans notre texte, la cible suivante est « I ».
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : présente la situation.
 
-- **P29C2 — Max :** Dans cette distribution fictive d’entraînement, « ␠Python » reçoit 25 % et « ␠Java » 75 %.
+- **P29C2 — Max :** Essayons un poids de départ différent : −0,5. La virgule devient plus probable que I.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Banc d’entraînement, deux cartes de continuation et carte cible. Max : réagit ou montre le mécanisme décrit.
 
-- **P29C3 — Lina :** La cible observée reste « ␠Python », même si le modèle donne plus de chances à « ␠Java ».
+- **P29C3 — Lina :** La cible reste I, même quand notre machine préfère la virgule.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Banc d’entraînement, deux cartes de continuation et carte cible. Lina : met en évidence le résultat décrit.
-  - Calque : Exemple fictif d’entraînement, distinct de la génération P38. Afficher training_question_example : préfixe, deux probabilités, cible observée et espace initial ␠.
+  - Calque : Calculer avec entrainement_lie.apprentissage : préfixe, cible GPT-2, deux probabilités initiales. Départ alternatif explicite, autres poids figés.
 
-- **P29C4 — GRADIENT :** Il faut une mesure de l'erreur, appelée perte.
+- **P29C4 — GRADIENT :** Il faut mesurer l’erreur pour pouvoir régler ce poids.
   - Plan moyen : conclusion et transition vers la suite. Banc d’entraînement, deux cartes de continuation et carte cible. GRADIENT : conclut ou amorce la scène suivante.
 
 ## Page 30 — Le compteur de perte
 Objectif : Relier probabilité cible et perte. Décor : Deux jauges.
 
-- **P30C1 — GRADIENT :** Quand la probabilité du token cible augmente, la perte usuelle diminue.
+- **P30C1 — GRADIENT :** La perte diminue quand la probabilité de la cible augmente.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Deux jauges. GRADIENT : présente la situation.
 
-- **P30C2 — Lina :** Si la cible reçoit 0,25, la perte vaut environ 1,39. Si elle reçoit 0,75, la perte vaut environ 0,29.
+- **P30C2 — Lina :** Au départ, la probabilité de I vaut environ 39 %. La perte vaut environ 0,93.
   - Plan rapproché : réaction ou manipulation concrète du locuteur. Deux jauges. Lina : réagit ou montre le mécanisme décrit.
 
-- **P30C3 — Max :** On ne pénalise pas simplement la longueur de la réponse !
+- **P30C3 — Max :** Si nous améliorons la probabilité de I, la perte baissera.
   - Insert sur la démonstration, avec locuteur visible si nécessaire. Deux jauges. Max : met en évidence le résultat décrit.
-  - Calque : Pertes −ln(0,25) ≈ 1,39 ; −ln(0,75) ≈ 0,29.
+  - Calque : Calculer la perte initiale −ln(p de I) avec entrainement_lie.apprentissage ; comparer les états 0 et 1.
 
-- **P30C4 — MicroAlbert :** Ce sont des valeurs de l'opposé du logarithme naturel de la probabilité cible. Le calcul est facultatif en SNT.
+- **P30C4 — MicroAlbert :** Le logarithme est facultatif en SNT. Retenons : une cible plus probable donne une perte plus faible.
   - Plan moyen : conclusion et transition vers la suite. Deux jauges. MicroAlbert : conclut ou amorce la scène suivante.
 
 ## Page 31 — Des milliers d'exemples
 Objectif : Comprendre la moyenne des pertes. Décor : Convoyeur de cibles.
 
-- **P31C1 — GRADIENT :** Nous mesurons la perte sur plusieurs positions et exemples.
+- **P31C1 — GRADIENT :** Dans un vrai entraînement, on calcule la perte sur de nombreuses positions.
   - Plan large ou demi-ensemble : situer l’action et le locuteur. Convoyeur de cibles. GRADIENT : présente la situation.
 
 - **P31C2 — Max :** Si deux pertes valent 1 et 3, leur moyenne vaut 2.

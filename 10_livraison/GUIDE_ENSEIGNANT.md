@@ -40,14 +40,14 @@ Défi : Ordonner représentation, blocs, scores, probabilités.
 Correction : Représentation → blocs → scores → probabilités.
 
 ## Chapitre 8 — Perte
-Défi : La cible observée dans l’exemple d’entraînement est « ␠Python ». La perte diminue-t-elle quand sa probabilité passe de 0,25 à 0,75 ?
+Défi : exécuter `python -m science.entrainement_lie`. Quelle est la cible après « En␠NS » ? Comment varie sa perte après le premier réglage ?
 
-Correction : Oui : environ 1,39 à 0,29.
+Correction : I (ID 40) ; la perte passe environ de 0,933 à 0,508. ␠ indique un espace.
 
 ## Chapitre 9 — Gradient
-Défi : Partir de w=8, perte=(w−3)², pas 0,1, pente 10. Nouveau w et perte ?
+Défi : lire la trace de `python -m science.entrainement_lie`. Partir de w = −0,5, gradient ≈ −2,263, pas 0,1. Quel est le nouveau poids ?
 
-Correction : w=7, perte=16.
+Correction : environ −0,2737. Après cinq mises à jour, p(I) ≈ 86,57 %, perte ≈ 0,1442. Un seul poids de sortie est entraîné.
 
 ## Chapitre 10 — Génération
 Défi : exécuter `python science/generation_complete.py`. Observer la réponse vide, les distributions, la sélection successive des tokens GPT-2 et l’arrêt par token de fin. Pourquoi un tirage pondéré pourrait-il donner un autre début ?

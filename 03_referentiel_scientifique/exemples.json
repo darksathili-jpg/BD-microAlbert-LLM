@@ -584,5 +584,12 @@
       2,
       3
     ]
+  },
+  "entrainement_lie": {
+    "provenance": "Expérience à un paramètre de la projection de sortie du jouet P22–P27. Même préfixe et mêmes représentations, départ alternatif explicite ; tous les autres poids sont figés.",
+    "w_initial": -0.5,
+    "eta": 0.1,
+    "iterations": 5,
+    "cible_position": 2
   }
 }
