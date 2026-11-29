@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="104" font-family="FreeSans" font-size="70" fill="#17263a" font-weight="bold" text-anchor="start">Le jeu de la phrase cachée</text>
+<text x="2320" y="100" font-family="FreeSans" font-size="39" fill="#17263a" font-weight="bold" text-anchor="end">CHAPITRE 2 · 07</text>
+<g id="P07C1" transform="translate(80,143)">
+<clipPath id="clip-P07C1"><rect width="1106" height="774"/></clipPath>
+<g id="art-P07C1" clip-path="url(#clip-P07C1)"><image x="0.0000" y="-27.7500" width="1106.0000" height="829.5000" xlink:href="../../assets/pilote-sources/image16.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P07C1">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Voici un extrait de notre corpus fictif. Cachons sa dernière</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">unité.</text>
+</g>
+<g id="diagramme-P07C1">
+<rect x="20" y="590" width="1066" height="164" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="45" y="628" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">EXTRAIT FICTIF DU CORPUS</text>
+<text x="45" y="673" font-family="FreeSans" font-size="35" fill="#fffdf6" font-weight="normal" text-anchor="start">En NSI, on utilise principalement le langage</text>
+<rect x="45" y="691" width="280" height="50" rx="9" fill="#d4dded" stroke="#fffdf6" stroke-width="2"/>
+<text x="185" y="728" font-family="FreeSans" font-size="37" fill="#15263d" font-weight="normal" text-anchor="middle">?</text>
+</g>
+</g>
+<g id="P07C2" transform="translate(1214,143)">
+<clipPath id="clip-P07C2"><rect width="1106" height="774"/></clipPath>
+<g id="art-P07C2" clip-path="url(#clip-P07C2)"><image x="-1106.0000" y="-27.7500" width="2212.0000" height="1659.0000" xlink:href="../../assets/pilote-sources/image13.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P07C2">
+<rect x="20" y="20" width="1066" height="96" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MAX</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Je propose « Python » !</text>
+</g>
+<g id="cartes-P07C2">
+<g transform="rotate(-10 578 462)"><text x="578" y="462" font-family="FreeSans" font-size="37" fill="#17263a" font-weight="bold" text-anchor="middle">Python</text></g>
+<g transform="rotate(12 856 479)"><text x="856" y="479" font-family="FreeSans" font-size="48" fill="#17263a" font-weight="bold" text-anchor="middle">?</text></g>
+</g>
+<g id="proposition-P07C2">
+<rect x="27" y="642" width="1052" height="108" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="50" y="682" font-family="FreeSans" font-size="25" fill="#bcefff" font-weight="bold" text-anchor="start">PROPOSITION</text>
+<rect x="350" y="657" width="385" height="77" rx="13" fill="#a9e9ff" stroke="#fffdf6" stroke-width="3"/>
+<text x="542" y="709" font-family="FreeSans" font-size="44" fill="#17263a" font-weight="bold" text-anchor="middle">Python</text>
+</g>
+</g>
+<g id="P07C3" transform="translate(80,942)">
+<clipPath id="clip-P07C3"><rect width="1106" height="774"/></clipPath>
+<g id="art-P07C3" clip-path="url(#clip-P07C3)"><image x="0.0000" y="-99.2909" width="2212.0000" height="1106.0000" xlink:href="../../assets/pilote-sources/image12.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P07C3">
+<rect x="20" y="20" width="1066" height="96" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">LINA</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Et pourquoi pas « Java » ?</text>
+</g>
+<g id="cartes-P07C3">
+<g transform="rotate(-8 810 578)"><text x="810" y="578" font-family="FreeSans" font-size="47" fill="#17263a" font-weight="bold" text-anchor="middle">Java</text></g>
+</g>
+<g id="proposition-P07C3">
+<rect x="27" y="642" width="1052" height="108" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="50" y="682" font-family="FreeSans" font-size="25" fill="#bcefff" font-weight="bold" text-anchor="start">PROPOSITION</text>
+<rect x="350" y="657" width="385" height="77" rx="13" fill="#e8c4ff" stroke="#fffdf6" stroke-width="3"/>
+<text x="542" y="709" font-family="FreeSans" font-size="44" fill="#17263a" font-weight="bold" text-anchor="middle">Java</text>
+</g>
+</g>
+<g id="P07C4" transform="translate(1214,942)">
+<clipPath id="clip-P07C4"><rect width="1106" height="774"/></clipPath>
+<g id="art-P07C4" clip-path="url(#clip-P07C4)"><image x="-1106.0000" y="-857.2500" width="2212.0000" height="1659.0000" xlink:href="../../assets/pilote-sources/image13.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P07C4">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Le texte observé finit ici par « Python ». La cible est le</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">prochain token réellement présent.</text>
+</g>
+<g id="diagramme-P07C4">
+<rect x="20" y="552" width="1066" height="202" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="45" y="590" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">CIBLE OBSERVÉE DANS CET EXTRAIT FICTIF</text>
+<text x="45" y="635" font-family="FreeSans" font-size="35" fill="#fffdf6" font-weight="normal" text-anchor="start">En NSI, on utilise principalement le langage</text>
+<rect x="45" y="653" width="280" height="50" rx="9" fill="#8be6ff" stroke="#fffdf6" stroke-width="2"/>
+<text x="185" y="690" font-family="FreeSans" font-size="37" fill="#15263d" font-weight="normal" text-anchor="middle">␠Python</text>
+<text x="350" y="689" font-family="FreeSans" font-size="32" fill="#fffdf6" font-weight="normal" text-anchor="start">␠ = espace</text>
+</g>
+</g>
+</svg>

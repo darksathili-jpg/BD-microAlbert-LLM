@@ -1,5 +1,5 @@
 {
-  "phase": "paused_preflight_global",
+  "phase": "paused_candidate_reuse_P07_P08",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -27,7 +27,19 @@
     7,
     8
   ],
-  "scientific_review": "CI 49d6c07 réussie. Recette globale des sources et correction du graphique P35 en attente de CI. Huit pages présentes ; quarante pages non livrées dans le dépôt officiel. Inspection graphique et reprise conditionnelle restent nécessaires.",
+  "scientific_review": "CI bda1704 réussie ; P07 candidat éditable composé avec trois ressources historiques, P08 reprise locale. Aucun export final ajouté au répertoire officiel. Validation artistique et transfert binaire restent nécessaires.",
   "pages_exported": 8,
-  "pages_missing_from_repo": 40
+  "pages_missing_from_repo": 40,
+  "candidates": {
+    "P07": {
+      "source": "production/candidats/P07.svg",
+      "state": "source_editable_committed",
+      "local_exports": "PDF et PNG rendus et inspectés en conversation",
+      "art": "Réemploi des ressources historiques image12, image13 et image16"
+    },
+    "P08": {
+      "state": "local_exports_not_transferred",
+      "sha256_svg": "2751504a6e1e10e54d661f745d60cc11fb7af5baf84f39c86c6e98d4a9dce0be"
+    }
+  }
 }
