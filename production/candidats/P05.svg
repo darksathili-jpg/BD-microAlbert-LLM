@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="104" font-family="FreeSans" font-size="70" fill="#17263a" font-weight="bold" text-anchor="start">La bibliothèque</text>
+<text x="2320" y="100" font-family="FreeSans" font-size="39" fill="#17263a" font-weight="bold" text-anchor="end">CHAPITRE 2 · 05</text>
+<g id="P05C1" transform="translate(80,143)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P05C1"><rect x="0" y="172" width="1106" height="442"/></clipPath><g id="art-P05C1" clip-path="url(#clip-P05C1)"><image x="-1118.5682" y="-84.5909" width="2229.5955" height="1114.7977" xlink:href="../../assets/pilote-sources/image12.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P05C1">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MAX</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Des livres, du code, des articles… Toutes ces sources</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">peuvent servir à l’entraînement ?</text>
+</g>
+<g id="diagramme-P05C1">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">EXEMPLES DE DOCUMENTS FICTIFS</text>
+<rect x="43" y="658" width="310" height="67" rx="10" fill="#ffe3a5" stroke="#e8f9ff" stroke-width="2"/>
+<text x="198.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Livres</text>
+<rect x="383" y="658" width="310" height="67" rx="10" fill="#a9e9ff" stroke="#e8f9ff" stroke-width="2"/>
+<text x="538.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Code</text>
+<rect x="723" y="658" width="310" height="67" rx="10" fill="#e8c4ff" stroke="#e8f9ff" stroke-width="2"/>
+<text x="878.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Articles</text>
+</g>
+</g>
+<g id="P05C2" transform="translate(1214,143)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P05C2"><rect x="0" y="172" width="1106" height="442"/></clipPath><g id="art-P05C2" clip-path="url(#clip-P05C2)"><image x="0.0000" y="-153.1257" width="1106.0000" height="829.5000" xlink:href="../../assets/pilote-sources/image11.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P05C2">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Un corpus d&#x27;entraînement est un ensemble de données</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">sélectionnées pour entraîner un modèle.</text>
+</g>
+<g id="diagramme-P05C2">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">UN CORPUS = DES DONNÉES SÉLECTIONNÉES</text>
+<text x="43" y="679" font-family="FreeSans" font-size="36" fill="#fffdf6" font-weight="normal" text-anchor="start">Documents retenus pour l’entraînement</text>
+<text x="43" y="724" font-family="FreeSans" font-size="29" fill="#bcefff" font-weight="normal" text-anchor="start">Le choix dépend du modèle et de ses objectifs.</text>
+</g>
+</g>
+<g id="P05C3" transform="translate(80,942)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P05C3"><rect x="0" y="126" width="1106" height="488"/></clipPath><g id="art-P05C3" clip-path="url(#clip-P05C3)"><image x="0.0000" y="-75.4722" width="2224.2889" height="1668.2167" xlink:href="../../assets/pilote-sources/image14.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P05C3">
+<rect x="20" y="20" width="1066" height="96" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">LINA</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Tous les modèles utilisent-ils les mêmes textes ?</text>
+</g>
+<g id="diagramme-P05C3">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">DEUX CORPUS FICTIFS</text>
+<rect x="43" y="658" width="490" height="65" rx="10" fill="#a9e9ff" stroke="#e8f9ff" stroke-width="2"/>
+<text x="288.0" y="702.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">A : textes + code</text>
+<rect x="560" y="658" width="490" height="65" rx="10" fill="#e8c4ff" stroke="#e8f9ff" stroke-width="2"/>
+<text x="805.0" y="702.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">B : textes + articles</text>
+</g>
+</g>
+<g id="P05C4" transform="translate(1214,942)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P05C4"><rect x="0" y="126" width="1106" height="488"/></clipPath><g id="art-P05C4" clip-path="url(#clip-P05C4)"><image x="-1106.0000" y="-882.6519" width="2212.0000" height="1659.0000" xlink:href="../../assets/pilote-sources/image13.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P05C4">
+<rect x="20" y="20" width="1066" height="96" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Non. Les corpus varient selon les modèles.</text>
+</g>
+<g id="diagramme-P05C4">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">LES CORPUS PEUVENT DIFFÉRER</text>
+<text x="43" y="679" font-family="FreeSans" font-size="36" fill="#fffdf6" font-weight="normal" text-anchor="start">Corpus A ≠ corpus B</text>
+<text x="43" y="724" font-family="FreeSans" font-size="29" fill="#bcefff" font-weight="normal" text-anchor="start">Les données influencent ce que le modèle apprend.</text>
+</g>
+</g>
+</svg>

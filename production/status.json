@@ -1,5 +1,5 @@
 {
-  "phase": "paused_candidate_reuse_P07_P08",
+  "phase": "paused_candidate_chapter_02",
   "pilot_approved": true,
   "pages_final_verified": 8,
   "volumes": {
@@ -27,7 +27,7 @@
     7,
     8
   ],
-  "scientific_review": "CI bda1704 réussie ; P07 candidat éditable composé avec trois ressources historiques, P08 reprise locale. Aucun export final ajouté au répertoire officiel. Validation artistique et transfert binaire restent nécessaires.",
+  "scientific_review": "Chapitre 02 : quatre candidats P05–P08 disponibles en conversation, sources SVG P05–P07 présentes dans GitHub. P08 et fichiers binaires non transférés. Huit exports officiels inchangés. Aucun nouveau rendu IA ni Codex.",
   "pages_exported": 8,
   "pages_missing_from_repo": 40,
   "candidates": {
@@ -40,6 +40,16 @@
     "P08": {
       "state": "local_exports_not_transferred",
       "sha256_svg": "2751504a6e1e10e54d661f745d60cc11fb7af5baf84f39c86c6e98d4a9dce0be"
+    },
+    "P05": {
+      "source": "production/candidats/P05.svg",
+      "state": "source_editable_committed",
+      "local_exports": "PDF et PNG rendus et inspectés en conversation"
+    },
+    "P06": {
+      "source": "production/candidats/P06.svg",
+      "state": "source_editable_committed",
+      "local_exports": "PDF et PNG rendus et inspectés en conversation"
     }
   }
 }

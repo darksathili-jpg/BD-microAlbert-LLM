@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="180mm" viewBox="0 0 2400 1800">
+<rect x="0" y="0" width="2400" height="1800" rx="0" fill="#fffdf6" stroke="none" stroke-width="0"/>
+<text x="80" y="104" font-family="FreeSans" font-size="70" fill="#17263a" font-weight="bold" text-anchor="start">Le tri des données</text>
+<text x="2320" y="100" font-family="FreeSans" font-size="39" fill="#17263a" font-weight="bold" text-anchor="end">CHAPITRE 2 · 06</text>
+<g id="P06C1" transform="translate(80,143)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P06C1"><rect x="0" y="172" width="1106" height="442"/></clipPath><g id="art-P06C1" clip-path="url(#clip-P06C1)"><image x="0.0000" y="49.2845" width="1106.0000" height="829.5000" xlink:href="../../assets/pilote-sources/image17.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P06C1">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">LINA</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Cette photo montre une adresse privée. On ne peut pas la</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">traiter comme un document anodin !</text>
+</g>
+<g id="diagramme-P06C1">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">PHOTO FICTIVE · ADRESSE MASQUÉE</text>
+<rect x="43" y="649" width="175" height="82" rx="5" fill="#aac9dc" stroke="#fffdf6" stroke-width="2"/>
+<rect x="49" y="656" width="163" height="31" rx="0" fill="#c5dceb" stroke="none" stroke-width="0"/>
+<rect x="49" y="687" width="163" height="38" rx="0" fill="#c9b9a0" stroke="none" stroke-width="0"/>
+<rect x="80" y="685" width="109" height="21" rx="0" fill="#101820" stroke="none" stroke-width="0"/>
+<text x="244" y="683" font-family="FreeSans" font-size="35" fill="#fffdf6" font-weight="normal" text-anchor="start">Aucune adresse réelle affichée.</text>
+<text x="244" y="724" font-family="FreeSans" font-size="27" fill="#bcefff" font-weight="normal" text-anchor="start">Une image peut contenir des données personnelles.</text>
+</g>
+</g>
+<g id="P06C2" transform="translate(1214,143)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P06C2"><rect x="0" y="172" width="1106" height="442"/></clipPath><g id="art-P06C2" clip-path="url(#clip-P06C2)"><image x="-1106.0000" y="-859.6519" width="2212.0000" height="1659.0000" xlink:href="../../assets/pilote-sources/image14.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P06C2">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Une photo est faite de pixels. Même sans texte saisi, elle peut</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">révéler des informations personnelles.</text>
+</g>
+<g id="diagramme-P06C2">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">AGRANDISSEMENT D’UNE ZONE NEUTRE</text>
+<text x="43" y="677" font-family="FreeSans" font-size="34" fill="#fffdf6" font-weight="normal" text-anchor="start">Pixel central : RVB (222, 220, 208)</text>
+<text x="43" y="721" font-family="FreeSans" font-size="32" fill="#bcefff" font-weight="normal" text-anchor="start">Pixels de photo ≠ tokens de texte</text>
+<rect x="886" y="637" width="36" height="36" rx="0" fill="#b4c9da" stroke="#102c50" stroke-width="1"/>
+<rect x="923" y="637" width="36" height="36" rx="0" fill="#a7c3d7" stroke="#102c50" stroke-width="1"/>
+<rect x="960" y="637" width="36" height="36" rx="0" fill="#95b4cf" stroke="#102c50" stroke-width="1"/>
+<rect x="886" y="674" width="36" height="36" rx="0" fill="#b2bebf" stroke="#102c50" stroke-width="1"/>
+<rect x="923" y="674" width="36" height="36" rx="0" fill="#dedcd0" stroke="#ffdf7c" stroke-width="4"/>
+<rect x="960" y="674" width="36" height="36" rx="0" fill="#d3d5cc" stroke="#102c50" stroke-width="1"/>
+<rect x="886" y="711" width="36" height="36" rx="0" fill="#9e9984" stroke="#102c50" stroke-width="1"/>
+<rect x="923" y="711" width="36" height="36" rx="0" fill="#c3b49e" stroke="#102c50" stroke-width="1"/>
+<rect x="960" y="711" width="36" height="36" rx="0" fill="#ebdbc3" stroke="#102c50" stroke-width="1"/>
+</g>
+</g>
+<g id="P06C3" transform="translate(80,942)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P06C3"><rect x="0" y="126" width="1106" height="488"/></clipPath><g id="art-P06C3" clip-path="url(#clip-P06C3)"><image x="0.0000" y="-157.0304" width="1106.0000" height="829.5000" xlink:href="../../assets/pilote-sources/image15.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P06C3">
+<rect x="20" y="20" width="1066" height="96" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MAX</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Et si les textes contiennent des préjugés ?</text>
+</g>
+<g id="diagramme-P06C3">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">LES TEXTES PEUVENT CONTENIR DES BIAIS</text>
+<text x="43" y="679" font-family="FreeSans" font-size="36" fill="#fffdf6" font-weight="normal" text-anchor="start">Une répétition ne rend pas une affirmation vraie.</text>
+<text x="43" y="724" font-family="FreeSans" font-size="29" fill="#bcefff" font-weight="normal" text-anchor="start">Les choix de données ont des conséquences.</text>
+</g>
+</g>
+<g id="P06C4" transform="translate(1214,942)">
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="#102c50" stroke="none" stroke-width="0"/>
+<clipPath id="clip-P06C4"><rect x="0" y="172" width="1106" height="442"/></clipPath><g id="art-P06C4" clip-path="url(#clip-P06C4)"><image x="0.0000" y="30.1892" width="1106.0000" height="829.5000" xlink:href="../../assets/pilote-sources/image4.png"/></g>
+<rect x="0" y="0" width="1106" height="774" rx="0" fill="none" stroke="#111b2c" stroke-width="5"/>
+<g id="dialogue-P06C4">
+<rect x="20" y="20" width="1066" height="142" rx="20" fill="#fff9df" stroke="#17263a" stroke-width="4"/>
+<text x="44" y="51" font-family="FreeSans" font-size="24" fill="#245579" font-weight="bold" text-anchor="start">MICROALBERT</text>
+<text x="44" y="94" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">Oui, les données peuvent transmettre des biais. Le tri et le</text>
+<text x="44" y="140" font-family="FreeSans" font-size="38" fill="#17263a" font-weight="normal" text-anchor="start">filtrage réduisent certains risques.</text>
+</g>
+<g id="diagramme-P06C4">
+<rect x="20" y="598" width="1066" height="156" rx="17" fill="#102c50" stroke="#67dff7" stroke-width="4"/>
+<text x="43" y="633" font-family="FreeSans" font-size="28" fill="#bcefff" font-weight="bold" text-anchor="start">LIMITER LES RISQUES</text>
+<rect x="43" y="658" width="310" height="67" rx="10" fill="#a9e9ff" stroke="#e8f9ff" stroke-width="2"/>
+<text x="198.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Vérifier</text>
+<rect x="383" y="658" width="310" height="67" rx="10" fill="#bcebc9" stroke="#e8f9ff" stroke-width="2"/>
+<text x="538.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Filtrer</text>
+<rect x="723" y="658" width="310" height="67" rx="10" fill="#ffe3a5" stroke="#e8f9ff" stroke-width="2"/>
+<text x="878.0" y="703.5" font-family="FreeSans" font-size="34" fill="#17263a" font-weight="bold" text-anchor="middle">Protéger</text>
+</g>
+</g>
+</svg>

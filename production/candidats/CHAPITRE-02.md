@@ -1,0 +1,3 @@
+# Chapitre 02 — quatre planches candidates
+
+P05–P06 : SVG composés à partir des illustrations historiques vérifiées par SHA-256. Les huit dialogues sont conformes au storyboard ; le lettrage et les consoles sont éditables. P06 utilise les neuf couleurs de PHOTO_FICTIVE, avec le pixel central (222, 220, 208). Aucun renseignement personnel réel. Les rendus PDF et PNG ont été contrôlés localement. Le décor réemployé reste le laboratoire, non une bibliothèque dédiée ; résolution effective inférieure à 300 ppp. P07 : candidat existant. P08 : export local non transféré. Les quatre planches ont été réunies dans un PDF candidat en conversation. Ne pas compter ces candidats comme exports officiels. Aucun nouvel appel ImageGen/Codex. La suspension demeure active.
